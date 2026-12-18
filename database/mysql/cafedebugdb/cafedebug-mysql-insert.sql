@@ -5257,12 +5257,12 @@ INSERT INTO TeamMember (Name, Email, Bio, PodcastRole, GithubUrl, LinkedInUrl, P
 VALUES(
     'Jéssica Nathany',
     'test@test.com',
-    'Desenvolvedora de sistemas, host e fundadora do Café Debug',
-    'Host',
+    'Desenvolvedora de sistemas e fundadora do Café Debug',
+    'Desenvolvedora da plataforma e Host',
     'https://github.com/JessicaNathany', 
     'https://www.linkedin.com/in/jessica-nathany-38260868/', 
-    'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/eb3747ef-168f-408d-9156-06b36b79f3b5jessica.jpg', 
-    'Sofware Developer Backend',
+    'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/africa.jpg', 
+    'Senior Software Backend',
     1,
     '2024-01-01 00:00:00',
     '2024-01-01 00:00:00');
@@ -5272,7 +5272,7 @@ VALUES(
     'Thiago Carvalho',
     'thiago@test.com',
     'Jornalista de formação e pós-graduando em Marketing pela USP ESALQ. Construí uma trajetória profissional sólida na interseção entre comunicação, produção de conteúdo estratégico, de impacto e performance, marketing e estratégia digital.',
-    'Editor de podcast',
+    'Editor do podcast',
     null, 
     'https://www.linkedin.com/in/thi-agocarvalho', 
     'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/23e57272-f7bd-419d-afb6-94b7d907bff8thiago.jpg', 
@@ -5280,6 +5280,22 @@ VALUES(
     1,
     '2026-09-13 00:00:00',
     '2026-09-13 00:00:00');
+
+
+INSERT INTO TeamMember (Name, Email, Bio, PodcastRole, GithubUrl, LinkedInUrl, ProfilePhotoUrl, JobTitle, IsActive, CreatedAt, UpdatedAt)
+VALUES(
+    'Reginaldo Barros',
+    'reginaldo@test.com',
+    'Tech Lead',
+    'Desenvolvedor da plataforma',
+    'https://github.com/RegisBarros', 
+    'https://www.linkedin.com/in/reginaldo-barros/', 
+    'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/reginaldo.jpeg', 
+    'Tech Lead',
+    1,
+    '2026-09-13 00:00:00',
+    '2026-09-13 00:00:00');
+
 
 -- Insert user admin
 INSERT INTO UserAdmin (Name, Email, HashedPassword) 
