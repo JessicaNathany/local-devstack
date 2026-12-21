@@ -5258,8 +5258,9 @@ VALUES(
             '2026-08-27 01:00:00', '["carreira", "product owner", "negócio"]', 'published', 210, 4, 1, 1, '2026-05-19 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-211-arquitetura-hexagonal-quando-faz-sentido-usar', @episode_fixture_audio_url, 2,
           '#198 Arquitetura Hexagonal: Quando faz sentido usar?',
           '<p>Neste epis&oacute;dio, conversamos com a Mayumi Shingaki para entender melhor a Arquitetura Hexagonal, quais problemas ela busca resolver, como aplicar seus conceitos na pr&aacute;tica e quais s&atilde;o seus benef&iacute;cios e desafios. Tamb&eacute;m vamos discutir quando faz sentido utiliz&aacute;-la e quando ela pode acabar trazendo complexidade desnecess&aacute;ria para o projeto.&nbsp;<br /><br /></p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -5300,8 +5301,9 @@ VALUES(
             '2026-09-14 01:00:00', '["arquitetura de software", "hexagonal"]', 'published', 211, 1, 1, 1, '2026-09-14 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+            'ep-212-alem-do-scrum-agilidade-que-gera-impacto-real-no-negocio', @episode_fixture_audio_url, 2,
             '#199 Além do Scrum: Agilidade que gera impacto real no negócio',
             '<p>Neste epis&oacute;dio, conversamos com o Luciano Oliveira e Luiz Felipe Gon&ccedil;alves (Foca) para entender como a agilidade pode ir al&eacute;m de Scrum, cerim&ocirc;nias e frameworks para realmente gerar resultados para o neg&oacute;cio.&nbsp;Vamos discutir o papel do Scrum Master, os desafios de conectar times de tecnologia aos objetivos da empresa e como medir se uma transforma&ccedil;&atilde;o &aacute;gil est&aacute;, de fato, trazendo valor.&nbsp;<br /><br /></p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -5339,8 +5341,9 @@ VALUES(
             '2026-09-28 01:00:00', '["agilidade", "scrum master"]', 'published', 212, 32, 1, 1, '2026-09-28 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-213-browser-with-built-in-ai-agents-strawberry-eng', @episode_fixture_audio_url, 2,
           '#200 Browser with built-in AI agents - Strawberry (ENG)',
           '<p>In this episode, we talk to Laurits Wehding, a 19-year-old smooth operator in Strawberry, an AI agent platform engineered to automate real workflows directly inside the browser tools people use every day. We dive deep into what makes an "agentic browser" fundamentally different from traditional extensions, and explore the role of Model Context Protocol (MCP) in standardizing context across LLMs and local environments.</p>
             <p>&nbsp;</p>
@@ -5378,8 +5381,9 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/strawberry.jpg',
             '2026-10-19 01:00:00', '["IA", "agents", "MCP"]', 'published', 213, 4, 1, 1, '2026-10-19 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-214-cybersecurity-incidentes-envolvendo-agents-autonomos', @episode_fixture_audio_url, 2,
           '#201 Cybersecurity - Incidentes envolvendo Agents autonômos',
           '<p>Neste epis&oacute;dio, conversamos com Marcelo Silva para explorar os riscos de seguran&ccedil;a relacionados a agentes aut&ocirc;nomos de intelig&ecirc;ncia artificial. Vamos analisar incidentes reais em que agentes foram envolvidos em acessos n&atilde;o autorizados e ataques a sistemas, entender como essas situa&ccedil;&otilde;es aconteceram e discutir como empresas podem se proteger. Tamb&eacute;m vamos abordar o papel dos profissionais de cybersecurity nesse novo cen&aacute;rio.<br /><br /></p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -5419,8 +5423,9 @@ VALUES(
             '2026-11-03 01:00:00', '["cybersecurity", "agentes autônomos", "ataques cibernéticos"]', 'published', 214, 7, 1, 1, '2026-11-03 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-215-desenvolvedores-como-maestros-quem-esta-conduzindo-o-software-na-era-da-ia', @episode_fixture_audio_url, 2,
           '#202 Desenvolvedores como maestros: quem está conduzindo o software na era da IA?',
           '<p>O valor do desenvolvedor n&atilde;o est&aacute; apenas em produzir c&oacute;digo, mas em compreender o problema, tomar decis&otilde;es t&eacute;cnicas, conectar componentes, avaliar consequ&ecirc;ncias e garantir que o sistema funcione como um todo. A IA pode escrever uma implementa&ccedil;&atilde;o, sugerir uma arquitetura, criar testes e at&eacute; executar tarefas complexas. Mas algu&eacute;m precisa entender se aquela solu&ccedil;&atilde;o resolve o problema certo, se os dados est&atilde;o consistentes, se a aplica&ccedil;&atilde;o suporta a escala necess&aacute;ria e se as decis&otilde;es fazem sentido para o neg&oacute;cio.<br /><br /></p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:<br /><br /></strong></p>
