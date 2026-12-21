@@ -1,4 +1,4 @@
-"""Exercise only generated fixtures inside a new, network-isolated MySQL container."""
+"""Check local seeds and synthetic guest fixtures in a new, network-isolated MySQL container."""
 import json
 import os
 import re
@@ -22,10 +22,23 @@ def check(condition, reason):
         raise RuntimeError(reason)
 
 
+def verify_seed(sql):
+    sql("fresh", "START TRANSACTION;\n" + file("../../cafedebug-mysql-insert.sql") + "\nCOMMIT;")
+    invalid = sql("fresh", """SELECT COUNT(*) FROM Episode
+        WHERE BINARY LOWER(Status) NOT IN ('draft','scheduled','published','archived')
+           OR Slug = '' OR AudioUrl = '' OR DurationSeconds <= 0 OR Version <> 1;""")
+    check(invalid == "0", "invalid status, slug, playback or version in episode seeds")
+    status = sql("fresh", """SELECT Status FROM Episode
+        WHERE Slug='ep-118-desenvolvimento-seguro' AND Number=118 AND PublishedAt='2023-03-13 07:10:00';""")
+    check(status == "published", "expected the published Desenvolvimento Seguro episode")
+    print("Verified fresh catalog seeds, including the published Desenvolvimento Seguro episode")
+
+
 def rehearse(sql, dump):
     schema = file("../../cafedebug-mysql-create-table.sql")
     sql("mysql", "CREATE DATABASE fresh; CREATE DATABASE legacy;")
     sql("fresh", schema)
+    verify_seed(sql)
     columns = """SELECT COLUMN_NAME FROM information_schema.COLUMNS
                  WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='Episode'
                  AND COLUMN_NAME IN ('GuestName','GuestAvatarUrl');"""

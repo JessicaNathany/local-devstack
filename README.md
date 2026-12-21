@@ -72,7 +72,20 @@ Fresh databases receive the public episode catalog schema and local playback fix
 
 For a maintenance window with missing episode audio or durations, use the [production migration with deferred playback](database/mysql/cafedebugdb/migrations/production/README.md). Its offline assembler prepares one SQL batch at a time. Keep it separate from local setup and seeding.
 
-### Stopping Containers  
+### Testing episode migrations
+
+The [Episode migrations workflow](.github/workflows/episode-migrations.yml) runs on pull requests and pushes to `main` and `develop`. It checks shell syntax and Compose configuration, tests guest review decisions, then rehearses fresh setup, guest recovery and playback enforcement. The rehearsals create and remove their own network-isolated MySQL 8.0 containers. They require no database credentials, running stack or private media manifest.
+
+Run the same tests locally from the repository root with Python 3 and Docker.
+
+```bash
+cd database/mysql/cafedebugdb/migrations
+(cd 003-episode-guests && python3 -B -m unittest -v test_review)
+python3 -B 003-episode-guests/rehearse.py
+python3 -B production/test-production.py
+```
+
+### Stopping Containers
 To stop all containers and clean up the environment:
 
 ```bash

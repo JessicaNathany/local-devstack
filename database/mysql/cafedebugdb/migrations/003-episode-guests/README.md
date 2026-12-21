@@ -1,6 +1,6 @@
 # Episode guest conversion
 
-Use a separate restored catalog for an approved rehearsal. Production execution requires its own approval. The automated runner accepts no connection arguments and creates its own network-isolated MySQL container. It uses fictitious people and eight episodes.
+Use a separate restored catalog for an approved rehearsal. Production execution requires its own approval. The automated runner accepts no connection arguments and creates its own network-isolated MySQL container. It validates the repository seed on a fresh schema, then rehearses conversion and recovery in separate schemas with fictitious people and eight episodes.
 
 ## Local checks
 
