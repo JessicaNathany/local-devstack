@@ -2373,7 +2373,7 @@ VALUES(
           'Nesse programa fizemos um bate papo para falar sobre desenvolvimento seguro, e alguns conceitos de segurança tais como: Shift-left e SAMM, um pouco sobre vulnerabilidades e ameaças. Como os desenvolvedores podem implementar um processo de desenvolvimento seguro?. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codando?',
           'https://omny.fm/shows/cafe-de-bug/115-desenvolvimento-seguro',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/desenvolvimento-seguro.jpg',
-          '2023-03-13 07:10:00', '["desenvolvimento seguro", "cybersecurity"]', 7, 118, 1, 1572, 704, '2023-03-13 07:10:00', null);
+          '2023-03-13 07:10:00', '["desenvolvimento seguro", "cybersecurity"]', 'published', 118, 1, 1572, 704, '2023-03-13 07:10:00', null);
 
 INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
