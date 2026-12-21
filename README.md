@@ -74,7 +74,7 @@ For a maintenance window with missing episode audio or durations, use the [produ
 
 ### Testing episode migrations
 
-The [Episode migrations workflow](.github/workflows/episode-migrations.yml) runs on pull requests and pushes to `main` and `develop`. It checks shell syntax and Compose configuration, tests guest review decisions, then rehearses fresh setup, guest recovery and playback enforcement. The rehearsals create and remove their own network-isolated MySQL 8.0 containers. They require no database credentials, running stack or private media manifest.
+The [Episode migrations workflow](.github/workflows/episode-migrations.yml) runs on pull requests and on pushes that change the catalog, shell scripts, Compose file or workflow. It checks shell syntax and Compose configuration, tests guest review decisions, then rehearses fresh setup, guest recovery and playback enforcement. The rehearsals create and remove their own network-isolated MySQL 8.0 containers. They require no database credentials, running stack or private media manifest.
 
 Run the same tests locally from the repository root with Python 3 and Docker.
 
