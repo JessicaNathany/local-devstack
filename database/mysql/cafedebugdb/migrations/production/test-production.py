@@ -1,4 +1,5 @@
-"""Run the deferred migration on synthetic data only. No external connection options."""
+"""Rehearse catalog migrations on synthetic data only. No external connection options."""
+import argparse
 import json
 import subprocess
 import sys
@@ -20,7 +21,27 @@ def script(name):
     return (ROOT / name).read_text() + "\n"
 
 
-def exercise(sql, dump):
+def check_strict_schema(run):
+    required = run("""SELECT COUNT(*) FROM information_schema.COLUMNS
+        WHERE TABLE_SCHEMA=DATABASE() AND IS_NULLABLE='NO'
+        AND ((TABLE_NAME='Category' AND COLUMN_NAME='Key')
+          OR (TABLE_NAME='Episode' AND COLUMN_NAME IN ('Slug','AudioUrl','DurationSeconds')));""")
+    check(required == "4", "strict catalog columns are nullable")
+    indexes = run("""SELECT TABLE_NAME, INDEX_NAME, NON_UNIQUE, INDEX_TYPE,
+            GROUP_CONCAT(COLUMN_NAME ORDER BY SEQ_IN_INDEX)
+        FROM information_schema.STATISTICS WHERE TABLE_SCHEMA=DATABASE()
+        AND TABLE_NAME IN ('Category','Episode')
+        GROUP BY TABLE_NAME, INDEX_NAME, NON_UNIQUE, INDEX_TYPE;""")
+    check({
+        "Category\tIX_Category_Key\t0\tBTREE\tKey",
+        "Episode\tIX_Episode_Slug\t0\tBTREE\tSlug",
+        "Episode\tIX_Episode_Status_PublishedAt_Number\t1\tBTREE\tStatus,PublishedAt,Number",
+        "Episode\tft_episode_title_description\t1\tFULLTEXT\tTitle,Description",
+    }.issubset(indexes.splitlines()), "missing or incompatible catalog indexes")
+    run("UPDATE Episode SET DurationSeconds=0 WHERE Id=1;", fail="CK_Episode_DurationSeconds_Positive")
+
+
+def exercise(sql, dump, complete_at_start):
     sql("mysql", "CREATE DATABASE rehearsal; CREATE DATABASE restored;")
 
     def run(commands, fail=False):
@@ -76,23 +97,41 @@ def exercise(sql, dump):
             return subprocess.check_output([sys.executable, "-B", CATALOG / "prepare-backfill.py",
                                             categories, episodes, media], text=True)
 
-    empty = backfill()
-    run(batch("backfill", backfill=empty))
-    run(batch("backfill", backfill=empty))
-    check(run(script("playback-inventory.sql")).splitlines()[0] == "209\t0\t0\t209", "invented media")
-    run(prefix + empty + (CATALOG / "03-enforce.sql").read_text(), fail=True)
+    initial = backfill(209 if complete_at_start else 0)
+    strict = (CATALOG / "03-enforce.sql").read_text()
+    if complete_at_start:
+        sql("mysql", "CREATE DATABASE strict_catalog;")
+
+        def local(commands, fail=False):
+            return sql("strict_catalog", commands, fail=fail)
+
+        local(dump("rehearsal"))
+        local(initial + strict)
+        check_strict_schema(local)
+        check(local(snapshot) == before, "strict enforcement changed metadata")
+        print("Verified unmodified 001 enforcement on a FULLTEXT catalog with complete media")
+    else:
+        run(initial + strict, fail="CatalogReadiness_UnverifiedEpisodeMedia")
+
+    expected = "209\t209\t209\t0" if complete_at_start else "209\t0\t0\t209"
+    for _ in range(2):
+        run(batch("backfill", backfill=initial))
+        check(run(script("playback-inventory.sql")).splitlines()[0] == expected, "unexpected initial media")
     defer = script("02-defer-playback.sql")
-    run(prefix + empty + "SET @defer_playback=0;" + defer, fail=True)
+    run(prefix + initial + "SET @defer_playback=0;" + defer, fail=True)
     for field, invalid in (("DurationSeconds", "0"), ("AudioUrl", "'invalid'"), ("Slug", "'123'"),
                            ("Slug", "'ep-3-episode-2'")):
-        run(prefix + empty + f"START TRANSACTION; UPDATE Episode SET {field}={invalid} WHERE Id=1;" + defer,
+        run(prefix + initial + f"START TRANSACTION; UPDATE Episode SET {field}={invalid} WHERE Id=1;" + defer,
             fail=True)
-    run("UPDATE Episode SET AudioUrl='https://example.test/1.mp3',UpdatedAt=UpdatedAt WHERE Id=1;")
-    run(batch("defer", backfill=empty))
+    if not complete_at_start:
+        run("UPDATE Episode SET AudioUrl='https://example.test/1.mp3',UpdatedAt=UpdatedAt WHERE Id=1;")
+        expected = "209\t1\t0\t209"
+    run(batch("defer", backfill=initial))
+    check(run(script("playback-inventory.sql")).splitlines()[0] == expected, "defer changed media")
     run("UPDATE Episode SET DurationSeconds=-1 WHERE Id=1;", fail=True)
     check(run("SELECT COUNT(DISTINCT `Key`) FROM Category;") == "2", "category collision")
     check(run("SELECT COUNT(DISTINCT Slug) FROM Episode;") == "209", "missing slug")
-    print("Deferred playback without fixtures, preserved partial media and validated keys, slugs and durations")
+    print("Deferred playback enforcement and validated keys, slugs and durations")
 
     run(batch("versions"))
     run("UPDATE Episode SET GuestName='Fixture',UpdatedAt=UpdatedAt WHERE Id=1;")
@@ -103,6 +142,9 @@ def exercise(sql, dump):
     run(batch("guest-tables"))
     load = batch("import", stage=staged)
     check(run(load) == run(load), "identity map drift")
+    inventory_before = run(script("playback-inventory.sql"))
+    run(batch("require", backfill=backfill(209)), fail=True)
+    check(run(script("playback-inventory.sql")) == inventory_before, "premature playback backfill")
     run(batch("cutover", stage=staged), fail=True)
     approved = settings + "SET @readers_drained=1, @map_exported=1;"
     run(batch("verify"), fail=True)
@@ -117,16 +159,23 @@ def exercise(sql, dump):
     print("Verified repeat guest imports, guarded cutover, FULLTEXT, order and metadata")
 
     require = script("04-require-playback.sql")
+    run("UPDATE Episode SET Version=2, UpdatedAt=UpdatedAt WHERE Id=1;")
     run(batch("require", backfill=backfill(1)), fail=True)
-    check(run(script("playback-inventory.sql")).splitlines()[0] == "209\t1\t1\t208", "partial catch-up")
+    expected = "209\t209\t209\t0" if complete_at_start else "209\t1\t1\t208"
+    check(run(script("playback-inventory.sql")).splitlines()[0] == expected, "unexpected catch-up")
     complete = backfill(209)
     run(prefix + complete + "START TRANSACTION; UPDATE Episode SET DurationSeconds=1 WHERE Id=1;" + require, fail=True)
     run(batch("require", backfill=complete))
-    check(run("SELECT COUNT(*) FROM information_schema.COLUMNS WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME='Episode' "
-              "AND COLUMN_NAME IN ('DurationSeconds','AudioUrl') AND IS_NULLABLE='NO';") == "2", "nullable media")
+    check_strict_schema(run)
+    check(run("SELECT Version FROM Episode WHERE Id=1;") == "2", "catch-up reset edited version")
+    check(run("SELECT * FROM EpisodeGuest;") == "1\t1\t0", "catch-up lost credit")
+    run(batch("require", backfill=complete), fail=True)
     check(run(snapshot) == before, "catch-up changed metadata")
     print("Blocked incomplete and mismatched manifests, then enforced verified media for all 209 rows")
 
 
 if __name__ == "__main__":
-    run_isolated(exercise)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--complete", action="store_true", help="Test strict 001 and cutover with complete media")
+    args = parser.parse_args()
+    run_isolated(lambda sql, dump: exercise(sql, dump, args.complete))

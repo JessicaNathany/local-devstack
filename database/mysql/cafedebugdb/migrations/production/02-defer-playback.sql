@@ -1,4 +1,4 @@
--- Alternative to 001/03-enforce.sql. Run once after guard.sql and the generated backfill.
+-- Initial production enforcement for all manifests. Run once in the assembled defer phase.
 CREATE TEMPORARY TABLE DeferredCatalogGate (
     Approved BOOLEAN NOT NULL CHECK (Approved = 1),
     InvalidKeys BIGINT NOT NULL CHECK (InvalidKeys = 0),

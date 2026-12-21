@@ -39,5 +39,8 @@ jobs:
       - name: Verify fresh seeds, guest migration and recovery
         run: python3 -B database/mysql/cafedebugdb/migrations/003-episode-guests/rehearse.py
 
-      - name: Rehearse deferred playback and strict enforcement
+      - name: Rehearse missing playback and later enforcement
         run: python3 -B database/mysql/cafedebugdb/migrations/production/test-production.py
+
+      - name: Rehearse strict 001 and guarded cutover with complete playback
+        run: python3 -B database/mysql/cafedebugdb/migrations/production/test-production.py --complete

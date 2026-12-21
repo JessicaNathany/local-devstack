@@ -68,9 +68,9 @@ This command will:
 
 ### Upgrading an existing catalog database
 
-Fresh databases receive the public episode catalog schema and local playback fixtures at setup. To keep data in an existing MySQL volume, follow the [catalog](database/mysql/cafedebugdb/migrations/001-public-episode-catalog/README.md), [episode version](database/mysql/cafedebugdb/migrations/002-episode-version/README.md) and [guest migration](database/mysql/cafedebugdb/migrations/003-episode-guests/README.md) runbooks in order before rerunning setup.
+For **production** and its restored-copy rehearsal, use the [guarded production runbook](database/mysql/cafedebugdb/migrations/production/README.md) even with complete playback data. Keep playback nullable through guest cutover and verification. Enforce complete playback in a later window. Keep local setup, seeding and standalone strict enforcement out of this sequence.
 
-For a maintenance window with missing episode audio or durations, use the [production migration with deferred playback](database/mysql/cafedebugdb/migrations/production/README.md). Its offline assembler prepares one SQL batch at a time. Keep it separate from local setup and seeding.
+Fresh local databases receive the catalog schema and playback fixtures at setup. For an existing local volume with complete playback, follow [catalog](database/mysql/cafedebugdb/migrations/001-public-episode-catalog/README.md), [episode version](database/mysql/cafedebugdb/migrations/002-episode-version/README.md) and [guest migration](database/mysql/cafedebugdb/migrations/003-episode-guests/README.md) in order before restarting the API.
 
 ### Testing episode migrations
 
@@ -83,6 +83,7 @@ cd database/mysql/cafedebugdb/migrations
 (cd 003-episode-guests && python3 -B -m unittest -v test_review)
 python3 -B 003-episode-guests/rehearse.py
 python3 -B production/test-production.py
+python3 -B production/test-production.py --complete
 ```
 
 ### Stopping Containers

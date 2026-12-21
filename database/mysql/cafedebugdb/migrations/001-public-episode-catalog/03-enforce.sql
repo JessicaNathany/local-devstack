@@ -1,5 +1,5 @@
 -- Feed this after generated backfill SQL in the SAME mysql session, without --force.
--- First confirm the compatible writer is the only writer and verify the search collation.
+-- Strict local upgrade only. Keep writers stopped and verify the search collation.
 SET SESSION lock_wait_timeout = 5;
 
 CREATE TEMPORARY TABLE CatalogReadiness (
@@ -33,8 +33,7 @@ ALTER TABLE Category
     ADD UNIQUE INDEX IX_Category_Key (`Key`),
     ALGORITHM=INPLACE, LOCK=NONE;
 
--- An existing FULLTEXT index can prevent LOCK=NONE on a table rebuild.
--- Rehearse this exact operation. Do not relax the lock clause in production.
+-- MySQL 8.0.46 rejects INPLACE for this FULLTEXT rebuild. COPY blocks writes.
 ALTER TABLE Episode
     MODIFY COLUMN Slug VARCHAR(150) NOT NULL,
     MODIFY COLUMN AudioUrl VARCHAR(2000) NOT NULL,
@@ -42,4 +41,4 @@ ALTER TABLE Episode
     ADD CONSTRAINT CK_Episode_DurationSeconds_Positive CHECK (DurationSeconds > 0),
     ADD UNIQUE INDEX IX_Episode_Slug (Slug),
     ADD INDEX IX_Episode_Status_PublishedAt_Number (Status, PublishedAt, Number),
-    ALGORITHM=INPLACE, LOCK=NONE;
+    ALGORITHM=COPY, LOCK=SHARED;

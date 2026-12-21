@@ -4,6 +4,8 @@ This change belongs to Ticket 02 of the episode guests release. Keep the catalog
 
 ## Schema rehearsal
 
+For production and its restored-copy rehearsal use the [guarded runbook](../production/README.md). Its `versions` phase follows `defer` even with complete media. The standalone steps below are for local testing.
+
 Use a disposable restored catalog with the target MySQL engine, SQL mode and collation. Record the schema and backend revisions, settings, row counts, lock duration and test results. No script selects a database for you.
 
 1. Back up the catalog, verify restoration and pause writes. Record the episode count, metadata and counters. Allow space and time for a table copy because the catalog has a FULLTEXT index.

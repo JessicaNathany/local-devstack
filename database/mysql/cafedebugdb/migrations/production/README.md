@@ -1,8 +1,10 @@
-# Episode catalog migration with deferred playback
+# Production episode catalog migration
+
+Use these guarded phases for **all** production upgrades and restored-copy rehearsals, even with a complete media manifest. The initial `cutover` and `verify` gates require nullable playback columns and frozen versions at 1. Standalone [001 enforcement](../001-public-episode-catalog/README.md), the local wrapper and fresh setup produce a different schema. Never run them in this sequence.
 
 This maintenance path covers catalog identifiers, episode versions and ordered guest credits. It accepts SQL `NULL` for either missing playback field. It keeps the original page URL, existing media, publication state, counters and descriptions. A supplied duration must be positive. Never substitute seed audio, the episode page, an empty URL or a zero duration.
 
-**Deployment is separate.** [Backend #89](https://github.com/JessicaNathany/cafedebug-backend.api/pull/89) and [web and admin #32](https://github.com/JessicaNathany/cafedebug-ui/pull/32) support missing playback fields on existing episodes. New episodes still require both. Before removing legacy columns or switching traffic, rehearse the exact release builds against a restored copy. Verify that incomplete episodes remain readable and editable, missing audio disables playback, and blank edits preserve saved values. Otherwise stop before cutover and keep the old release on its compatible schema. The strict [001 path](../001-public-episode-catalog/README.md) and fresh installs still require complete playback data.
+**Coordinate deployment before merging.** Hold automatic deployments from `main` or delay application merges through `verify`. Rehearse the exact [backend #89](https://github.com/JessicaNathany/cafedebug-backend.api/pull/89) and [web and admin #32](https://github.com/JessicaNathany/cafedebug-ui/pull/32) builds against a restored copy. Confirm that existing episodes remain readable and editable with either or both fields missing, a URL alone enables playback, blank edits preserve saved values and new episodes require both fields. Stop before cutover if these checks fail.
 
 ## Prepare a reviewed maintenance window
 
@@ -18,7 +20,7 @@ SET @backup_verified = 0, @writers_paused = 0, @defer_playback = 0;
 SET @readers_drained = 0, @map_exported = 0;
 ```
 
-Set `@backup_verified` and `@writers_paused` to 1 only after step 3. Set `@defer_playback` to 1 for the deferred path. The assembler reads trusted SQL inputs and writes a new file without opening a database connection or overwriting a prior batch.
+Set `@backup_verified` and `@writers_paused` to 1 only after step 3. Set `@defer_playback` to 1 for the initial migration even with complete media. This defers the NOT NULL constraints only. The assembler reads trusted SQL inputs and writes a new file without opening a database connection or overwriting a prior batch.
 
 ```sh
 python3 -B assemble.py expand "$private"
@@ -37,7 +39,9 @@ Replace `expand` with one phase name below. Inspect the generated `phase-<name>.
 | `guest-tables` | First prepare the approved guest report below. Start with no pre-existing guest tables or import map on the first run. Inspect the two resulting table definitions. |
 | `import` | Uses `stage.sql`. Run twice in independent sessions. Compare reference-to-ID exports, ordered credits, counts, original descriptions and unrelated metadata. Save the protected map before removal. |
 | `cutover` | **Destructive.** Confirm compatible consumers, stop readers, verify drain and set `@readers_drained` and `@map_exported` to 1 in settings before assembling. Revalidates the staged mapping and drops both singular guest columns and the import map. |
-| `verify` | Run immediately while writes remain paused. Check the schema, FULLTEXT, versions, guest order, totals and playback inventory. Compare the final tables against the frozen data and reviewed mapping. Clear caches and smoke-test admin and public behavior with and without playable media before reopening writes. |
+| `verify` | Run immediately while writes remain paused. Check the schema, FULLTEXT, versions, guest order, totals and playback inventory. Compare the final tables against the frozen data and reviewed mapping. |
+
+Only after `verify` passes, deploy the approved backend followed by web and admin while traffic remains drained. Follow the backend's `DEPLOYMENT.md` catalog rollout. Confirm revisions, clear caches across instances and downstream, check readiness and smoke-test public and authenticated behavior, guest order and playback. Reopen traffic and writes and restore normal deployment triggers only after validation.
 
 Use the two [001 catalog exports](../001-public-episode-catalog/README.md#2-backfill) after expansion. Include verified direct audio URLs and measured durations in `media.csv`. When none are verified, use a file containing only the header `id,audio_url,duration_seconds`. Keep incomplete rows out of that file. Inspect existing partial values before filling gaps. The generator commits batches and only fills missing fields. Resolve disagreements separately.
 
@@ -50,7 +54,9 @@ Use [003 protected review](../003-episode-guests/README.md#protected-review) to 
 
 ## Later playback enforcement
 
-Use [playback-inventory.sql](playback-inventory.sql) to list missing fields without exposing URLs. Repeat preflight, the writer pause, verified backup and fresh exports for a new window. Use `backfill` for partial catch-up. When the CSV covers **every** episode, including populated rows, assemble `require` with that fresh `backfill.sql`. It compares exact URL bytes, durations and manifest coverage before making both columns required. Confirm zero missing fields, retained indexes and credits, and actual playback. Do not replay `defer` or 001 enforcement.
+Use [playback-inventory.sql](playback-inventory.sql) to list missing fields without exposing URLs. In a later approved window repeat preflight, writer pause, verified backup and fresh exports. Regenerate settings for the current target and count in a new private directory. Use `backfill` for partial catch-up.
+
+When the CSV covers **every** episode, including populated rows, assemble `require` with the new `backfill.sql`. It checks guest cleanup and nullable media before applying the backfill. The backfill commits fills even if the subsequent exact URL, duration or coverage checks fail. Only a match permits the write-blocking copy to make both columns required. Confirm zero missing fields, retained indexes, versions, ordered credits and actual playback. Do not replay `defer`, initial `verify`, `require` after success or 001 enforcement.
 
 ## Interruption and recovery
 
@@ -58,4 +64,4 @@ MySQL DDL commits independently. On error keep writers stopped, inspect `SHOW CR
 
 ## Isolated validation
 
-Run `python3 -B test-production.py` from this directory. It creates a network-isolated MySQL 8.0 container, exercises the assembled phases on 209 synthetic episodes and removes the container. It accepts no target connection. The separate 003 rehearsal covers recovery after a new panel edit.
+Run `python3 -B test-production.py` for missing and partial media, then `python3 -B test-production.py --complete` for complete media and a separate strict 001 catalog. Each run creates and removes a network-isolated MySQL 8.0 container with 209 synthetic episodes and accepts no target connection. Both exercise guarded cutover, premature enforcement rejection and later enforcement after an edit. The separate 003 rehearsal covers recovery after a new panel edit.

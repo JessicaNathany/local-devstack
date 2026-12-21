@@ -18,7 +18,8 @@ PHASES = {
     "import": ("stage.sql", GUESTS / "03-backfill.sql", GUESTS / "04-verify.sql"),
     "cutover": (ROOT / "03-check-catalog.sql", "stage.sql", GUESTS / "04-verify.sql", GUESTS / "05-cutover.sql"),
     "verify": (ROOT / "03-check-catalog.sql", ROOT / "03-after-cutover.sql", ROOT / "playback-inventory.sql"),
-    "require": ("backfill.sql", ROOT / "04-require-playback.sql", ROOT / "playback-inventory.sql"),
+    "require": (ROOT / "03-after-cutover.sql", "backfill.sql", ROOT / "04-require-playback.sql",
+                ROOT / "playback-inventory.sql"),
 }
 
 

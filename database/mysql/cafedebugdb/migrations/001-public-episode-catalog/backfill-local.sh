@@ -31,6 +31,7 @@ db() {
         'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" exec mysql -uroot --default-character-set=utf8mb4 --batch --skip-column-names --raw cafedebug-mysql-local "$@"' mysql "$@"
 }
 
+docker compose stop cafedebug-api
 db > "$work/categories.jsonl" <<'SQL'
 SELECT JSON_OBJECT('kind','category','id',Id,'name',Name,'key',`Key`)
 FROM Category ORDER BY Id;
@@ -52,9 +53,5 @@ fi
 
 python3 "$migration_dir/prepare-backfill.py" \
     "$work/categories.jsonl" "$work/episodes.jsonl" "$media_csv" > "$work/backfill.sql"
-sed 's/ALGORITHM=INPLACE, LOCK=NONE/ALGORITHM=COPY, LOCK=SHARED/g' \
-    "$migration_dir/03-enforce.sql" > "$work/enforce.sql"
-
-docker compose stop cafedebug-api
-cat "$work/backfill.sql" "$work/enforce.sql" | db
-echo "Local catalog migration complete. Run ./devstack -up to start the API."
+cat "$work/backfill.sql" "$migration_dir/03-enforce.sql" | db
+echo "Local catalog migration complete. Keep the API stopped until migrations 002 and 003 are verified."

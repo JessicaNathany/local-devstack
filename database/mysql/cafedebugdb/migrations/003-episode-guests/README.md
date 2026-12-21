@@ -28,6 +28,8 @@ The review writes a new private file and returns a failure status for unresolved
 
 ## Rehearsal order and stop conditions
 
+For production and its restored-copy rehearsal use the [guarded runbook](../production/README.md) to assemble these phases with the catalog guards. Use the standalone SQL sequence below only for local rehearsal.
+
 1. Stop writers, verify a restorable frozen backup, record counts, settings, engine, identity of the copy and release revisions. Refresh the source inventory and approve any drift. Keep the public catalog metadata from migration 001 intact.
 2. Expand with migration 002 and verify initial versions, then run `01-guest.sql` and `02-appearances.sql`. Start from an empty guest catalog. Stop if existing tables have incompatible definitions or any profile is already in use outside the import.
 3. Use a fresh, fail-fast MySQL session. Run the generated staging SQL, `03-backfill.sql`, `04-verify.sql` and then `COMMIT` in that order. On any failure roll back and disconnect. Repeat in another fresh session. Record the exact same reference-to-ID map and ordered credits before proceeding. Preserve the exported map securely. Verify episode metadata and original descriptions against the backup.
