@@ -66,6 +66,12 @@ This command will:
 - Execute database setup scripts
 - Configure APIs and services
 
+### Upgrading an existing catalog database
+
+Fresh databases receive the public episode catalog schema and local playback fixtures at setup. To keep data in an existing MySQL volume, follow the [catalog](database/mysql/cafedebugdb/migrations/001-public-episode-catalog/README.md), [episode version](database/mysql/cafedebugdb/migrations/002-episode-version/README.md) and [guest migration](database/mysql/cafedebugdb/migrations/003-episode-guests/README.md) runbooks in order before rerunning setup.
+
+For a maintenance window with missing episode audio or durations, use the [production migration with deferred playback](database/mysql/cafedebugdb/migrations/production/README.md). Its offline assembler prepares one SQL batch at a time. Keep it separate from local setup and seeding.
+
 ### Stopping Containers  
 To stop all containers and clean up the environment:
 
