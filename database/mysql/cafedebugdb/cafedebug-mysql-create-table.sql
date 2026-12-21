@@ -17,9 +17,11 @@ CREATE TABLE IF NOT EXISTS Category
 (
     Id INT AUTO_INCREMENT PRIMARY KEY,
     Name VARCHAR(50) NOT NULL,
+    `Key` VARCHAR(50) NOT NULL,
     CreatedAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     UpdatedAt DATETIME NULL DEFAULT NULL ON UPDATE CURRENT_TIMESTAMP,
-    INDEX IDX_Category_Name (Name)
+    INDEX IDX_Category_Name (Name),
+    UNIQUE INDEX IX_Category_Key (`Key`)
 );  
 
 CREATE TABLE IF NOT EXISTS Contact 
@@ -33,13 +35,30 @@ CREATE TABLE IF NOT EXISTS Contact
     UpdatedAt DATETIME NULL DEFAULT NULL ON UPDATE CURRENT_TIMESTAMP
 );  
 
+CREATE TABLE IF NOT EXISTS Guest (
+    Id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    Name VARCHAR(150) NOT NULL,
+    ProfilePhotoUrl VARCHAR(2000) NULL,
+    JobTitle VARCHAR(100) NULL,
+    Company VARCHAR(150) NULL,
+    LinkedInUrl VARCHAR(500) NULL,
+    GitHubUrl VARCHAR(500) NULL,
+    ShortDescription VARCHAR(1000) NULL,
+    IsRetired BOOLEAN NOT NULL DEFAULT FALSE,
+    UpdatedAt DATETIME(6) NULL,
+    `Version` BIGINT NOT NULL DEFAULT 1
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
 CREATE TABLE IF NOT EXISTS Episode (
     Id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    Slug VARCHAR(150) NOT NULL,
     Title VARCHAR(250) NOT NULL,
     Description MEDIUMTEXT NOT NULL,
     ShortDescription VARCHAR(500) NOT NULL,
     Url VARCHAR(2000) NOT NULL,
+    AudioUrl VARCHAR(2000) NOT NULL,
     ImageUrl VARCHAR(2000) NOT NULL,
+    DurationSeconds INT NOT NULL,
     PublishedAt DATETIME NOT NULL,
     Tags JSON NULL,
     CreatedAt DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
@@ -51,13 +70,28 @@ CREATE TABLE IF NOT EXISTS Episode (
     `Like` BIGINT NOT NULL DEFAULT 0,
     CreatedBy VARCHAR(50) NULL,
     UpdatedBy VARCHAR(50) NULL,
+    `Version` BIGINT NOT NULL DEFAULT 1,
     CONSTRAINT FK_Episodes_Category FOREIGN KEY (CategoryId) REFERENCES Category(Id) ON UPDATE CASCADE ON DELETE RESTRICT,
+    CONSTRAINT CK_Episode_DurationSeconds_Positive CHECK (DurationSeconds > 0),
+    UNIQUE INDEX IX_Episode_Slug (Slug),
+    INDEX IX_Episode_Status_PublishedAt_Number (Status, PublishedAt, Number),
     INDEX IDX_Episodes_PublishedAt (PublishedAt),
     INDEX IDX_Episodes_Status (Status),
     INDEX IDX_Episodes_Category (CategoryId),
     INDEX IDX_Episodes_Title (Title(191)),
     FULLTEXT INDEX `ft_episode_title_description` (`Title`, `Description`)
 );
+
+CREATE TABLE IF NOT EXISTS EpisodeGuest (
+    EpisodeId INT UNSIGNED NOT NULL,
+    GuestId INT NOT NULL,
+    DisplayOrder INT NOT NULL,
+    PRIMARY KEY (EpisodeId, GuestId),
+    UNIQUE KEY IX_EpisodeGuest_EpisodeId_DisplayOrder (EpisodeId, DisplayOrder),
+    INDEX IX_EpisodeGuest_GuestId_EpisodeId (GuestId, EpisodeId),
+    CONSTRAINT FK_EpisodeGuest_Episode FOREIGN KEY (EpisodeId) REFERENCES Episode(Id) ON DELETE CASCADE,
+    CONSTRAINT FK_EpisodeGuest_Guest FOREIGN KEY (GuestId) REFERENCES Guest(Id) ON DELETE RESTRICT
+) ENGINE=InnoDB;
 
 CREATE TABLE IF NOT EXISTS TeamMember
 (
