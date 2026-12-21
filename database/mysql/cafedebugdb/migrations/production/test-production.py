@@ -52,16 +52,31 @@ def exercise(sql, dump, complete_at_start):
             UpdatedAt DATETIME ON UPDATE CURRENT_TIMESTAMP);
         CREATE TABLE Episode (
             Id INT UNSIGNED PRIMARY KEY, Number INT NOT NULL, Title VARCHAR(250) NOT NULL,
-            Description MEDIUMTEXT NOT NULL, Status VARCHAR(20) NOT NULL, PublishedAt DATETIME NOT NULL,
+            Description MEDIUMTEXT NOT NULL, ShortDescription VARCHAR(500) NOT NULL,
+            Url VARCHAR(2000) NOT NULL, ImageUrl VARCHAR(2000) NOT NULL,
+            Status VARCHAR(20) NOT NULL, PublishedAt DATETIME NOT NULL,
             CategoryId INT NOT NULL, UpdatedAt DATETIME ON UPDATE CURRENT_TIMESTAMP,
             FOREIGN KEY (CategoryId) REFERENCES Category(Id),
             FULLTEXT INDEX ft_episode_title_description (Title, Description));
         INSERT INTO Category (Id, Name) VALUES (1,'Café'), (2,'Cafe');
-        INSERT INTO Episode (Id, Number, Title, Description, Status, PublishedAt, CategoryId)
+        INSERT INTO Episode (Id, Number, Title, Description, ShortDescription, Url, ImageUrl,
+                             Status, PublishedAt, CategoryId)
         WITH RECURSIVE ids(n) AS (SELECT 1 UNION ALL SELECT n+1 FROM ids WHERE n < 209)
-        SELECT n, n+1, CONCAT('Episode ', n), 'Original', IF(n=117,'7','Published'), '2020-01-01', 1 FROM ids;
+        SELECT n, IF(n=1,3,n+1), CONCAT('Episode ', n), 'Original description',
+               IF(n=173,'exxx','Original summary'),
+               IF(n=69,'ohttps://example.test/private-episode','https://example.test/episode'),
+               IF(n=193,' https://example.test/private-image.jpg','https://example.test/image.SVG?width=32'),
+               IF(n=117,'7','Published'), '2020-01-01', 1 FROM ids;
     """)
-    check("117\t118\t7" in run(script("00-preflight.sql")), "unsupported status missing from preflight")
+    preflight = script("00-preflight.sql")
+    findings = run("SET SESSION TRANSACTION READ ONLY; START TRANSACTION;\n" + preflight + "ROLLBACK;")
+    check("117\t118\t7" in findings.splitlines(), "unsupported status missing from preflight")
+    check({line for line in findings.splitlines() if line.endswith(
+        ("\tepisode_url", "\timage_url", "\tshort_description", "\tduplicate_episode_number"))} == {
+        "69\t70\tepisode_url", "173\t174\tshort_description", "193\t194\timage_url",
+        "1\t3\tduplicate_episode_number", "2\t3\tduplicate_episode_number",
+    }, "historical editor or duplicate number findings differ")
+    check("private-" not in findings, "preflight exposed a historical URL")
     guard = script("guard.sql")
     settings = """SET @expected_database='rehearsal', @expected_server_uuid=@@server_uuid,
         @expected_episodes=209, @writers_paused=1, @backup_verified=1, @defer_playback=1;"""
@@ -79,7 +94,8 @@ def exercise(sql, dump, complete_at_start):
                 (private / f"{name}.sql").write_text(content)
             return assemble(phase, private)
 
-    snapshot = "SELECT Id,Number,Title,Description,Status,PublishedAt,CategoryId,UpdatedAt FROM Episode ORDER BY Id;"
+    snapshot = """SELECT Id,Number,Title,Description,ShortDescription,Url,ImageUrl,
+                         Status,PublishedAt,CategoryId,UpdatedAt FROM Episode ORDER BY Id;"""
     before = run(snapshot)
     sql("restored", dump("rehearsal"))
     check(sql("restored", snapshot) == before, "restore differs")

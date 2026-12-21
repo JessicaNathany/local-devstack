@@ -12,6 +12,8 @@ This maintenance path covers catalog identifiers, episode versions and ordered g
 2. Resolve orphan categories and unsupported statuses through separate reviewed corrections. The development snapshot had status `7` on ID 117. Neither that ID nor its intended visibility is assumed here. No batch remaps statuses. Repeat preflight after corrections.
 3. Pause all writers, including engagement counters. Restore and compare a frozen backup before proceeding. Keep schema definitions, counts, the original inventory, decisions, identity maps, SQL and results in a restricted directory outside Git. Use a fresh directory per attempt. Obtain separate production approval before applying any batch to a live target.
 
+Review historical editor findings by episode ID. The SQL flags likely validation failures, so confirm them in the release editor on the restore and track corrections separately. Check duplicate episode numbers in the client without renumbering the catalog automatically. The preflight reports field names without exposing URL values. Playback gaps are reported by the playback inventory after expansion and can remain through cutover.
+
 From this directory set `umask 077` and point `$private` at the restricted directory. Create `$private/settings.sql` with literal values from the reviewed preflight. Leave flags at zero until their evidence is verified. Never derive expected values from the current connection at execution time.
 
 ```sql
