@@ -28,101 +28,101 @@ null,
 '2030-12-31 00:00:00', 'published', 1, NOW(), NOW(), 3);
 
 -- insert Category
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Arquitetura e Patterns', NOW(), NOW()); -- 1
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Arquitetura e Patterns', 'arquitetura-e-patterns', NOW(), NOW()); -- 1
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Arquitetura de Software', NOW(), NOW()); -- 2
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Arquitetura de Software', 'arquitetura-de-software', NOW(), NOW()); -- 2
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Banco de Dados', NOW(), NOW()); -- 3
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Banco de Dados', 'banco-de-dados', NOW(), NOW()); -- 3
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Carreira', NOW(), NOW()); -- 4
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Carreira', 'carreira', NOW(), NOW()); -- 4
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Ciência', NOW(), NOW()); -- 5
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Ciência', 'ciencia', NOW(), NOW()); -- 5
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Cloud', NOW(), NOW()); -- 6
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Cloud', 'cloud', NOW(), NOW()); -- 6
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Cybersecurity', NOW(), NOW()); -- 7
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Cybersecurity', 'cybersecurity', NOW(), NOW()); -- 7
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Data Analytics', NOW(), NOW()); -- 8
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Data Analytics', 'data-analytics', NOW(), NOW()); -- 8
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Devs e Empreendedores', NOW(), NOW()); -- 9
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Devs e Empreendedores', 'devs-e-empreendedores', NOW(), NOW()); -- 9
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('DevOps', NOW(), NOW()); -- 10
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('DevOps', 'devops', NOW(), NOW()); -- 10
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('DevOps e Infraestrutura', NOW(), NOW()); -- 11
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('DevOps e Infraestrutura', 'devops-e-infraestrutura', NOW(), NOW()); -- 11
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt) 
-VALUES('Entrevistas', NOW(), NOW()); -- 12
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Entrevistas', 'entrevistas', NOW(), NOW()); -- 12
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Frameworks e bibliotecas', NOW(), NOW()); -- 13
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Frameworks e bibliotecas', 'frameworks-e-bibliotecas', NOW(), NOW()); -- 13
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Fintechs e Startups', NOW(), NOW()); -- 14
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Fintechs e Startups', 'fintechs-e-startups', NOW(), NOW()); -- 14
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Games', NOW(), NOW()); -- 15
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Games', 'games', NOW(), NOW()); -- 15
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('IOT', NOW(), NOW());  -- 16
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('IOT', 'iot', NOW(), NOW());  -- 16
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt) 
-VALUES('Linguagens de programação', NOW(), NOW()); -- 17
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Linguagens de programação', 'linguagens-de-programacao', NOW(), NOW()); -- 17
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Machine learning e AI', NOW(), NOW()); -- 18
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Machine learning e AI', 'machine-learning-e-ai', NOW(), NOW()); -- 18
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Métodos Ágeis', NOW(), NOW()); -- 19
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Métodos Ágeis', 'metodos-ageis', NOW(), NOW()); -- 19
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Mobile', NOW(), NOW()); -- 20
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Mobile', 'mobile', NOW(), NOW()); -- 20
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Open Source', NOW(), NOW());  -- 21
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Open Source', 'open-source', NOW(), NOW());  -- 21
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Programas não técnicos', NOW(), NOW()); -- 22
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Programas não técnicos', 'programas-nao-tecnicos', NOW(), NOW()); -- 22
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Streaming', NOW(), NOW()); -- 23
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Streaming', 'streaming', NOW(), NOW()); -- 23
 
-INSERT INTO Category(Name, CreatedAt, UpdatedAt)
-VALUES('Tecnologia das empresas', NOW(), NOW()); -- 24
+INSERT INTO Category(Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Tecnologia das empresas', 'tecnologia-das-empresas', NOW(), NOW()); -- 24
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Testes/QA', NOW(), NOW());  -- 25
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Testes/QA', 'testes-qa', NOW(), NOW());  -- 25
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('UX', NOW(), NOW()); -- 26
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('UX', 'ux', NOW(), NOW()); -- 26
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Criptomoedas e Blockchain', NOW(), NOW()); -- 27
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Criptomoedas e Blockchain', 'criptomoedas-e-blockchain', NOW(), NOW()); -- 27
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('IA', NOW(), NOW()); -- 28
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('IA', 'ia', NOW(), NOW()); -- 28
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Comunidades tecnologia', NOW(), NOW()); -- 29
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Comunidades tecnologia', 'comunidades-tecnologia', NOW(), NOW()); -- 29
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Softwares e Ferramentas', NOW(), NOW()); -- 30
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Softwares e Ferramentas', 'softwares-e-ferramentas', NOW(), NOW()); -- 30
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Conceitos e Metodologias', NOW(), NOW()); -- 31
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Conceitos e Metodologias', 'conceitos-e-metodologias', NOW(), NOW()); -- 31
 
-INSERT INTO Category (Name, CreatedAt, UpdatedAt)
-VALUES('Outros', NOW(), NOW()); -- 32
+INSERT INTO Category (Name, `Key`, CreatedAt, UpdatedAt)
+VALUES('Outros', 'outros', NOW(), NOW()); -- 32
 
 -- Insert Contact
 INSERT INTO Contact (Name, Email, Message, MessageDate, CreatedAt) 
@@ -131,9 +131,14 @@ VALUES('Walter White', 'w.white@example.com', 'Mensagem de contato', NOW(), NOW(
 INSERT INTO Contact (Name, Email, Message, MessageDate, CreatedAt) 
 VALUES('Jhon Snow', 'j.snow@example.com', 'Mensagem de contato', NOW(), NOW());
 
+-- Local-only playback fixture (a two-second CC0 MP3 from MDN).
+-- Production backfills require each episode's own verified media.
+SET @episode_fixture_audio_url = 'https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3';
+
 -- Insert Episode
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-1-entrevista-macoratti', @episode_fixture_audio_url, 2,
           '#1 Entrevista Macoratti',
           '<p>Entrevista com Jos&eacute; Carlos Macoratti um dos mais influentes desenvolvedor, educador e MVP da &aacute;rea .Net Framework. Com milhares de artigos criados, v&iacute;deos-ulas e tutoriais sobre a tecnologia .Net<br /><br /><strong>Participantes</strong></p>
            <p>J&eacute;ssica Nathany (Desenvolvedora backend&nbsp; e&nbsp; host)<br />LinkedIn:<a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener"><span>&nbsp;</span>https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github:<span>&nbsp;</span><a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener">https://github.com/JessicaNathany</a><br />Medium:<span>&nbsp;</span><a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener">https://medium.com/@JessicaNathanyF</a></p>
@@ -143,8 +148,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/100b9475-c241-4e36-b4c5-244dfdc795f7entrevista-macoratti.jpg',
           '2017-03-14 01:00:00', '["entrevista", "dotnet"]', 'published', 1, 12, 3125, 1197, '2017-03-14 15:10:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-2-entrevista-com-carla-de-bona', @episode_fixture_audio_url, 2,
           '#2 Entrevista com  Carla  De Bona',
           '<p>Entrevistamos a Carla De Bona pra falar pra gente um pouquinho mais sobre UX.</p>
           <p><strong>Links</strong></p>
@@ -174,8 +180,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/74421341-bdb8-4cae-8d17-9cd97b5faa0eentravista-carla-de-bona.jpg',
           '2017-03-21 20:10:51', '["ux", "entrevista", "design"]', 'published', 2, 26, 2972, 1182, '2017-03-21 20:10:51', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-3-qa-e-testes-com-carol-abdo', @episode_fixture_audio_url, 2,
           '#3 QA e Testes com Carol Abdo',
           '<p>Entrevista sobre a &aacute;rea de qualidade com a Carol Abdo e vamos falar um pouco sobre QA</p>
           <p><strong>Links</strong></p>
@@ -194,8 +201,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/5850950f-ea9a-479a-a718-5ffcc5d10344qa-testes.jpg',
           '2017-04-03 12:30:01', '["testes", "QA", "QE"]', 'published', 3, 25, 2770, 1211, '2017-03-14 15:10:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-4-mulheres-no-ti-e-comunidades-digitais', @episode_fixture_audio_url, 2,
           '#4 Mulheres no TI e Comunidades Digitais',
           '<p>&Eacute; com muito prazer que trouxemos duas grandes guerreiras para falar sobre seus trabalhos, comunidades, influ&ecirc;ncias e empoderamento feminino na &aacute;rea de tecnologia e como continua crescendo cada vez mais. Estamos hoje com, Vanessa Tonini e Carine Ross organizadoras do MariaLab.</p>
           <p><strong>Links</strong></p>
@@ -217,8 +225,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/334559c6-2494-4d81-8742-a8ef410079c0mulheres-ti.jpg',
           '2017-05-10 21:15:55', '["carreira", "mulheres TI", "comunidade"]', 'published', 4, 22, 2755, 1170, '2017-05-10 21:15:55', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-5-aplicacoes-multiplataforma-xamarin-com-angelo-belchior', @episode_fixture_audio_url, 2,
           '#5 Aplicações Multiplataforma Xamarin com Angelo Belchior',
           '<p>Entrevista com Angelo Belchior desenvolvedor h&aacute; 15 anos com larga experi&ecirc;ncia em projetos Desktop, Web, Mobile utilizando Xamarin e agora se aventura no mundo de Servi&ccedil;os Cognitivos e Bots, . <br />&Eacute;?Microsoft MVP em Visual Studio and Technologies, MCPD?em Web e &eacute; Lead Software Developer na ESX <br /><br /><strong>Links:</strong></p>
           <ul>
@@ -243,8 +252,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/31f55613-2734-4797-b0f3-b4cc25233b6daplicacoes-xamarin.jpg',
           '2017-04-23 00:00:00', '["xamarin", "mobile", "dotnet"]', 'published', 5, 20, 2813, 1171, '2017-04-23 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-6-por-tras-da-linguagem-python-com-regis-santos-e-eduardo-mendes', @episode_fixture_audio_url, 2,
           '#6 Por trás da linguagem Python com Regis Santos e Eduardo Mendes',
           '<p>Neste programa vamos falar sobre a linguagem Python e suas principais caracter&iacute;stias, vantagens e desvantagens.<br /><br /><strong>Links:</strong></p>
           <ul>
@@ -266,8 +276,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/590b31fc-d7e2-4564-a167-54989c2fec6epython.jpg',
           '2017-06-18 00:00:00', '["python"]', 'published', 6, 17, 2776, 1195, '2017-06-18 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-7-entrevista-com-filipe-dornelas-data-analitycs', @episode_fixture_audio_url, 2,
           '#7 Entrevista com Filipe Dornelas Data Analitycs',
           '<p>Hoje a grava&ccedil;&atilde;o foi no est&uacute;dio da Lambda3 e entrevistamos Giovanni Bassi que abriu as portas da empresa e nos contou, como pessoas que s&atilde;o apaixonadas por inova&ccedil;&atilde;o realizam grandes mudan&ccedil;as, trazendo suas melhores id&eacute;ias e colocando em pr&aacute;tica. Acompanhem e compartilhem!!</p>
           <p style="text-align: justify;"><strong>Assuntos abordados no tema</strong></p>
@@ -292,8 +303,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f7d8016c-8534-4229-bf66-38d51ec81b10data-analytics.jpg',
           '2017-07-27 00:00:00', '["BI", "data analytics", "data science"]', 'published', 7, 12, 2825, 1211, '2017-07-27 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-8-desenvolvimento-de-software-metodos-ageis-e-cultura-lambda3', @episode_fixture_audio_url, 2,
           '#8 Desenvolvimento de Software, Métodos Ágeis e cultura Lambda3',
           '<p>Hoje a grava&ccedil;&atilde;o foi no est&uacute;dio da Lambda3 e entrevistamos Giovanni Bassi que abriu as portas da empresa e nos contou, como pessoas que s&atilde;o apaixonadas por inova&ccedil;&atilde;o realizam grandes mudan&ccedil;as, trazendo suas melhores id&eacute;ias e colocando em pr&aacute;tica. Acompanhem e compartilhem!!</p>
           <p style="text-align: justify;"><strong>Assuntos abordados no tema</strong></p>
@@ -318,8 +330,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/65c2dd5d-0626-45e5-a381-192659f9884ccultura-lambda3.jpg',
           '2017-08-06 00:00:00', '["Lambda3", "desenvolviemnto de software", "métodos ágeis"]', 'published', 8, 1, 2666, 1102, '2017-08-06 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-9-entrevista-sergio-gama-chatbots-e-watson', @episode_fixture_audio_url, 2,
           '#9 Entrevista Sérgio Gama ChatBots e Watson',
           '<p>Engenheiro de automa&ccedil;&atilde;o com mais de 25 anos de experi&ecirc;ncia em TI como desenvolvedor, analista de sistemas, consultoria, arquiteto de solu&ccedil;&otilde;es, gerente de projetos e gerente de opera&ccedil;&otilde;es. 15 anos no setor financeiro, como arquiteto de solu&ccedil;&otilde;es, especialista em EDM, BPM, aplica&ccedil;&otilde;es distribu&iacute;das e solu&ccedil;&otilde;es backoffice para bancos. 8 anos como arquiteto de solu&ccedil;&otilde;es, gerente de projetos e gerente de opera&ccedil;&otilde;es de seguros e solu&ccedil;&otilde;es de pens&otilde;es privadas, com solu&ccedil;&otilde;es implantadas no Brasil, China e &Iacute;ndia, respons&aacute;veis ??pela arquitetura, desenvolvimento, entrega e suporte</p>
           <p><strong>Links</strong></p>
@@ -336,8 +349,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0162351f-4572-4f10-85d7-d25f913c7b48chatbot-watson.jpg',
           '2017-08-15 00:00:00', '["chatbot", "watson"]', 'published', 9, 12, 2661, 1102, '2017-05-10 21:15:55', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-10-hackaton-entrevista-marcia-golfieri', @episode_fixture_audio_url, 2,
           '#10 Hackaton - entrevista Márcia Golfieri',
           '<p>O assunto de hoje &eacute; Hackaton com Marcia Golfieri, acompanhe. Compartilhe conhecimento!<br /><br /><br />J&eacute;ssica Nathany (Software Developer&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedln J&eacute;ssica">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="Github J&eacute;ssica">https://github.com/JessicaNathany</a><br />Medium: <a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener" title="Medium J&eacute;ssica">https://medium.com/@JessicaNathanyF</a></p>
           <p>Marcia Golfieri (L&iacute;der de Intelig&ecirc;ncia de Mercado e Inova&ccedil;&atilde;o na Valid SA)<br />LinkedIn:<a href="https://www.linkedin.com/in/marciagolfieri/" target="_blank" rel="noopener" title="Linkedln M&aacute;rcia Golfieri">https://www.linkedin.com/in/marciagolfieri/</a></p>
@@ -347,8 +361,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/83ce185f-faf4-428a-aab6-3a121c28e332blue-hack.jpg',
           '2017-08-22 00:00:00', '["hackaton", "inovação", "mercado"]', 'published', 10, 12, 2719, 1168, '2017-08-22 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-11-inovacao-e-midias-digitais-com-tatti-maeda', @episode_fixture_audio_url, 2,
           '#11 Inovação e Mídias Digitais com Tatti Maeda',
           '<p>Hoje vamos falar sobre Social Media e o porder por tr&aacute;s das m&iacute;das para seu neg&oacute;cio e seus projetos.</p>
           <p>Links:&nbsp;</p>
@@ -370,8 +385,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/b0db1908-0c38-4e2a-8b08-466d41800266midias-digitais.jpg',
           '2017-09-12 00:00:00', '["mídias digitais", "inovação", "comportamento"]', 'published', 11, 22, 2686, 1175, '2017-09-12 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-12-design-de-chatbot-com-carla-de-bona', @episode_fixture_audio_url, 2,
           '#12 Design de Chatbot com Carla De Bona',
           '<p>Entrevista de hoje &eacute; com a Carla De Bona e vamos falar sobre UX.</p>
           <p></p>
@@ -393,8 +409,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/4d706ce3-52c3-4ed3-a180-cba2eafd7c34design-chatbot.jpg',
           '2017-03-21 20:10:51', '["chatbot", "design", "UX"]', 'published', 12, 26, 2722, 1148, '2017-03-21 20:10:51', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-13-streaming', @episode_fixture_audio_url, 2,
           '#13 - Streaming',
           '<p>Quais são os serviços Streaming ? Streaming vídeo (Netflix, Amazon Prime Video, HBOGo e Youtube)? Streaming música (Spotify, Deezer, GrooveShark, Rara, Rdio e Soundcloud)? Streaming cursos online (Alura, Udemy, Udacity etc)? Infraestrutura e custos para empresa Lei sobre Imposto Sobre imposto Serviço para straming  Links: aws.amazon.com/pt/streaming-data/ ttp://sao-paulo.estadao.com.br/noticias/ger…,70002009054</p',
           'O tema hoje é não técnico, vamos falar sobre streaming e o que mudou em nosso comportamento.',
@@ -402,8 +419,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/8793dcfa-2f7b-41cf-a802-725a2349889bstreaming.jpg',
           '2017-10-17 00:00:00', '["streaming", "vídeo", "música"]', 'published', 13, 22, 2745, 1174, '2017-05-10 21:15:55', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-14-games-e-desenvolvimento-zelda-nao-e-tibia', @episode_fixture_audio_url, 2,
           '#14 - Games e desenvolvimento - Zelda não é Tibia!',
           '<p>Nesta grava&ccedil;&atilde;o vamos tratar de um assunto muito divertido e viciante, games. Vamos fazer um bate papo sobre games antigos, games atuais, consoles, novidades do mercado e muito mais. Entrevistamos Anderson Ara&uacute;jo que explica como &eacute; o mercado de trabalho de um desenvolvedor de games.<br /><br /><strong>Assuntos abordado</strong></p>
           <ul>
@@ -429,8 +447,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/a729ad5e-5e0c-44a4-8992-5058344798c3games.jpg',
           '2017-10-07 00:00:00', '["games", "desenvolvimento", "desenvolvedor game"]', 'published', 14, 22, 2750, 1188, '2017-10-07 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-15-machine-learning-entrevista-com-ahirton-lopes', @episode_fixture_audio_url, 2,
           '#15 Machine Learning entrevista com Ahirton Lopes',
           '<p>Conversamos com Ahirton Lopes&nbsp; que vai contar um pouco pra gente sobre IA, e vamos conhecer alguns dos seus projetos.<br /><br /><strong>Links</strong></p>
           <ul>
@@ -449,8 +468,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/248ce1e7-2fa6-4025-9551-c31d0767d2a3machine-learning.jpg',
           '2017-11-17 00:00:00', '["IA", "machine learning"]', 'published', 15, 18, 2736, 1212, '2017-11-17 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-17-criptomoedas-iota-nao-yoda', @episode_fixture_audio_url, 2,
           '#17 Criptomoedas - IOTA, Não Yoda!',
           '<p>E no epis&oacute;dio de hoje falaremos sobre criptomoedas.</p>
           <p><strong>Assuntos abordados</strong></p>
@@ -475,8 +495,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f4312cf5-49e3-4a95-a9c0-97671938c2a8criptomoedas.jpg',
           '2018-02-05 00:00:00', '["games", "desenvolvimento", "desenvolvedor game"]', 'published', 17, 27, 2717, 1166, '2018-02-05 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-18-docker-com-giovanni-bassi', @episode_fixture_audio_url, 2,
           '#18 Docker com Giovanni Bassi',
           '<p>Docker n&atilde;o &eacute; um sistema de virtualiza&ccedil;&atilde;o tradicional. Enquanto em um ambiente de virtualiza&ccedil;&atilde;o tradicional n&oacute;s temos um OS completo e isolado, dentro do Docker n&oacute;s temos recursos isolados que utilizamos bibliotecas de Kernel em comum (entre hosts e container), isso &eacute; poss&iacute;vel pois o Docker utiliza o backend o nosso conhecido LXC.<br /><br />Assuntos abordados</p>
           <ul>
@@ -509,8 +530,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0915c085-7937-4960-be64-7376cac92bebdocker.jpg',
           '2018-02-20 00:00:00', '["docker", "kubernetes"]', 'published', 18, 10, 2753, 1167, '2018-02-20 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-19-filmes-com-ai-e-explosao-carro-e-mulherio', @episode_fixture_audio_url, 2,
           '#19 Filmes com AI - É explosão, carro e mulherio',
           '<p>Intelig&ecirc;ncia Artificial (IA) &eacute; um ramo da ci&ecirc;ncia da computa&ccedil;&atilde;o que se prop&otilde;e a elaborar dispositivos que simulem a capacidade humana de raciocinar, perceber, tomar decis&otilde;es e resolver problemas, enfim, a capacidade de ser inteligente<br /><br />Assuntos abordados</p>
           <ul>
@@ -535,8 +557,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/467b0bdc-23c4-4c9a-a7ba-557b33c82f41filmes-ai.jpg',
           '2018-05-15 00:00:00', '["inteligencia artificial", "filmes", "tecnologia"]', 'published', 19, 28, 2743, 1001, '2018-05-15 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-20-mulheres-ti-e-comunidades', @episode_fixture_audio_url, 2,
           '#20 - Mulheres, TI e Comunidades',
           '<p>As mulheres est&atilde;o ganhando cada vez mais espa&ccedil;o no setor de tecnologia, e para n&atilde;o dizer apenas no setor de tecnologia muitas outras &aacute;reas tamb&eacute;m est&atilde;o dando mais espa&ccedil;o tamb&eacute;m as mulheres. E nesse podcast nosso foco hoje &eacute; fazer uma grava&ccedil;&atilde;o sobre a mulher na tecnologia e carreiras, vamos discutir, debater e trocar id&eacute;ias sobre o assunto. Essa &eacute; nossa homenagem ao m&ecirc;s da mulher. Espero que gostem!<br /><br /><strong>Assuntos&nbsp;</strong></p>
           <ul>
@@ -563,8 +586,9 @@ VALUES(
           'https://s3.console.aws.amazon.com/s3/object/cafedebug-uploads?region=us-east-2&prefix=334559c6-2494-4d81-8742-a8ef410079c0mulheres-ti.jpg',
           '2018-03-21 00:00:00', '["mulheres", "tecnologia", "diversidade"]', 'published', 20, 22, 2167, 1174, '2018-03-21 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-21-iot-internet-dos-trem', @episode_fixture_audio_url, 2,
           '#21 IOT - Internet dos "Trem"',
           '<p>A &ldquo;Internet das Coisas&rdquo; (IOT) se refere a uma revolu&ccedil;&atilde;o tecnol&oacute;gica que tem como objetivo conectar os itens usados do dia a dia &agrave; rede mundial de computadores. Cada vez mais surgem eletrodom&eacute;sticos, meios de transporte e at&eacute; mesmo t&ecirc;nis, roupas e ma&ccedil;anetas conectadas &agrave; Internet e a outros dispositivos, como computadores e smartphones. (Techtudo)<br /><br /><strong>Assuntos abordados</strong></p>
           <ul>
@@ -593,8 +617,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/de444746-db78-4d52-a554-24bdc70d6d06iot.jpg',
           '2018-04-03 00:00:00', '["iot", "internet das coisas", "cidades inteligentes"]', 'published', 21, 16, 2874, 1289, '2018-04-03 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-22-bancos-de-dados-nosql', @episode_fixture_audio_url, 2,
           '#22 - Bancos de Dados NOSQL',
           '<p>Bancos de dados NoSQL<br /><br />NoSQL (Not Only SQL - N&atilde;o Somente SQL) &eacute; um termo gen&eacute;rico utilizado para chamar uma classe definida de bancos de dados. O termo NoSQL foi re-introduzido no in&iacute;cio de 2009 por um funcion&aacute;rio do Rackspace, Eric Evans, quando Johan Oskarsson da Last.fm queria organizar um evento para discutir bancos de dados open source distribu&iacute;dos. (Wikip&eacute;dia).</p> <p><br /><strong>Assuntos abordados&nbsp;</strong></p> <ul> <li>O que s&atilde;o bancos de dados NoSQL?</li> <li>Qual a diferen&ccedil;a entre bancos relacionais x n&atilde;o-relacionais?</li> <li>Conceitos ACID</li> <li>Comentar sobre Modelos de bancos (orientado a documento, orientado a coluna, orientado a grafo e orientado a chave)<br />Empresas e aplica&ccedil;&otilde;es que utilizam NoSQL (Netflix, Twitter, Facebook, Twitter etc..)</li> <li>Quando aplicar NoSql na sua aplica&ccedil;&atilde;o?</li> <li>Vale a pena manter o SQL na sua aplica&ccedil;&atilde;o?</li> <li>Mercado de trabalho para profissionais da &aacute;rea</li> </ul> <p><br /><strong>Links</strong>&nbsp;</p> <ul> <li><a href="https://pt.wikipedia.org/wiki/NoSQL" target="_blank" rel="noopener" title="Wikipedia NoSQL">https://pt.wikipedia.org/wiki/NoSQL</a></li> <li><a href="https://pt.wikipedia.org/wiki/ACID" target="_blank" rel="noopener" title="Wikip&eacute;dia ACID">https://pt.wikipedia.org/wiki/ACID</a></li> <li><a href="http://www.portaldba.com.br/utilizacao-de-bancos-de-dados-nosql-em-aplicacoes-corportativas/" target="_blank" rel="noopener" title="PortalDBA utiliza&ccedil;&atilde;o de bancos nosql">http://www.portaldba.com.br/utilizacao-de-bancos-de-dados-nosql-em-aplicacoes-corportativas/</a></li> <li><a href="http://bdm.unb.br/bitstream/10483/7716/1/2013_DiogoAraujoPachecoWanzeller.pdf" target="_blank" rel="noopener" title="Dbm.unb nosql">http://bdm.unb.br/bitstream/10483/7716/1/2013_DiogoAraujoPachecoWanzeller.pdf</a><br /><a href="http://nosql-database.org/" title="NoSQL database.org">http://nosql-database.org/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin do Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Daniela Monteiro (DBA Microsoft MVP | Senior Data Architect )<br />Linkedin: <a href="https://www.linkedin.com/in/danimonteirodba/" target="_blank" rel="noopener" title="Linkedin Dani Monteiro">https://www.linkedin.com/in/danimonteirodba/</a><br /><br />Jhonathan Soares (.Net Architect na Vortx Microsoft MVP e MongoDB Evangelist )<br /><br />Linkedin:<a href="https://www.linkedin.com/in/jhonathansouza/" target="_blank" rel="noopener" title="Linkedin Jhonathan Soares">https://www.linkedin.com/in/jhonathansouza/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'O que você entende por Bancos NoSQL? Quais as vantagens e desvantagens? Conversamos com Jhonathan Soares e Daniela Monteiro pra falar justamente disso e explicar um pouco mais sobre o NoSQL.',
@@ -602,8 +627,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/29a8e531-87d0-4f31-9e24-fbe0bc8d9e57nosql.jpg',
           '2017-10-07 00:00:00', '["nosql", "bancos de dados", "desenvolvimento"]', 'published', 22, 3, 2773, 1223, '2018-05-07 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-23-toda-ideia-de-produtividade-comeca-com-o-trello', @episode_fixture_audio_url, 2,
           '#23 Toda ideia de produtividade começa com o Trello',
           '<p>A produtividade &eacute; basicamente definida como a rela&ccedil;&atilde;o entre a produ&ccedil;&atilde;o e os factores de produ&ccedil;&atilde;o utilizados. A produ&ccedil;&atilde;o &eacute; definida como os bens produzidos. Os fatores de produ&ccedil;&atilde;o s&atilde;o definidos como sejam pessoas, m&aacute;quinas, materiais e outros. (Wikip&eacute;dia)<br /><br /><strong>Assuntos abordados&nbsp;</strong></p> <ul> <li>Produtividade e Procrastina&ccedil;&atilde;o</li> <li>Acumulo de informa&ccedil;&atilde;o contribui pra procrastina&ccedil;&atilde;o?</li> <li>Mudan&ccedil;a de h&aacute;bitos</li> <li>Ferramentas</li> </ul> <p><strong>Links&nbsp;</strong></p> <ul> <li><a href="https://marketingdeconteudo.com/ferramentas-de-produtividade-para-marketing/">https://marketingdeconteudo.com/ferramentas-de-produtividade-para-marketing/</a></li> <li><a href="http://vidadestartup.org/procrastinar/">http://vidadestartup.org/procrastinar/</a></li> <li><a href="http://www.fiverrbrasil.com.br/como-evitar-distracoes-e-manter-o-foco/">http://www.fiverrbrasil.com.br/como-evitar-distracoes-e-manter-o-foco/</a></li> <li>Cursos de h&aacute;bitos Alura: <a href="https://www.alura.com.br/curso-online-habitos">https://www.alura.com.br/curso-online-habitos</a></li> <li>Artigo blogalura <a href="http://blog.alura.com.br/o-dia-a-dia-de-um-profissional-que-aprende-o-calendario-de-estudo/">http://blog.alura.com.br/o-dia-a-dia-de-um-profissional-que-aprende-o-calendario-de-estudo/</a></li> <li>Aprendendo a aprender artigo para ajudar a criar m&eacute;todos para aprendizagem <a href="https://pt.linkedin.com/pulse/aprendendo-aprender-jessica-nathany-carvalho-freitas">https://pt.linkedin.com/pulse/aprendendo-aprender-jessica-nathany-carvalho-freitas</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="A%20produtividade &eacute; basicamente definida como a rela&ccedil;&atilde;o entre a produ&ccedil;&atilde;o e os factores de produ&ccedil;&atilde;o utilizados. A produ&ccedil;&atilde;o &eacute; definida como os bens produzidos. Os fatores de produ&ccedil;&atilde;o s&atilde;o definidos como sejam pessoas, m&aacute;quinas, materiais e outros. (Wikip&eacute;dia)  Assuntos abordados&nbsp;   Produtividade e Procrastina&ccedil;&atilde;o Acumulo de informa&ccedil;&atilde;o contribui pra procrastina&ccedil;&atilde;o? Mudan&ccedil;a de h&aacute;bitos Ferramentas  Links&nbsp;  https://marketingdeconteudo.com/ferramentas-de-produtividade-para-marketing/ http://vidadestartup.org/procrastinar/ http://www.fiverrbrasil.com.br/como-evitar-distracoes-e-manter-o-foco/ Cursos de h&aacute;bitos Alura: https://www.alura.com.br/curso-online-habitos Artigo blogalura http://blog.alura.com.br/o-dia-a-dia-de-um-profissional-que-aprende-o-calendario-de-estudo/ Aprendendo a aprender artigo para ajudar a criar m&eacute;todos para aprendizagem https://pt.linkedin.com/pulse/aprendendo-aprender-jessica-nathany-carvalho-freitas    Participantes  J&eacute;ssica Nathany (Developer e Host) Linkedin: https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/  Austin Felipe (Developer e Co-Host) Linkedin: https://www.linkedin.com/in/austinfelipe/  Douglas Pires (Developer e Co-Host) Linkedin: https://www.linkedin.com/in/dpiresvilela/  Yunnes Abdul (Co-Host e Editor) Linkedin: https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/  D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin do Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin do Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Hoje vamos falar sobre produtividade e como parar de procrastinar e ser mais objetivos, existem ferramentas aplicativos que nos ajudam a manter o foco? Vem a gente!',
@@ -611,8 +637,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/b0f9eff3-70e3-420f-916d-172c88cec9dbprodutividade.jpg',
           '2018-07-08 10:00:00', '["produtividade", "ferramentas"]', 'published', 23, 22, 2750, 1188, '2018-07-08 10:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-24-startups-e-aceleradoraso', @episode_fixture_audio_url, 2,
           '#24 Startups e Aceleradoraso',
           '<p>O assunto de hoje &eacute; Startup. Uma Startup &eacute; uma empresa emergente que tem como objetivo desenvolver um modelo de neg&oacute;cio escal&aacute;vel, repet&iacute;vel, em condi&ccedil;&otilde;es de extrema incerteza, ao redor de um produto, servi&ccedil;o, processo ou plataforma. (Wikip&eacute;dia).<br /><br /><strong>Assuntos abordados</strong>&nbsp;</p> <ul> <li>O que s&atilde;o startups e aceleradoras?</li> <li>Quando &eacute; hora de uma startup ter uma aceleradora?</li> <li>Qual o papel das incubadoras?</li> <li>O que s&atilde;o anjos?</li> <li>O que &eacute; uma Scale-up?</li> <li>O que &eacute; uma empresa Unic&oacute;rnio?</li> <li>Quais as formas de uma startup conseguir dinheiro?</li> <li>O que s&atilde;o empresas Copycats?</li> </ul> <p></p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Software Developer Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Valentim Biazotti (CEO e Fundador da Worth a Million)<br />Linkedin: <a href="https://www.linkedin.com/in/valentim-biazotti/" target="_blank" rel="noopener" title="Linkedin do Valetim Briazotti">https://www.linkedin.com/in/valentim-biazotti/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Hoje vamos falar sobre produtividade e como parar de procrastinar e ser mais objetivos, existem ferramentas aplicativos que nos ajudam a manter o foco? Vem a gente!',
@@ -620,8 +647,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/70c30031-4210-4088-bdbf-72a0f780ae75startups-aceleradoras.jpg',
           '2019-09-29 15:00:00', '["startups", "fintechs"]', 'published', 24, 14, 2745, 1230, '2019-09-29 15:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-25-fintechs-os-jetskis-do-mercado-financeiro', @episode_fixture_audio_url, 2,
           '#25 Fintechs - Os Jetskis do Mercado Financeiro',
           '<p>Fintech &eacute; tipo de startup que trabalha para inovar e otimizar servi&ccedil;os do setor financeiro. Essas empresas possuem custos operacionais muito mais baixos que de bancos tradicionais. Dentre muitas fintechs existentes, citamos algumas e seus respectivos servi&ccedil;os.</p> <p><br /><strong>Assuntos abordados&nbsp;</strong></p> <ul> <li>O que &eacute; Fintech</li> <li>Fintech e seus servi&ccedil;os: (Nubank, Digio, Meliuz, Original, Easyinvest, Rico, Foxbit e Guia Bolso, Vortx, )</li> <li>Servi&ccedil;os desde de (cashback) at&eacute; aux&iacute;lio em gest&atilde;o financeira</li> <li>Fintechs podem substituir bancos?</li> <li>Fintechs e Criptomoedas</li> <li>Mercado de trabalho em fintech sempre &ldquo;quente&rdquo;</li> </ul> <p><br /><strong>Links</strong>:</p> <ul> <li><a href="https://eusouempreendedor.com/fintech-mercado-financeiro/">https://eusouempreendedor.com/fintech-mercado-financeiro/</a></li> <li><a href="https://exame.abril.com.br/revista-exame/a-carteira-sem-fronteira/">https://exame.abril.com.br/revista-exame/a-carteira-sem-fronteira/</a></li> <li><a href="http://infograficos.estadao.com.br/focas-ubereconomia/servicos-financeiros-2.php">http://infograficos.estadao.com.br/focas-ubereconomia/servicos-financeiros-2.php</a></li> <li>http://infograficos.estadao.com.br/focas-ubereconomia/servicos-financeiros-2.php<br /><a href="https://www.youtube.com/watch?v=pPkNtN8G7q8">https://www.youtube.com/watch?v=pPkNtN8G7q8</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: https://www.linkedin.com/in/dpiresvilela/ <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Jhonatan Soares (Net Architect | Microsoft MVP)<br />Linkedin: <a href="https://www.linkedin.com/in/jhonathansouza/" target="_blank" rel="noopener" title="Linkedin Jhonatas Soares">https://www.linkedin.com/in/jhonathansouza/</a><br /><br />Diego Perez (Crypto Lawyer | STO &amp; TGE Consultant)<br />Linkedin: <a href="https://www.linkedin.com/in/diegoperezlatoex/" target="_blank" rel="noopener" title="Linkedin Diego Perez">https://www.linkedin.com/in/diegoperezlatoex/</a><br /><br />Carolina Ottoboni (Head Employee Experience na V&oacute;rtx DTVM)<br />Linkedin <a href="https://www.linkedin.com/in/carolina-ottoboni-419b7011/" target="_blank" rel="noopener" title="Linkedin Carolina Ottoboni">https://www.linkedin.com/in/carolina-ottoboni-419b7011/</a><br /><br />Pedro Naponoceno (Software Engineer)<br />Linkedin: <a href="https://www.linkedin.com/in/pedro-naponoceno?originalSubdomain=br" target="_blank" rel="noopener" title="Linkedin Pedro Naponoceno">https://www.linkedin.com/in/pedro-naponoceno?originalSubdomain=br</a><br /><br />Agradecimentos: Empresa V&oacute;rtx por ceder o espa&ccedil;o<br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Hoje vamos falar sobre as Fintechs e os alguns serviços financeiros que mais vem crescendo no momento. Será que as fintechs um dia poderão substituir os bancos?',
@@ -629,8 +657,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/044d3a49-4ef9-456a-b121-a5be945df959fintechs.jpg',
           '2019-01-25 21:15:00', '["startups", "fintechs"]', 'published', 25, 14, 2750, 1188, '2019-01-25 21:15:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-26-gestao-de-pessoas', @episode_fixture_audio_url, 2,
           '#26 Gestão de pessoas',
           '<p>Falamos muito em gest&atilde;o de projetos, qualidade de software, m&eacute;todos de desenvolvimento e etc. Mas nada disso funciona se n&atilde;o houver pessoas trabalhando coletivamente de maneira harm&ocirc;nica para fazer acontecer. Hoje nesta grava&ccedil;&atilde;o, falaremos sobre gest&atilde;o de pessoas.&nbsp;</p> <p><br /><strong>Assuntos abordados&nbsp;</strong></p> <ul> <li>Gest&atilde;o de pessoas</li> <li>N&ocirc;mades digitais</li> <li>Profissional do futuro</li> <li>Mudan&ccedil;a no mercado de trabalho e como lidar com pessoas</li> <li>Em um futuro onde as m&aacute;quinas substituiram metade da for&ccedil;a global de trabalho, como os profissionais v]ap conseguir se diferenciar das m&aacute;quinas e se permanecerem t&atilde;o humanos em um mundo t&atilde;o digital?</li> </ul> <p><br /><strong>Links</strong></p> <ul> <li>O profissional do futuro -&nbsp;<a href="https://www.youtube.com/watch?v=9G5mS_OKT0A&amp;t=121s" target="_blank" rel="noopener" title="V&iacute;deo youtube sobre o Profissional do Futuro">https://www.youtube.com/watch?v=9G5mS_OKT0A&amp;t=121s</a></li> <li>Site Runrun.it <a href="https://runrun.it/pt-BR" target="_blank" rel="noopener" title="Site Runrun It">https://runrun.it/pt-BR</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin do Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin do Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Valentina Garavaglia (Devesenvolvedora)<br />LinkedIn: <a href="https://www.linkedin.com/in/vaahxx/" target="_blank" rel="noopener" title="Linkedin da Valentina Garavaglia">https://www.linkedin.com/in/vaahxx/</a><br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Franklin Valadares (Empreendedor executivo l&iacute;der de produtos, tecnologia e neg&oacute;cios)<br />Linkedin: <a href="https://www.linkedin.com/in/franklinvaladares/" target="_blank" rel="noopener" title="Linkedin Franklin Valadares">https://www.linkedin.com/in/franklinvaladares/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Hoje nesta gravação, falaremos sobre gestão de pessoas. Quem é o profissional do futuro? Nômades digitais quem são? Onde vivem? Os cafés conseguem pagar as contas cheios de baduínos que pedem o expresso para ficar a manhã inteira no wi-fi?',
@@ -638,8 +667,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/e61bb0d9-f5a5-4476-a757-de5c412dcc3cgestao-pessoas.jpg',
           '2019-02-26 00:00:00', '["gestão de pessoas"]', 'published', 26, 22, 2772, 1194, '2019-02-26 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-27-a-evolucao-da-internet-algumas-historias-sobre-a-bolha', @episode_fixture_audio_url, 2,
           '#27 A evolução da Internet - Algumas histórias sobre a bolha',
           '<ul> <li> <p>A internet foi criada na d&eacute;cada de 60 tendo como objetivo usar a rede de computadores para pesquisas em universidades e fins militares. Da&iacute; por diante as coisas foram crescendo, crescendo e crescendo, e chegou um momento que a internet virou uma bolha.O termo bolha foi apelidado pelos pr&oacute;prios acionistas em refer&ecirc;ncia ao superaquecimento do mercado. O sentido que a bolha costuma crescer e inflar, por&eacute;m,&nbsp;<br /><br /><strong>Assuntos abordados</strong></p> <ul> <li>Uma breve hist&oacute;ria da internet</li> <li>A bolha da internet e quais empresas faliram e quais se tornaram gigantes hoje</li> <li>A web 2.0</li> <li>Deep web</li> <li>Servi&ccedil;os e tecnologias</li> <li>O que podemos esperar dessa grande rede?</li> <li>Excesso de conte&uacute;do n&atilde;o &eacute; bom!</li> <li>Streaming</li> <li>Ecommerce e sites de buscas</li> </ul> <p>Links:</p> <ul> <li>Document&aacute;rio: A Verdadeira Hist&oacute;ria da Internet A Bolha <a href="https://www.youtube.com/watch?v=DFT_8tg5LGE&amp;t=308s">https://www.youtube.com/watch?v=DFT_8tg5LGE&amp;t=308s</a></li> <li>Site Runrun.it <a href="https://runrun.it/pt-BR">https://runrun.it/pt-BR</a></li> <li>Livro Nicholas Carr (O que a internet est&aacute; fazendo com os nossos c&eacute;rebros A gera&ccedil;&atilde;o superficial)</li> </ul> </li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin do Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin do Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Valentina Garavaglia (Devesenvolvedora)<br />LinkedIn: <a href="https://www.linkedin.com/in/vaahxx/" target="_blank" rel="noopener" title="Linkedin da Valentina Garavaglia">https://www.linkedin.com/in/vaahxx/</a><br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Franklin Valadares (Empreendedor executivo l&iacute;der de produtos, tecnologia e neg&oacute;cios)<br />Linkedin: <a href="https://www.linkedin.com/in/franklinvaladares/" target="_blank" rel="noopener" title="Linkedin Franklin Valadares">https://www.linkedin.com/in/franklinvaladares/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Vamos voltar um pouco a história da internet e lembrar como foi seu crescimento, a bolha, empresas que cresceram com a bolha e empresas que simplesmente, deixou de existir mas acabou fortalecendo outras.',
@@ -647,8 +677,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1d2ef984-6983-4ae6-aa02-3a4c52a78c75evolucao-internet.jpg',
           '2019-03-27 06:55:00', '["internet", "história", "we.20"]', 'published', 27, 22, 2750, 1188, '2019-03-27 06:55:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-28-go-alem-do-hello-world', @episode_fixture_audio_url, 2,
           '#28 GO além do "hello world"',
           '<p>Neste programa iremos falar sobre a linguagem de programa&ccedil;&atilde;o Golang. Go &eacute; uma linguagem de programa&ccedil;&atilde;o criada pela Google e lan&ccedil;ada em c&oacute;digo livre em novembro de 2009.</p> <p><br /><strong>Assuntos abordados</strong></p> <ul> <li>O que &eacute; Golang? E quais s&atilde;o suas vantagens?</li> <li>Aplica&ccedil;&otilde;es que usam Golang, ambientes</li> <li>Mercado de trabalho (quem usam Go <a href="https://github.com/golang/go/wiki/GoUsers#brazil)">https://github.com/golang/go/wiki/GoUsers#brazil)</a></li> </ul> <p><br /><strong>Links</strong></p> <ul> <li><a href="https://golang.org" target="_blank" rel="noopener" title="Golang">https://golang.org</a></li> <li><a href="https://play.golang.org/" target="_blank" rel="noopener" title="Golang play">https://play.golang.org/</a></li> <li><a href="https://gophers.slack.com/" target="_blank" rel="noopener" title="Slack golang">https://gophers.slack.com/</a></li> <li><a href="https://www.meetup.com/golangbr/" target="_blank" rel="noopener" title="Meetup Golang">https://www.meetup.com/golangbr/</a></li> <li><a href="https://medium.com/trainingcenter/golang-d94e16d4b383" target="_blank" rel="noopener" title="Medium Golang artigos">https://medium.com/trainingcenter/golang-d94e16d4b383</a></li> <li><a href="https://medium.com/@jeffotoni/golang-simplificando-a-complexidade-o-inicio" target="_blank" rel="noopener" title="Medium Jeff artigo Golang">https://medium.com/@jeffotoni/golang-simplificando-a-complexidade-o-inicio</a></li> <li><a href="https://blog.golang.org/survey2018-results" target="_blank" rel="noopener" title="Blog Golang">https://blog.golang.org/survey2018-results</a></li> </ul> <p><br /><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: h<a href="ttps://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">ttps://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Marcela Sisiliani (Software Developer no Grupo Bandeirantes) <br />Twitter: @ma_sisiliani<br />LinkedIn: <a href="https://www.linkedin.com/in/masisiliani/" target="_blank" rel="noopener" title="Linkedin Marcela Sisiliani">https://www.linkedin.com/in/masisiliani/</a><br />Github: <a href="https://msisiliani.github.io" target="_blank" rel="noopener" title="Github Marcela">https://msisiliani.github.io</a></p> <p>Jefferson Otoni Lima (Developer e CEO &amp; Co-Fundador | S3wf &amp; S3commerce )<br />Linkedin: <a href="https://www.linkedin.com/in/jeffotoni/" target="_blank" rel="noopener" title="Linkedin Jefferson Otoni">https://www.linkedin.com/in/jeffotoni/</a><br />Twitter:&nbsp;@jeffotoni<br />Github:&nbsp;<a href="https://github.com/jeffotoni" target="_blank" rel="noopener" title="Github Jefferson Otoni">https://github.com/jeffotoni</a></p> <p>Francisco Oliveira (Senior Systems Analyst At Iron Mountain)<br />LinkedIn: <a href="https://www.linkedin.com/in/francisco-oliveira/" target="_blank" rel="noopener" title="Linkedin Francisco Oliveira">https://www.linkedin.com/in/francisco-oliveira/</a><br />Twitter: @delley_fx<br /><br />Diego dos Santos (Desenvolvedor @ Fliper)<br />Twitter: @diegosantosws<br />LinkedIn: <a href="https://www.linkedin.com/in/diego-dos-santos-ab208249/" target="_blank" rel="noopener" title="Linkedin Diedo dos Santos">https://www.linkedin.com/in/diego-dos-santos-ab208249/</a><br /><br />Guilherme Caruso (Sr. Software Engineer At Owl Docs)<br />Twitter: @guicaruso_<br />Github: <a href="https://github.com/GuilhermeCaruso" target="_blank" rel="noopener" title="Github Guilherme Caruso">https://github.com/GuilhermeCaruso</a><br />LinkedIn: <a href="https://www.linkedin.com/in/guilherme-caruso-ab960b137/" target="_blank" rel="noopener" title="Linkedin Guilherme Caruso">https://www.linkedin.com/in/guilherme-caruso-ab960b137/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Tivemos um time de peso nesta gravação, a galera da comunidade do GO veio participar de um bate papo pra falar sobre a linguagem e suas vantagens.',
@@ -656,8 +687,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/e44f22be-b8f2-4692-9c2d-fb5f58422509linguagem-go.jpg',
           '2019-05-21 00:00:00', '["linguagem de programação", "golang"]', 'published', 28, 13, 2750, 1188, '2019-05-21 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-29-vue-js', @episode_fixture_audio_url, 2,
           '#29 Vue.js',
           '<p>Nesta grava&ccedil;&atilde;o iremos conversar sobre os frameworks Js existente e suas principais fun&ccedil;&otilde;es. Onde e quando usar cada um e entender melhor como funciona o conceito desses frameworks antes de sair aplicando em suas aplica&ccedil;&otilde;es.<br /><br /><strong>Assuntos da pauta</strong>:</p> <ul> <li>Node, React, Angular, Vue, Svelt e Jquery</li> <li>Frameworks&nbsp;</li> <li>O que &eacute; Vue?</li> <li>Por que usar o Vue?</li> <li>Qual a diferen&ccedil;a entre Vue e React?</li> <li>Aplica&ccedil;&otilde;es em Vue</li> <li></li> </ul> <p><strong>Links</strong>:</p> <ul> <li><a href="https://becode.com.br/frameworks-e-bibliotecas-javascript-que-voce-deveria-conhecer/" target="_blank" rel="noopener" title="becode  frameworks javascript que voc&ecirc; deveria saber">https://becode.com.br/frameworks-e-bibliotecas-javascript-que-voce-deveria-conhecer/</a></li> <li><a href="https://blog.education-ecosystem.com/15-bibliotecas-e-frameworks-de-javascript/" target="_blank" rel="noopener" title="bibliotecas javascript">https://blog.education-ecosystem.com/15-bibliotecas-e-frameworks-de-javascript/</a><br /><a href="https://e-tinet.com/linux/node-js/" target="_blank" rel="noopener" title="e-tinet linux noticias sobre nodejs">https://e-tinet.com/linux/node-js/</a></li> <li><a href="https://br.vuejs.org/v2/guide/index.html#" target="_blank" rel="noopener" title="vuejs.org">https://br.vuejs.org/v2/guide/index.html#</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />Igor Halfeld (Microsoft MVP &amp; Software Engineer)<br />Twitter: <a href="https://twitter.com/igorhalfeld" target="_blank" rel="noopener" title="Twitter do Igor Halfed">https://twitter.com/igorhalfeld</a><br />Linkedin: <a href="https://www.linkedin.com/in/igorhalfeld/" target="_blank" rel="noopener" title="Linkedin do Igor">https://www.linkedin.com/in/igorhalfeld/</a><br /><br />Simone Cabral (Developer)<br />Linkedin: <a href="https://www.linkedin.com/in/simone-cabral-8a089811/" target="_blank" rel="noopener" title="Linkedin da Simone Cabral">https://www.linkedin.com/in/simone-cabral-8a089811/</a><br /><br />J&eacute;ssica Nathany (Software Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin do Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin do Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin do Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Nesta gravação conversamos sobre os frameworks Js existente e suas principais funções. Onde e quando usar cada um e entender melhor como funciona o conceito desses frameworks antes de sair aplicando em suas aplicações.',
@@ -665,8 +697,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/e44f22be-b8f2-4692-9c2d-fb5f58422509linguagem-go.jpg',
           '2019-05-21 00:00:00', '["frameworks", "vuejs"]', 'published', 29, 13, 2827, 1328, '2019-05-21 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-30-trabalhando-mundo-a-fora-usando-google-translate', @episode_fixture_audio_url, 2,
           '#30 Trabalhando mundo a fora usando Google Translate',
           '<p>Nesta grava&ccedil;&atilde;o fizemos um bate papo de como &eacute; trabalhar como desenvolvedor(a) em outro pa&iacute;s, ou at&eacute; mesmo, trabalhar remoto para uma empresa de outro pa&iacute;s. Esta grava&ccedil;&atilde;o se dedica aqueles que, tem interesse em trabalhar em outro pa&iacute;s, ou pretende trabalhar remoto para empresas de fora ganhando com a moeda deles. <br /><br /><strong>Assuntos abordados do tema</strong></p> <ul> <li>Trabalhar como desenvolvedor (a) em outro pa&iacute;s</li> <li>Onde est&atilde;o as vagas de jobs para outro pa&iacute;s?</li> <li>Quais os requisitos essenciais para passar no processo seletivo?</li> <li>Como funciona a jornada de trabalho, sal&aacute;rio e tipo de contrata&ccedil;&atilde;o?</li> <li>Trabalhar remoto para uma empresa do exterior e ganhando em d&oacute;lar</li> <li>Pa&iacute;ses que buscam m&atilde;o de obra brasileira</li> <li>Dica pra quem quer trabalhar na &aacute;rea de TI em outro pa&iacute;s<br /><br /><br /><strong>Links:</strong></li> <li><a href="http://gabsferreira.com/6-sites-gringos-pra-conseguir-trabalho-remoto/" target="_blank" rel="noopener" title="Gabss Ferreira 6 sites gringos para conseguir trabalho remoto">http://gabsferreira.com/6-sites-gringos-pra-conseguir-trabalho-remoto/</a></li> <li>Vagas AU:<a href="http://www.seek.com.au" target="_blank" rel="noopener" title="Vagas AU "> www.seek.com.au</a></li> <li>Vagas: <a href="https://www.seek.co.nz/" target="_blank" rel="noopener" title="vagas">https://www.seek.co.nz/</a></li> <li>Vagas: <a href="https://www.cwjobs.co.uk/" target="_blank" rel="noopener" title="mais vagas cwjob">https://www.cwjobs.co.uk/</a></li> <li><a href="https://www.cwjobs.co.uk/" target="_blank" rel="noopener" title="comunidades de TI Brasileiros na Austr&aacute;lia">http://itbr.com.au/</a> comunidade IT brasileiros na Australia</li> <li><a href="http://itbr.com.au/links-e-comunidades/" target="_blank" rel="noopener" title="comunidades">http://itbr.com.au/links-e-comunidades/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />Rodrigo Biassi (Desenvolvedor Magento)<br />Twitter: https://twitter.com/rodrigoobiassi<br />Linkedin: https://br.linkedin.com/in/rodrigoobiassi<br /><br />Allex Rocha (Senior Software Developer)<br />Linkedin: <a href="https://www.linkedin.com/in/allexmmr/" target="_blank" rel="noopener" title="Linkedin Allex Rocha">https://www.linkedin.com/in/allexmmr/</a><br />Email: allexmmr@gmail.com<br /><br />J&eacute;ssica Nathany (Software Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Ouvimos pessoas diferentes com experiências diferentes falando como é ser brasileiro e trabalhar em outro país na área de tecnologia. Confira!',
@@ -674,8 +707,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/2a07f197-142c-429a-9073-a4dd6c6a06c8trabalhando-fora.jpg',
           '2019-07-13 19:36:00', '["vagas exterior", "nômade digital"]', 'published', 30, 22, 2841, 1143, '2019-07-13 19:36:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-31-devops', @episode_fixture_audio_url, 2,
           '#31 DevOps',
           '<p>Nesta grava&ccedil;&atilde;o vamos falar sobre DevOps. &Eacute; um termo criado para descrever um conjunto de pr&aacute;ticas para integra&ccedil;&atilde;o entre as equipes de desenvolvimento de softwares e opera&ccedil;&otilde;es de infraestrutura, e vamos comentar sobre algumas ferramentas de mercado tamb&eacute;m. Bora l&aacute; entender um pouco sobre o assunto?<br /><br /><strong>Assuntos abordados do tema</strong></p> <ul> <li>O que &eacute; DevOps?</li> <li>Cultura DevOps</li> <li>Devops big data</li> <li>O que o DevOps tem a contribuir no desenvolvimento de software?</li> <li>O que &eacute; preciso para se tornar um DevOps? Como est&aacute; mercado de trabalho?</li> <li>Metodologia e objetivos</li> <li>Docker e Orquestradores</li> <li>Integra&ccedil;&atilde;o cont&iacute;nua: Jenkins, Go, TeamCity;</li> <li>controle de vers&atilde;o de sistema: Team Foundation Server, Subversion, Git/Gitlab</li> <li>gerenciamento de configura&ccedil;&atilde;o: Puppet</li> <li>Cursos e certifica&ccedil;&otilde;es</li> </ul> <p><strong>Links:</strong></p> <ul> <li><a href="https://gaea.com.br/6-ferramentas-devops-que-voce-precisa-conhecer/" target="_blank" rel="noopener" title="gaea ferranentas DevOps">https://gaea.com.br/6-ferramentas-devops-que-voce-precisa-conhecer/</a></li> <li><a href="https://www.infoq.com/br/articles/netcore-devops/?" target="_blank" rel="noopener" title="Infoq netcore devops">https://www.infoq.com/br/articles/netcore-devops/?</a></li> <li><a href="https://azure.microsoft.com/pt-br/overview/what-is-devops/" target="_blank" rel="noopener" title="azure microsoft overview">https://azure.microsoft.com/pt-br/overview/what-is-devops/</a></li> <li><a href="https://www.4linux.com.br/diferencas-entre-integracao-deploy-e-entrega-continua" target="_blank" rel="noopener" title="integra&ccedil;&atilde;o cont&iacute;nua deploy">https://www.4linux.com.br/diferencas-entre-integracao-deploy-e-entrega-continua</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Ariel Cardoso (DevOps Certified | Sysadmin | Cloud (Azure/AWS) | .NET Developer)<br />Linkedin: <a href="https://www.linkedin.com/in/arielccardoso/" target="_blank" rel="noopener" title="Linkedin Ariel Cardoso">https://www.linkedin.com/in/arielccardoso/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Vamos conhecer um pouco sobre a cultura DevOps?',
@@ -683,8 +717,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/90224279-f629-4e03-a80e-9c1731fefe1fcultura-devops.jpg',
           '2019-09-04 19:12:00', '["devops", "containers", "infra"]', 'published', 31, 11, 2908, 1209, '2019-09-04 19:12:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-32-vazamento-de-dados-com-leticia-silva', @episode_fixture_audio_url, 2,
           '#32 Vazamento de dados com Letícia Silva',
           '<p>Ser&aacute; que vai chegar um dia que os dados valer&atilde;o mais do que o petr&oacute;leo? Nesta grava&ccedil;&atilde;o vamos falar sobre a import&acirc;ncia dos dados, entender como esse modelo funciona e qual o valor disso para muitas empresas. Entender como a empresa de an&aacute;lise de dados Cambridge Analytica se tornou o s&iacute;mbolo do lado sombrio das redes sociais ap&oacute;s a elei&ccedil;&atilde;o presidencial de 2016 nos EUA. O uso de dados em pesquisas e nossas a&ccedil;&otilde;es com rela&ccedil;&atilde;o ao resultado destes dados. At&eacute; onde as empresas podem utilizar nossos dados? <br /><br /><strong>Assuntos abordados do tema</strong></p> <ul> <li>Entendendo um pouco do processo de an&aacute;lise dos dados</li> <li>O valor que os dados possuem</li> <li>Vazamento de dados</li> <li>Como o uso de redes sociais contribuem para a captura de dados e como esses dados est&atilde;o sendo utilizados pelas empresas</li> <li>A influ&ecirc;ncia dos dados</li> <li>O uso dos dados para pesquisas cient&iacute;fica</li> <li>Lei Geral de Prote&ccedil;&atilde;o dos Dados</li> </ul> <p><br />Links:</p> <ul> <li><a href="https://www.istoedinheiro.com.br/faceapp-aplicativo-da-moda-pode-roubar-dados-que-voce-nao-imaginava/" target="_blank" rel="noopener" title="Not&iacute;cia Isto&Eacute; Dinheiro sobre aplicativo da moda pode roubar dados">https://www.istoedinheiro.com.br/faceapp-aplicativo-da-moda-pode-roubar-dados-que-voce-nao-imaginava/</a></li> <li>Privacidade Hackeada doc Netflix - <a href="https://www.netflix.com/br/title/80117542" target="_blank" rel="noopener" title="Document&aacute;rio Netflix Privacidade Hackeada">https://www.netflix.com/br/title/80117542</a></li> <li><a href="https://exame.abril.com.br/tecnologia/o-que-voce-precisa-saber-sobre-o-vazamento-de-dados-do-facebook/" target="_blank" rel="noopener" title="Vazamento de dados do Facebook - publicado Exame">https://exame.abril.com.br/tecnologia/o-que-voce-precisa-saber-sobre-o-vazamento-de-dados-do-facebook/</a></li> <li>Podcast Coluna 7 <a href="http://colaboradados.com.br/podcast.html" target="_blank" rel="noopener" title="Podcast Coluna 7 da Leticia ">http://colaboradados.com.br/podcast.html</a></li> <li>Marco Civil da Internet <a href="http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm" target="_blank" rel="noopener" title="Marco C&iacute;vil da Internet">http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm</a></li> <li><a href="https://vanzolini.org.br/weblog/2019/03/08/o-que-muda-com-lgpd-lei-geral-de-protecao-de-dados/" target="_blank" rel="noopener" title="Lei LGPD">https://vanzolini.org.br/weblog/2019/03/08/o-que-muda-com-lgpd-lei-geral-de-protecao-de-dados/</a></li> <li>Projeto Colabora Dados&nbsp;<a href="http://colaboradados.com.br/" target="_blank" rel="noopener" title="Projeto Colabora Dados pela Leticia Silva">http://colaboradados.com.br/ </a></li> </ul> <p><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Software Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Let&iacute;cia Silva (Cientista de Dados e desenvolvedora e pesquisadora no INPE - PyLadies)<br />Linkedin: <a href="https://www.linkedin.com/in/leticiasilvar/" target="_blank" rel="noopener" title="Linkedin da Leticia Silva">https://www.linkedin.com/in/leticiasilvar/</a><br />Twitter: <a href="https://twitter.com/dii_lua" target="_blank" rel="noopener" title="Twitter Leticia Silva">https://twitter.com/dii_lua</a><br />Instagram: <a href="https://instagram.com/dii_lua" target="_blank" rel="noopener" title="Instagram Leticia Silva">https://instagram.com/dii_lua</a><br />Facebook: <a href="https://www.facebook.com/leticiasilva.diilua" target="_blank" rel="noopener" title="Facebook Leticia Silva">https://www.facebook.com/leticiasilva.diilua</a><br /><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Será que vai chegar um dia que os dados valerão mais do que o petróleo? Nesta gravação vamos falar sobre a importância dos dados, entender como esse modelo funciona e qual o valor disso para muitas empresas.',
@@ -692,8 +727,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fb0756f2-8903-4c09-9677-660abf5cc4a0vazamento-dados.jpg',
           '2019-10-15 19:55:00', '["dados", "vazamento de dados"]', 'published', 32, 22, 2788, 1160, '2019-10-15 19:55:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-33-trabalho-de-um-cientista-de-dados', @episode_fixture_audio_url, 2,
           '#33 Trabalho de um cientista de dados',
           '<p>Nesta grava&ccedil;&atilde;o vamos entender melhor o trabalho de um cientista de dados. Vamos falar um pouco tamb&eacute;m sobre o analista de dados e como os dois trabalham para encontrar solu&ccedil;&otilde;es em conjunto, e entregar resultados para uma empresa.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Quais os pap&eacute;is fundamentais de um cientista de dados ?</li> <li>Linguagens de programa&ccedil;&atilde;o, matem&aacute;tica, estatisticas e machine learning</li> <li>Softwares e ferramentas que os cientistas de dados utilizam</li> <li>O papel do Big Data</li> <li>Por onde come&ccedil;ar?</li> <li>Mercado de trabalho</li> </ul> <p><br /><strong>Links</strong></p> <ul> <li><a href="http://datascienceacademy.com.br/blog/cientista-de-dados-por-onde-comecar-em-8-passos/" target="_blank" rel="noopener" title="cientistas de dados por onde come&ccedil;ar em 8 passos">http://datascienceacademy.com.br/blog/cientista-de-dados-por-onde-comecar-em-8-passos/</a></li> <li><a href="https://exame.abril.com.br/tecnologia/8-cursos-para-quem-quer-atuar-como-cientista-de-dados/" target="_blank" rel="noopener" title="Exame - 8 cursos para quem quer atuar como cientista de dados">https://exame.abril.com.br/tecnologia/8-cursos-para-quem-quer-atuar-como-cientista-de-dados/</a></li> <li><a href="https://cio.com.br/mercado-para-cientistas-de-dados-e-um-dos-mais-promissores-em-ti/" target="_blank" rel="noopener" title="Cio - mercado para cientista de dados">https://cio.com.br/mercado-para-cientistas-de-dados-e-um-dos-mais-promissores-em-ti/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Software Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Vitor Meriat (Data Scientist | Machine Learning Engineer | MBA Professor | MVP AI)<br />Linkedin:<a href="https://www.linkedin.com/in/vitormeriat/" target="_blank" rel="noopener" title="Linkedin do Vitor Meriat"> https://www.linkedin.com/in/vitormeriat/</a></p> <p><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com&nbsp;</p>',
           'Nesta gravação vamos entender melhor o trabalho de um cientista de dados. Vamos falar um pouco também sobre o analista de dados e como os dois trabalham para encontrar soluções em conjunto, e entregar resultados para uma empresa.',
@@ -701,8 +737,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/9074363e-9ab7-47da-88f2-f2dc4df97fefcientista-dados.jpg',
           '2019-11-21 20:32:00', '["carreira", "cientista de dados", "data science"]', 'published', 33, 4, 2817, 1214, '2019-11-21 20:32:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-34-manda-nodejs', @episode_fixture_audio_url, 2,
           '#34 Manda Nodejs!',
           '<p>Nesta grava&ccedil;&atilde;o iremos falar sobre o framework Nodejs. Nodejs &eacute; um interpretador, com c&oacute;digo aberto JavaScript de modo ass&iacute;ncrono e orientado a eventos, focado em migrar a programa&ccedil;&atilde;o javascript do lado cliente para os servidores.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>O que &eacute; Nodejs e como funciona?</li> <li>Por onde come&ccedil;o a estudar?</li> <li>&Eacute; necess&aacute;rio estudar JavaScript puro?</li> <li>Vantagens de utilizar Nodejs</li> <li>Desvantagens de utilizar Nodejs</li> <li>Aonde vale a pena usar Nodejs</li> <li>Aplica&ccedil;&otilde;es que utilizam Nodejs</li> <li>API, jogos, web etc</li> <li>Mercado de trabalho</li> </ul> <p><strong>Links</strong></p> <ul> <li><a href="https://nodejs.org/en/" target="_blank" rel="noopener" title="Nodejs">https://nodejs.org/en/</a></li> <li><a href="https://dev.to/khaosdoctor/node-js-por-baixo-dos-panos-1-conhecendo-nossas-ferramentas-34b6" target="_blank" rel="noopener" title="Khao doctor Nodejs por debaixo dos panos">https://dev.to/khaosdoctor/node-js-por-baixo-dos-panos-1-conhecendo-nossas-ferramentas-34b6</a></li> <li><a href="https://dev.to/khaosdoctor/node-js-por-baixo-dos-panos-2-entendendo-javascript-3np"></a><a href="https://treinamento.nodebr.org" target="_blank" rel="noopener" title="treinamento de NodeJs NodeBR.org">https://treinamento.nodebr.org</a></li> <li><a href="https://lsantos.dev/" title="Blog do Lucas santos">https://lsantos.dev/</a></li> <li><a href="https://javascript30.com" target="_blank" rel="noopener" title="Javascript 30">https://javascript30.com</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin do Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin do Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin do Yunes">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Lucas Santos (Lead Engineering Architect na Nindoo, Microsoft MVP, Google Developer Expert, NodeBR, JSSP, VueJSSP e TypescriptBR)<br />Linkedin: <a href="https://linkedin.com/in/lhs-santos%20| Site: https://lsantos.dev" target="_blank" rel="noopener" title="Linkedin do Lucas Santos">https://linkedin.com/in/lhs-santos | Site: https://lsantos.dev</a><br /><br />Igor Luiz Halfeld (Developer Microsoft MVP, Organizer at VueJSCommunity, VueJSSP, Nodebr)<br />Linkedin: <a href="https://www.linkedin.com/notifications/" target="_blank" rel="noopener" title="Linkedin do Igor">https://www.linkedin.com/notifications/</a></p>',
           'Nesta gravação iremos falar sobre o framework Nodejs. Nodejs é um interpretador, com código aberto JavaScript de modo assíncrono e orientado a eventos, focado em migrar a programação javascript do lado cliente para os servidores.',
@@ -710,8 +747,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/6914f3dc-190d-44fc-a520-0533c79ad1c9linguagem-nodejs.jpg',
           '2019-12-05 19:54:00', '["frameworks", "nodejs"]', 'published', 34, 13, 2866, 1278, '2019-12-05 19:54:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-35-computacao-quantica', @episode_fixture_audio_url, 2,
           '#35 Computacão Quântica',
           '<p>A computa&ccedil;&atilde;o qu&acirc;ntica pode influenciar diversos setores, como:<br />Engenharia qu&iacute;mica e an&aacute;lise de estrutura molecular: uma droga pode levar hoje, em m&eacute;dia, cerca de dez anos e consumir bilh&otilde;es de d&oacute;lares at&eacute; chegar ao consumidor final; em um novo cen&aacute;rio, poder&iacute;amos ter medicamentos mais eficientes que nos fariam viver mais de um s&eacute;culo, enfim, vamos bater um papo sobre isto?<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>O que aborda a computa&ccedil;&atilde;o qu&acirc;ntica?</li> <li>Uma abordagem qu&acirc;ntica para solu&ccedil;&atilde;o de problemas</li> <li>Armazenamento de dados</li> <li>Pesquisas, desenvolvimento e inova&ccedil;&otilde;es</li> <li>Computador qu&acirc;ntico</li> <li>Google Quantum Supremacy</li> <li>Projetos, pesquisas e mercado de trabalho</li> </ul> <p><strong>Links</strong>&nbsp;</p> <ul> <li><a href="https://www.istoedinheiro.com.br/computacao-quantica-e-a-nova-maratona-da-civilizacao/" target="_blank" rel="noopener" title="IstoE Dinheiro  computa&ccedil;&atilde;o qu&acirc;ntica">https://www.istoedinheiro.com.br/computacao-quantica-e-a-nova-maratona-da-civilizacao/</a></li> <li>Blog post t&eacute;cnico do Google AI Quantum sobre o Sycamore e o feito da Supremacia Quantica:&nbsp; <a href="https://ai.googleblog.com/2019/10/quantum-supremacy-using-programmable.html" target="_blank" rel="noopener" title="Blog post t&eacute;cnico do Google AI Quamtum">https://ai.googleblog.com/2019/10/quantum-supremacy-using-programmable.html</a></li> <li>Paper t&eacute;cnico do Google AI Quantum -&nbsp; <a href="https://www.nature.com/articles/s41586-019-1666-5.pdf" target="_blank" rel="noopener" title="Nature - artigos">https://www.nature.com/articles/s41586-019-1666-5.pdf</a></li> <li>John Preskill e a defini&ccedil;&atilde;o da Supremacia Qu&acirc;ntica - <a href="https://arxiv.org/pdf/1203.5813.pdf" target="_blank" rel="noopener" title="PDF Supremacia Qu&acirc;ntica">https://arxiv.org/pdf/1203.5813.pdf</a></li> <li><a href="https://www.amazon.com.br/Alice-pa%C3%ADs-Quantum-qu%C3%A2ntica-alcance/dp/8571104417" target="_blank" rel="noopener" title="Livro na Amazon - Alice no Pa&iacute;s do Quantum">https://www.amazon.com.br/Alice-pa%C3%ADs-Quantum-qu%C3%A2ntica-alcance/dp/8571104417</a> - Livro Alice no Pa&iacute;s do Quantum</li> <li>Gabriel Landi Blog<a href="http://www.fmt.if.usp.br/~gtlandi/" target="_blank" rel="noopener" title="Blog do Gabriel"> http://www.fmt.if.usp.br/~gtlandi/</a></li> <li>GitHub Igor <a href="https://github.com/Horaddrim" target="_blank" rel="noopener" title="Github do Igor ">https://github.com/Horaddrim</a></li> <li><a href="https://spinoffqubit.info/%20Comunidade" target="_blank" rel="noopener" title="Comunidade">https://spinoffqubit.info/ Comunidade</a></li> <li><a href="https://www.venafi.com/blog/quantum-computing-threatens-all-current-cryptography" target="_blank" rel="noopener" title="Quantum venafi">https://www.venafi.com/blog/quantum-computing-threatens-all-current-cryptography</a></li> </ul> <p><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Igor Franca (Security Software Engineer @ Inmetrics)<br />Linkedin: <a href="https://linkedin.com/in/igor-franca" target="_blank" rel="noopener" title="Linkedin Igor Franca">https://linkedin.com/in/igor-franca</a><br /><br />Gabriel Landi (Professor Teoria F&iacute;sica USP)<br />Profile: <a href="http://www.fmt.if.usp.br/~gtlandi" target="_blank" rel="noopener" title="Perfil do Gabriel - USP">www.fmt.if.usp.br/~gtlandi</a> <br /><br />D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou para mais informa&ccedil;&otilde;es entre em contato em debugcafe@gmail.com</p>',
           'A computação quântica pode influenciar diversos setores, como: engenharia química e análise de estrutura molecular: uma droga pode levar hoje, em média, cerca de dez anos e consumir bilhões de dólares até chegar ao consumidor final e por vai.',
@@ -719,8 +757,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/4c6fbd3f-4d0a-40d6-9b71-fa023dca6f4bcomputacao-quantica.jpg',
           '2019-12-17 19:51:00', '["games", "desenvolvimento", "desenvolvedor game"]', 'published', 35, 5, 2797, 1244, '2019-12-17 19:51:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-36-programacao-funcional-um-jeito-diferente-de-programar', @episode_fixture_audio_url, 2,
           '#36 Programação Funcional, um jeito diferente de programar!',
           '<p>Nesta grava&ccedil;&atilde;o iremos falar sobre linguagem funcional. Leia toda a descri&ccedil;&atilde;o da pauta que cont&eacute;m links de artigos e outras informa&ccedil;&otilde;es sobre as linguagens funcionais<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Antes de mais nada, programa&ccedil;&atilde;o funcional</li> <li>Programa&ccedil;&atilde;o funcional em linguagens &ldquo;tradicionais&rdquo; (Linq C# / Stream Java)</li> <li>Quais as vantagens da programa&ccedil;&atilde;o funcional?</li> <li>Algumas linguagens funcionais: Haskel, Elixir, Clojure, Scala e F#</li> <li>IDEs plataformas: VSCode</li> <li>Puras fun&ccedil;&otilde;es</li> <li>Fun&ccedil;&otilde;es de alta ordem</li> <li>Fun&ccedil;&otilde;es como membros de primeira ordem</li> <li>Vale a pena estudar uma linguagem funcional?</li> <li>Eventos, meetups sobre Linguagem Funcional na Irlanda</li> <li>Mercado de trabalho</li> </ul> <p><strong>Links&nbsp;</strong></p> <ul> <li><a href="https://medium.com/trainingcenter/programa%C3%A7%C3%A3o-funcional-para-iniciantes-9e2beddb5b43">https://medium.com/trainingcenter/programa%C3%A7%C3%A3o-funcional-para-iniciantes-9e2beddb5b43</a> - Artigo Program&ccedil;&atilde;o Funcional</li> <li><a href="https://gabrielschade.github.io/2019/07/15/funcional-stranger-things.html">https://gabrielschade.github.io/2019/07/15/funcional-stranger-things.html</a> - p&aacute;gina do Gabriel Schade</li> <li><a href="https://www.casadocodigo.com.br/products/livro-programacao-funcional-net">https://www.casadocodigo.com.br/products/livro-programacao-funcional-net</a> - livro programa&ccedil;&atilde;o funcinoal - Casa do C&oacute;digo<br /><a href="https://github.com/gabrielschade/Tango"></a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Gabriel Schade (software engineer)<br />LinkedIn: <a href="https://www.linkedin.com/in/gabrielschade/" target="_blank" rel="noopener" title="Linkedin do Gabriel Schade">https://www.linkedin.com/in/gabrielschade/</a><br />Github: <a href="https://github.com/gabrielschade/Tango" target="_blank" rel="noopener" title="Github do Gabriel Schade">https://github.com/gabrielschade/Tango</a></p>',
           'Se você não sabe o que é programação funcional, recomendo ouvir este episódio que está bem legal.',
@@ -728,8 +767,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0f229b04-cdb0-4f6d-afba-588010c89177linguagem-funcional.jpg',
           '2020-03-23 18:10:00', '["programação funcional"]', 'published', 36, 17, 2768, 1207, '2020-03-23 18:10:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-37-inclusao-digital', @episode_fixture_audio_url, 2,
           '#37 Inclusão Digital',
           '<p>No epis&oacute;dio de hoje, estaremos batendo um papo com a galera da Toti que conta sobre o trabalho de inclus&atilde;o digital que realiza na vida de refugiados, atrav&eacute;s da educa&ccedil;&atilde;o e tecnologia.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Sobre a Toti e seu modelo de neg&oacute;cio</li> <li>Formando futuros programadores</li> <li>Inclus&atilde;o digital e o futuro tecnol&oacute;gico</li> <li>Impacto social</li> <li>Diversidade</li> </ul> <p><br /><strong>Links&nbsp;</strong></p> <ul> <li><a href="https://toti.site/" target="_blank" rel="noopener" title="site da Toti">https://toti.site/</a></li> <li><a href="https://rockcontent.com/blog/inclusao-digital/" target="_blank" rel="noopener" title="Inclus&atilde;o digital">https://rockcontent.com/blog/inclusao-digital/</a></li> <li><a href="https://www.facebook.com/toti.diversidade/" target="_blank" rel="noopener" title="Facebook Toti">https://www.facebook.com/toti.diversidade/</a></li> <li><a href="https://www.linkedin.com/company/toti-br/" target="_blank" rel="noopener" title="Linkedin da Toti">https://www.linkedin.com/company/toti-br/</a></li> <li><a href="mailto:contato@toti.site">contato@toti.site</a></li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Caio (Fundador| Ceo Toti )<br />LinkedIn: <a href="https://www.linkedin.com/in/rodriguesscaio/" target="_blank" rel="noopener" title="Linkedin do Caio Rodrigues">https://www.linkedin.com/in/rodriguesscaio/</a></p>',
           'Hoje em uma das nossas gravações com temas não técnico, vamos falar de algo muito importante, inclusão digital.',
@@ -737,8 +777,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/420c4887-a6ca-477c-8a2d-fb9d5e6b38b0inclusao-digital.jpg',
           '2017-10-07 00:00:00', '["inclusão digital"]', 'published', 37, 22, 2803, 1224, '2020-03-23 16:35:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-38-voce-sabe-como-funciona-o-kubernetes', @episode_fixture_audio_url, 2,
           '#38 Você sabe como funciona o Kubernetes ?',
           '<p>No epis&oacute;dio de hoje falaremos sobre Kubernetes, um orquestrador de containers muito utilizado e criado pelo Google.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Vis&atilde;o geral do Kubernetes?</li> <li>Docker e Containers</li> <li>Por que orquestrar cont&acirc;iners ?</li> <li>DevOps</li> <li>Estudos</li> </ul> <p><br /><strong>Links</strong></p> <ul> <li><a href="https://kubernetes.io/pt/" target="_blank" rel="noopener" title="Kubernetes IO">https://kubernetes.io/pt/</a></li> <li><a href="https://tudosobrekubernetes.tech" target="_blank" rel="noopener" title="tudo sobre kubernetes">https://tudosobrekubernetes.tech</a></li> <li>Cupom 15% de desconto LIVROKUBERNETE <br /><a href="https://www.profissionaisti.com.br/2018/07/o-que-e-o-kubernetes-e-sua-importancia/" target="_blank" rel="noopener" title="o que o Kubernetes &eacute; e sua real import&acirc;ncia">https://www.profissionaisti.com.br/2018/07/o-que-e-o-kubernetes-e-sua-importancia/</a></li> <li><a href="https://docs.microsoft.com/azure/container-service/kubernetes/?" target="_blank" rel="noopener" title="doc Microsoft containers Azure">https://docs.microsoft.com/azure/container-service/kubernetes/?</a></li> <li><a href="https://stackshare.io/kubernetes" target="_blank" rel="noopener" title="Stackshare Kubernetes">https://stackshare.io/kubernetes</a></li> <li><a href="https://chega.ai/" target="_blank" rel="noopener" title="chega ai">https://chega.ai/</a></li> </ul> <p><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Lucas Santos (Cloud Advocate at Microsoft | Google Developer Expert )<br />LinkedIn: <a href="https://www.linkedin.com/in/lhs-santos" target="_blank" rel="noopener" title="Linkedin do Lucas Santos">https://www.linkedin.com/in/lhs-santos</a><br /><a href="https://lsantos.dev" target="_blank" rel="noopener" title="site do Lucas Santos">https://lsantos.dev</a><br /><a href="https://twitter.com/_staticvoid" target="_blank" rel="noopener" title="Twitter do Lucas Santos">https://twitter.com/_staticvoid</a></p>',
           'No episódio de hoje falaremos sobre Kubernetes, um orquestrador de containers muito utilizado e criado pelo Google.',
@@ -746,8 +787,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/abe3a05c-4e56-4ef8-8962-c0b7b4adfa2ckubernetes.jpg',
           '2017-10-07 00:00:00', '["kubernetes", "containers", "devops"]', 'published', 38, 11, 2750, 1188, '2020-04-04 21:12:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-39-o-que-podemos-melhorar-na-arquitetura-de-software-dos-nossos-projetos', @episode_fixture_audio_url, 2,
           '#39 O que podemos melhorar na arquitetura de software dos nossos projetos?',
           '<p>Neste epis&oacute;dio vamos falar sobre arquitetura de aplica&ccedil;&otilde;es. Ent&atilde;o, segue a pauta abaixo e veja o que vamos falar..<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Vis&atilde;o geral da Arquitetura de aplica&ccedil;&otilde;es</li> <li>Tipos de arquiteturas de aplica&ccedil;&otilde;es</li> <li>Cliente servidor</li> <li>Arquiteturas distribu&iacute;das</li> <li>Sistemas complexos, como deixa-los mais enxutos e com uma boa arquitetura?</li> <li>Arquitetura em camadas</li> <li>Arquitetura web monol&iacute;tica e micro servi&ccedil;os</li> <li>Escalando aplica&ccedil;&otilde;es para nuvem</li> <li>Boas pr&aacute;ticas valem sim!</li> <li>Desenvolvimento e integra&ccedil;&atilde;o cont&iacute;nua</li> <li>Fuja do Hype<br /><br /><strong>Links</strong></li> <li><a href="https://www.4linux.com.br/diferencas-entre-integracao-deploy-e-entrega-continua">https://www.4linux.com.br/diferencas-entre-integracao-deploy-e-entrega-continua</a></li> <li><a href="https://github.com/dapr/dapr">https://github.com/dapr/dapr</a></li> <li><a href="https://github.com/brendandburns/designing-distributed-systems-labs">https://github.com/brendandburns/designing-distributed-systems-labs</a></li> <li><a href="https://docs.microsoft.com/dotnet/architecture/?WT.mc_id=podcast-cafedebug-ludossan">https://docs.microsoft.com/dotnet/architecture/?WT.mc_id=podcast-cafedebug-ludossan</a><br /><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany/cafedebug" target="_blank" rel="noopener" title="github do caf&eacute; debug">https://github.com/JessicaNathany/cafedebug</a><br /><br />Roz (Instrutor na Trybe)<br />LinkedIn: <a href="https://www.linkedin.com/in/rjmunhoz/" target="_blank" rel="noopener" title="Linkedin do Roz">https://www.linkedin.com/in/rjmunhoz/</a><br />Website: <a href="https://about.rjmunhoz.me" target="_blank" rel="noopener" title="website Roz">https://about.rjmunhoz.me</a><br />Github: <a href="https://github.com/rjmunhoz" title="github do Roz">https://github.com/rjmunhoz</a><br /><br />Lucas Santos (Cloud Advocate at Microsoft | Google Developer Expert)<br />LinkedIn: <a href="https://www.linkedin.com/in/lhs-santos" target="_blank" rel="noopener" title="Linkedin do Lucas Santos">https://www.linkedin.com/in/lhs-santos</a><br />Github: <a href="https://github.com/khaosdoctor" target="_blank" rel="noopener" title="github do Lucas Santos">https://github.com/khaosdoctor</a><br />Website: <a href="https://lsantos.dev" target="_blank" rel="noopener" title="website do Lucas">https://lsantos.dev</a><br />Twitter: <a href="https://twitter.com/_staticvoid" target="_blank" rel="noopener" title="twitter do Lucas Santos">https://twitter.com/_staticvoid</a><br /><br /></li> </ul>',
           'O tema da nossa gravação é focado em arquitetura de software e alguns cases de sucesso.',
@@ -755,8 +797,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/791e818c-61d4-452e-891e-6457b3cdf73earquitetura-software.jpg',
           '2020-04-12 19:55:00', '["arquitetura", "software"]', 'published', 39, 1, 2750, 1188, '2020-04-12 19:55:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-40-design-patterns-boas-praticas-e-bom-senso', @episode_fixture_audio_url, 2,
           '#40 Design Patterns, boas práticas  e bom senso',
           '<p>Todo desenvolvedor(a) e arquiteto(a) de software devem sim saber e aplicar os patherns e boas pr&aacute;ticas em seus projetos.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Sim, vamos come&ccedil;ar falando do livro do Eric Evans Domain-Driven Design</li> <li>Vis&atilde;o geral do DDD (O que ser&aacute; que Evans quis dizer?)</li> <li>Linguagem Ub&iacute;qua</li> <li>Separa&ccedil;&atilde;o de camadas</li> <li>Services</li> <li>Repository (algumas pra simplificar)</li> <li>SOLID a obriga&ccedil;&atilde;o dos devs em usar</li> <li>Clean code</li> <li>KISS (Keep It Simple, Stupid) e YAGNI (You Aren&rsquo;t Gonna Need It -- yet) como contra ponto para o uso obcessivo de design patterns (overengineering em geral)</li> <li>TDD (ou simplesmente, testar o c&oacute;digo n&eacute; galerinha?!)</li> </ul> <p><br /><strong>Links</strong>:</p> <ul> <li><a href="https://medium.com/@JessicaNathanyF/a-evolu%C3%A7%C3%A3o-come%C3%A7a-com-boas-pr%C3%A1ticas-parte-1-53c283f7cd0f" target="_blank" rel="noopener" title="blog medium J&eacute;ssica Nathany">https://medium.com/@JessicaNathanyF/a-evolu%C3%A7%C3%A3o-come%C3%A7a-com-boas-pr%C3%A1ticas-parte-1-53c283f7cd0f</a></li> <li>Livro Eric Evans DDD <a href="encurtador.com.br/svBQX" target="_blank" rel="noopener" title="encurtador livro Eric Evans DDD">encurtador.com.br/svBQX</a></li> <li><a href="https://www.eduardopires.net.br/2012/06/ddd-tdd-bdd/" target="_blank" rel="noopener" title="blog DDD, BDD e TDD Eduardo Pires">https://www.eduardopires.net.br/2012/06/ddd-tdd-bdd/</a></li> <li><a href="https://www.dofactory.com/net/factory-method-design-pattern" target="_blank" rel="noopener" title="dofactory method design pattern">https://www.dofactory.com/net/factory-method-design-pattern</a></li> <li><a href="https://sourcemaking.com/design_patterns" target="_blank" rel="noopener" title="sourcemaking design pattern">https://sourcemaking.com/design_patterns</a></li> <li><a href="http://programming-motherfucker.com/" target="_blank" rel="noopener" title="motherfucker pattners">http://programming-motherfucker.com/</a><br /><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer Host)<br />LinkedIn:<a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany"> https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Roz (Instrutor na Trybe)<br />LinkedIn: <a href="https://www.linkedin.com/in/rjmunhoz/" target="_blank" rel="noopener" title="Linkedin Roz">https://www.linkedin.com/in/rjmunhoz/</a><br />Website: <a href="https://about.rjmunhoz.me" target="_blank" rel="noopener" title="website Roz">https://about.rjmunhoz.me</a><br />Github: <a href="https://github.com/rjmunhoz" target="_blank" rel="noopener" title="github Roz">https://github.com/rjmunhoz</a><br /><br />Rafael Willians (Lead Backend Engineer at Turtle.dev)<br />LinkedIn: <a href="https://www.linkedin.com/in/rwillians/" target="_blank" rel="noopener" title="Linedin willians">https://www.linkedin.com/in/rwillians/</a><br />Github: <a href="https://www.linkedin.com/in/rwillians/" target="_blank" rel="noopener" title="Github Rafael Willians">https://github.com/rwillians</a></li> </ul>',
           'Todo desenvolvedor(a) e arquiteto(a) de software devem sim saber e aplicar os patherns e boas práticas em seus projetos.',
@@ -764,8 +807,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0782a2af-72b3-4ea7-97a7-0e35dd2f0b7cdesigner-patterns.jpg',
           '2020-04-18 21:15:00', '["design patterns", "arquitetura de software"]', 'published', 40, 1, 2750, 1188, '2020-04-18 21:15:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-41-talvez-voce-nao-saiba-o-que-realmente-e-open-source', @episode_fixture_audio_url, 2,
           '#41 Talvez você não saiba o que realmente é open source',
           '<p>J&aacute; pararam pra pensar que tem muitos softwares que foram desenvolvidos em c&oacute;digo aberto e que hoje, faz o maior sucesso? Nesta grava&ccedil;&atilde;o vamos falar desse mundo open source e o que vem mudando no mundo corporativo.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>O que &eacute; c&oacute;digo aberto e c&oacute;digo fechado?</li> <li>Diferen&ccedil;a entre software livre e c&oacute;digo aberto</li> <li>Apostar em open source significa redu&ccedil;&atilde;o de custos com licen&ccedil;as e burocracia</li> <li>Lista de softwares com c&oacute;digo aberto:</li> <li>TensorFlow: TensorFlow &eacute; uma biblioteca de c&oacute;digo aberto para aprendizado de m&aacute;quina aplic&aacute;vel a uma ampla variedade de tarefas</li> <li>Kubernetes: Kubernetes &eacute; um sistema de orquestra&ccedil;&atilde;o de cont&ecirc;ineres open-source que automatiza a implanta&ccedil;&atilde;o, o dimensionamento e a gest&atilde;o de aplica&ccedil;&otilde;es em cont&ecirc;ineres</li> <li>GitHub: GitHub &eacute; uma plataforma de hospedagem de c&oacute;digo-fonte com controle de vers&atilde;o usando o Git.</li> <li>Linux: Sistema : Sistema Operacional</li> <li>ElasticSearch: Elasticsearch &eacute; um servidor de buscas distribu&iacute;do baseado no Apache Lucene desenvolvido em Java c&oacute;digo aberto</li> <li>Livro - Understanding Open Source and Free Software Licensing</li> <li>Open (Source) for Business: A Practical Guide to Open Source Software Licensing</li> <li>Open Source Strategies for the Enterprise</li> </ul> <p><br /><strong>Links</strong>:</p> <ul> <li><a href="https://opensource.org" target="_blank" rel="noopener" title="opensource.org">https://opensource.org</a></li> <li><a href="https://www.gnu.org/philosophy/open-source-misses-the-point.pt-br.html" target="_blank" rel="noopener" title="gnu - open source">https://www.gnu.org/philosophy/open-source-misses-the-point.pt-br.html</a></li> <li><a href="https://medium.com/@felipefialho/o-open-source-nosso-de-cada-dia-5a48a1a9b94b" target="_blank" rel="noopener" title="Medium Felipe Fialho open source">https://medium.com/@felipefialho/o-open-source-nosso-de-cada-dia-5a48a1a9b94b</a></li> <li><a href="https://github.com/frontendbr/open-source/issues/19" target="_blank" rel="noopener" title="github open source projetos">https://github.com/frontendbr/open-source/issues/19</a></li> <li><a href="https://tecnoblog.net/274127/microsoft-github-repositorios-gratuitos-privados/" target="_blank" rel="noopener" title="tecnoblog microsoft compra github">https://tecnoblog.net/274127/microsoft-github-repositorios-gratuitos-privados/</a></li> <li><a href="https://github.com/open-source" target="_blank" rel="noopener" title="github open source projetos ">https://github.com/open-source</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Software Developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathnay">https://github.com/JessicaNathany</a></p> <p><br />Otavio Santana (Developer Relations Engineer na Platform.sh)<br />LinkedIn: <a href="https://www.linkedin.com/in/otaviojava/" target="_blank" rel="noopener" title="Linkedin do Otavio ">https://www.linkedin.com/in/otaviojava/</a><br />Github: <a href="https://github.com/otaviojava" target="_blank" rel="noopener" title="github do Otavio">https://github.com/otaviojava</a><br />Twitter: <a href="https://twitter.com/otaviojava" target="_blank" rel="noopener" title="twitter do Otavio">https://twitter.com/otaviojava</a></p>',
           'Já pararam pra pensar que tem muitos softwares que foram desenvolvidos em código aberto e que hoje, faz o maior sucesso? Nesta gravação vamos falar desse mundo open source e o que vem mudando no mundo corporativo.',
@@ -773,8 +817,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/7778b8de-f662-4cb9-bb37-7f9559a1608fopen-source.jpg',
           '2020-05-10 07:10:00', '["open source"]', 'published', 41, 21, 2778, 1252, '2020-05-10 07:10:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-42-do-hello-world-ao-hackathon-da-nasa', @episode_fixture_audio_url, 2,
           '#42 Do "hello world" ao hackathon da Nasa',
           '<p>Nesta grava&ccedil;&atilde;o vamos contar a hist&oacute;ria da Ana Cola que entrou no mundo da programa&ccedil;&atilde;o e mudou de ramo. A partir da&iacute;, foi do &ldquo;hello world&rdquo; ao hackathon da Nasa<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Como o Hackaton contribuiu para o desenvolvimento dos programador(as)</li> <li>Hacker Rank, Programa Thor e outras ferramentas para treinar o desenvolvimento</li> <li>Hackaton da NASA como foi?</li> <li>Projetos open source</li> </ul> <p><br /><strong>Links</strong>:</p> <ul> <li><a href="https://canaltech.com.br/eventos/hackathon-da-nasa-no-brasil-tem-inscricoes-abertas-evento-rola-em-outubro-147887/" target="_blank" rel="noopener" title="eventos hackathon">https://canaltech.com.br/eventos/hackathon-da-nasa-no-brasil-tem-inscricoes-abertas-evento-rola-em-outubro-147887/</a></li> <li><a href="https://revistagalileu.globo.com/Ciencia/Espaco/noticia/2019/10/hackathon-mundial-da-nasa-tera-participacao-de-35-cidades-brasileiras.html" target="_blank" rel="noopener" title="rebista Galileu hackathon mundial NASA">https://revistagalileu.globo.com/Ciencia/Espaco/noticia/2019/10/hackathon-mundial-da-nasa-tera-participacao-de-35-cidades-brasileiras.html</a></li> <li><a href="https://www.hackerrank.com/home?" target="_blank" rel="noopener" title="hacker rank">https://www.hackerrank.com/home?</a></li> <li><a href="https://www.spaceappschallenge.org/" target="_blank" rel="noopener" title="space apps challenge">https://www.spaceappschallenge.org/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin do Yunnes">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Ana Cola (Designer Gr&aacute;fico e Frontend do Laboratoria)<br />Linkedin: <a href="https://www.linkedin.com/in/ana-cola-458511a0/detail/recent-activity/" target="_blank" rel="noopener" title="Linkedin da Ana">https://www.linkedin.com/in/ana-cola-458511a0/detail/recent-activity/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Nesta gravação vamos contar a história da Ana Cola que entrou no mundo da programação e mudou de ramo. A partir daí, foi do “hello world” ao hackathon da Nasa',
@@ -782,8 +827,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0e5bff4f-ba4e-4c14-bcda-f86506f43699hackathon-nasa.jpg',
           '2020-05-19 07:30:00', '["entrevista", "hackathon"]', 'published', 42, 12, 2750, 1188, '2020-05-19 07:30:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-43-conhecendo-o-elasticsearch-com-eduardo-neves', @episode_fixture_audio_url, 2,
           '#43 Conhecendo o Elasticsearch com Eduardo Neves',
           '<p>Se liga nessa grava&ccedil;&atilde;o e venha entender e aprender um pouco mais sobre o Elasticsearch que nada mais &eacute; um poderoso O Elasticsearch &eacute; um mecanismo de busca e an&aacute;lise de dados distribu&iacute;do e open source para todos os tipos de dados, incluindo textuais, num&eacute;ricos, geoespaciais, estruturados e n&atilde;o estruturados.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>O que &eacute; Elasticsearch?</li> <li>Sobre o elastic stack</li> <li>Para que &eacute; usado? E como funciona?</li> <li>O que &eacute; observabilidade?</li> <li>&Eacute; possivel usar pra seguran&ccedil;a da informa&ccedil;&atilde;o?</li> <li>O Elasticsearch pode substituir um banco de dados tradicional/relacional ?</li> <li>Um pouco sobre a ferramenta Kibana</li> <li>Vantagens do elastic no seu projeto/neg&oacute;cio</li> </ul> <p><br /><strong>Links</strong>:</p> <ul> <li><a href="https://www.elastic.co/pt/what-is/elasticsearch" target="_blank" rel="noopener" title="elastichsearch">https://www.elastic.co/pt/what-is/elasticsearch</a></li> <li><a href="https://www.elastic.co/pt/webinars/getting-started-kibana" target="_blank" rel="noopener" title="webinaers elastic search">https://www.elastic.co/pt/webinars/getting-started-kibana</a></li> <li><a href="https://www.youtube.com/channel/UCPS3_RjG-FzAEPp0ntXpODA" target="_blank" rel="noopener" title="canal no youtube do Eduardo Neves">https://www.youtube.com/channel/UCPS3_RjG-FzAEPp0ntXpODA</a> (Eduardo Neves channel)</li> <li><a href="https://t.me/galeradoslogs" target="_blank" rel="noopener" title="galerados logs">https://t.me/galeradoslogs</a></li> <li><a href="https://instagram.com/_eth0_" target="_blank" rel="noopener" title="instagram do Eduardo Neves">https://instagram.com/_eth0_</a></li> <li><a href="https://medium.com/data-hackers/comparando-elasticsearch-vs-mongodb-4b5932c613d9" target="_blank" rel="noopener" title="medium comparando elasticsearch com outros bancos">https://medium.com/data-hackers/comparando-elasticsearch-vs-mongodb-4b5932c613d9</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Software Developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany/cafedebug" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathnay">https://github.com/JessicaNathany/cafedebug</a><br /><br />Eduardo Neves(Elastic Stack Specialist | SRE)<br />LinkedIn: <a href="https://www.linkedin.com/in/eduardo-neves/" target="_blank" rel="noopener" title="Linkedin do Eduardo Neves">https://www.linkedin.com/in/eduardo-neves/</a></p>',
           'Se liga nessa gravação e venha entender e aprender um pouco mais sobre o Elasticsearch que nada mais é um poderoso O Elasticsearch é um mecanismo de busca e análise de dados distribuído e open source para todos os tipos de dados, incluindo textuais, numéricos, geoespaciais, estruturados e não estruturados.',
@@ -791,8 +837,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/becd7396-3e7f-40f0-8d2c-6b04c63a60baelasticsearch.jpg',
           '2020-05-31 08:30:00', '["elastichsearch", "ferramentas"]', 'published', 43, 13, 2739, 1251, '2020-04-18 21:15:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-44-casos-de-sucesso-com-o-poder-dos-algoritmos', @episode_fixture_audio_url, 2,
           '#44 Casos de sucesso com o poder dos algoritmos',
           '<p>Nesta grava&ccedil;&atilde;o vamos falar sobre algoritmos e estrutura de dados, principais algoritmos utilizados, tecnologias, casos de uso e a import&acirc;ncia em saber algoritmos para o processo seletivo de uma vaga<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Algoritmos a base de tudo</li> <li>O que &eacute; um algoritmo?</li> <li>&ldquo;Tipos&rdquo; de algoritmos: algoritmos matem&aacute;ticos, estat&iacute;sticos e cl&aacute;ssicos;</li> <li>Algoritmos utilizam estrutura de dados, o que s&atilde;o elas?</li> <li>&ldquo;Tipos&rdquo; de estruturas de dados: classicas, persistentes e probabilisticas</li> <li>&Eacute; fundamental estudar algoritmo?</li> <li>Por qu&ecirc;?</li> <li>Algoritmos no processo de sele&ccedil;&atilde;o trabalho</li> <li>Por que as grandes empresas cobram isso?</li> <li>Hashing (Load balancer, DB, criptografia)</li> </ul> <p><br /><strong>Links:</strong>&nbsp;</p> <ul> <li><a href="https://exame.abril.com.br/carreira/como-nao-ser-engolido-num-mercado-de-trabalho-em-transformacao/" target="_blank" rel="noopener" title="exame como n&atilde;o ser engolido num mercado de trabalho">https://exame.abril.com.br/carreira/como-nao-ser-engolido-num-mercado-de-trabalho-em-transformacao/</a></li> <li><a href="https://revistapesquisa.fapesp.br/2018/04/19/o-mundo-mediado-por-algoritmos/" target="_blank" rel="noopener" title="revista tapesp o mundo mediado por algoritmos">https://revistapesquisa.fapesp.br/2018/04/19/o-mundo-mediado-por-algoritmos/</a></li> <li><a href="https://leetcode.com/problemset/top-interview-questions/%20&rarr; para praticar quest&otilde;es de entrevistas" target="_blank" rel="noopener" title="leetcode top interview questions ">https://leetcode.com/problemset/top-interview-questions/ &rarr; para praticar quest&otilde;es de entrevistas</a></li> <li><a href="https://gabrielschade.github.io/2019/06/16/algoritmos-i.html" target="_blank" rel="noopener" title="artigo Gabriel Schade como medimos complexidade dos algoritmos">https://gabrielschade.github.io/2019/06/16/algoritmos-i.html</a> &rarr; Como medimos complexidade de algoritmos</li> <li>Sobre Big-O:<a href="https://www.bigocheatsheet.com/" target="_blank" rel="noopener" title="sobre Big O"> https://www.bigocheatsheet.com/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Software Developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany/" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany/</a><br /><br />Gabriel Shade Cardoso(Software Development Engineer @ Amazon Web Services (AWS))<br />LinkedIn:<a href="https://www.linkedin.com/in/gabrielschade/" target="_blank" rel="noopener" title="Linkedin do Gabriel Shade"> https://www.linkedin.com/in/gabrielschade/</a><br />GIthub:<a href="https://github.com/gabrielschade/" target="_blank" rel="noopener" title="github do Gabriel Schade"> https://github.com/gabrielschade/</a><br />Blog:<a href="https://gabrielschade.github.io/" target="_blank" rel="noopener" title="blog https://gabrielschade.github.io/"> https://gabrielschade.github.io/</a><br /><br />Andr&eacute; Luiz Maciel Santana (Professor (UAM) &bull; Pesquisador (UAM/EP-USP/LSI-TEC) &bull; Creative Learning Fellow (MIT Media Lab))<br />LinkedIn: <a href="https://www.linkedin.com/in/andrelms91" target="_blank" rel="noopener" title="Linkedin do Andre">https://www.linkedin.com/in/andrelms91</a><br />Instagram: <a href="https://www.instagram.com/andrelms91" target="_blank" rel="noopener" title="instagram Andr&eacute; Luis">https://www.instagram.com/andrelms91</a> <br />Blog:<a href="https://andrelms91.github.io/" target="_blank" rel="noopener" title="p&aacute;gina do github.io do Andr&eacute;"> https://andrelms91.github.io/</a><br />Github:<a href="https://github.com/andrelms91/" target="_blank" rel="noopener" title="github do Andr&eacute;"> https://github.com/andrelms91/</a><br />Medium: <a href="https://medium.com/@andrelms91" target="_blank" rel="noopener" title="Medium do Andr&eacute;">https://medium.com/@andrelms91</a></p>',
           'Nesta gravação vamos falar sobre algoritmos e estrutura de dados, principais algoritmos utilizados, tecnologias, casos de uso e a importância em saber algoritmos para o processo seletivo de uma vaga.',
@@ -800,8 +847,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/3b8c5e8f-71f8-4ff1-b90d-722113ad0328algoritmos.jpg',
           '2020-06-13 07:48:00', '["estrutura de dados", "algoritmos"]', 'published', 44, 1, 2867, 1241, '2020-06-13 07:48:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-45-iniciando-na-carreira-de-tecnologia', @episode_fixture_audio_url, 2,
           '#45 Iniciando na carreira de tecnologia',
           '<p>Para quem est&aacute; iniciando agora na &aacute;rea de desenvolvimento de software ou pretende entrar, escute esse podcast que est&aacute; repleto de dicas, experi&ecirc;ncias de quem est&aacute; mais tempo na &aacute;rea. Vamos l&aacute; ouvir?<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Para iniciar na programa&ccedil;&atilde;o primeiramente voc&ecirc; ter&aacute; que estudar bastante</li> <li>Gradua&ccedil;&atilde;o/Tecn&oacute;logo que de t&aacute; a base e o caminho das pedras</li> <li>Certifica&ccedil;&atilde;o</li> <li>Por onde come&ccedil;ar: l&oacute;gica de programa&ccedil;&atilde;o, algoritmos, HTTP, e por ai vai..</li> <li>Perregunes e sucessos</li> <li>Se voc&ecirc; quer, n&atilde;o desista, persista</li> <li>S&iacute;ndrome do impostor</li> <li>Carreiras e escada de carreiras</li> <li>Do desenvolvimento a cloud, arquitetura, projetos, DevOps e por ai vai...</li> <li>O mercado de trabalho</li> <li>O profissional do futuro</li> <li></li> <li>Os empregos do futuro e o futuro</li> <li>Treine, treine e continue treinando</li> <li>Maratonas de programa&ccedil;&atilde;o</li> <li>Hackathons</li> <li>Sites para treinar codifica&ccedil;&atilde;o</li> <li>Leia bastante livros t&eacute;cnicos</li> </ul> <p><br /><br /><strong>Links:</strong></p> <ul> <li><a href="https://www.profissionaisti.com.br/2016/06/10-sites-para-melhorar-sua-habilidade-em-programacao/" target="_blank" rel="noopener" title="10 sites para melhorar suas habilidades em programa&ccedil;&atilde;o">https://www.profissionaisti.com.br/2016/06/10-sites-para-melhorar-sua-habilidade-em-programacao/</a></li> <li><a href="https://loiane.com/2015/02/sites-para-treinar-logica-de-programacao-e-resolucao-de-problemas/" target="_blank" rel="noopener" title="sites para treinar l&oacute;gica de progama&ccedil;&atilde;o">https://loiane.com/2015/02/sites-para-treinar-logica-de-programacao-e-resolucao-de-problemas/</a></li> <li><a href="https://listadasminas.meninah.dev/" target="_blank" rel="noopener" title="lista das minas">https://listadasminas.meninah.dev/</a></li> <li><a href="https://gama.academy/carreira-front-end-developer/" target="_blank" rel="noopener" title="gama academy">https://gama.academy/carreira-front-end-developer/</a></li> </ul> <p><strong><br />Participantes</strong><br /><br />J&eacute;ssica Nathany (Software Developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="linkedin da J&eacute;ssica">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany/" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany/</a><br /><br />Carol Valencia (Solutions Architect at Aqua Security)<br />LinkedIn: <a href="https://www.linkedin.com/in/carolgv/" target="_blank" rel="noopener" title="Linkedin da Carol">https://www.linkedin.com/in/carolgv/</a><br />GIthub: <a href="https://github.com/krol3" target="_blank" rel="noopener" title="github da Carol Valencia">https://github.com/krol3</a><br /><br />Melanie Miranda(Desenvolvedora Front End na Juntos Somos Mais | Criadora do Lista das Minas)<br />LinkedIn: <a href="https://www.linkedin.com/in/melanie-miranda/" target="_blank" rel="noopener" title="Linkedin da Melanie Miranda">https://www.linkedin.com/in/melanie-miranda/</a><br />GIthub: <a href="https://github.com/mellmiranda" target="_blank" rel="noopener" title="github da Melaine Miranda">https://github.com/mellmiranda</a><br /><br />Paula Papis (Seguran&ccedil;a da Informa&ccedil;&atilde;o e empreendedorismo social)<br />Linkedln: <a href="https://www.linkedin.com/in/paula-papis-0043114/" target="_blank" rel="noopener" title="Linkedin da Paula Papis">https://www.linkedin.com/in/paula-papis-0043114/</a><br /><br />Micheli Silva(Desenvolvedora Frontend)<br />LinkedIn:<a href="https://www.linkedin.com/in/michele-silva-8b55a653/" target="_blank" rel="noopener" title="Linkedin da Michele Silva"> https://www.linkedin.com/in/michele-silva-8b55a653/</a><br />GIthub: <a href="https://github.com/micheleSilva" target="_blank" rel="noopener" title="github Michele silva">https://github.com/micheleSilva</a></p>',
           'Para quem está iniciando agora na área de desenvolvimento de software ou pretende entrar, escute esse podcast que está repleto de dicas, experiências de quem está mais tempo na área. Vamos lá ouvir?',
@@ -809,8 +857,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/dfe5cf9d-8103-467b-af0c-7139d76f6ba4vida-programador.jpg',
           '2019-06-13 07:47:00', '["carreira", "desenvolvimento de software"]', 'published', 45, 4, 2693, 1148, '2019-06-13 07:47:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-46-licoes-de-vida-no-vale-do-silicio-pra-vida-com-guilherme-jabur', @episode_fixture_audio_url, 2,
           '#46 Lições de vida no Vale do Silício pra vida com Guilherme Jabur',
           '<p>Nesta grava&ccedil;&atilde;o vamos conhecer um pouco mais sobre a hist&oacute;ria do Guilher Jabur e sua experi&ecirc;ncia em trabalhar em algumas startups do Vale do Silicio<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>O Poder das m&iacute;dias sociais</li> <li>S&iacute;ndrome do impostor</li> <li>Carreira (Trabalhei em v&aacute;rias empresas gigantes e algumas startups l&aacute; do vale do</li> <li>sil&iacute;cio, posso contar como consegui esses empregos).</li> <li>Mercado de trabalho</li> <li>Pq comecei a usar RN/React/GraphQL e al&eacute;m disso o que usamos atualmente para construir nossos projetos nas minhas empresas.</li> <li>Cursos, estudos e por onde come&ccedil;ar?</li> </ul> <p><br /><strong>Links</strong></p> <ul> <li><a href="https://www.youtube.com/watch?v=xbLpIhCsIdg">https://www.youtube.com/watch?v=xbLpIhCsIdg</a></li> <li><a href="https://medium.com/trainingcenter/graphql-para-iniciantes-a4cbe6c3da5d">https://medium.com/trainingcenter/graphql-para-iniciantes-a4cbe6c3da5d</a></li> <li><a href="https://www.howtographql.com/">https://www.howtographql.com/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany/" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany/</a><br /><br />Guilherme Jabur (Fullstack developer @ Confy)<br />LinkedIn: <a href="https://www.linkedin.com/in/guilherme-jabur-1648b4196/" target="_blank" rel="noopener" title="Linkedin do Guilherme Jabur">https://www.linkedin.com/in/guilherme-jabur-1648b4196/</a><br />GIthub: <a href="https://github.com/jaburx" target="_blank" rel="noopener" title="github do Guilherme Jabur">https://github.com/jaburx</a><br />Twitter: <a href="https://mobile.twitter.com/jaburx" target="_blank" rel="noopener" title="twitter do Guilherme Jabur">https://mobile.twitter.com/jaburx</a><br />Instagram: <a href="https://www.instagram.com/jaburx" target="_blank" rel="noopener" title="instagram Guilherme Jabur">https://www.instagram.com/jaburx</a><br />ReactBrasil: <a href="https://react-brasil.github.io/react-brasil-slack/" target="_blank" rel="noopener" title="slack react Brasil">https://react-brasil.github.io/react-brasil-slack/</a><br />Slack&nbsp; #challenge-foton<br /><br />Apoie :)<br />https://apoia.se/cafedebug</p>',
           'Nesta gravação vamos conhecer um pouco mais sobre a história do Guilher Jabur e sua experiência em trabalhar em algumas startups do Vale do Silicio.',
@@ -818,8 +867,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/49766d4f-7809-4a81-abb7-c9318957d50aentrevista-jabur.jpg',
           '2020-07-06 10:02:00', '["entrevista", "startups"]', 'published', 46, 12, 2750, 1188, '2020-07-06 10:02:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-47-home-office-habitos-e-como-extrair-o-melhor-do-tempo-na-quarentena', @episode_fixture_audio_url, 2,
           '#47 Home Office, hábitos e como extrair o melhor do tempo na quarentena',
           '<p>A quarentena mudou a rotina e h&aacute;bitos de pessoas do mundo inteiro, e claro das empresas tamb&eacute;m. E tiramos um tempo pra falar dessas mudan&ccedil;as, mudan&ccedil;as do modo como trabalhamos, criamos e entregamos nosso produto e mesmo nesse momento t&atilde;o triste e ca&oacute;tico, o que podemos tirar de algo de bom?<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Mantendo disciplina trabalho home office</li> <li>Vantagens e desvantagens</li> <li>Agregando valor a voc&ecirc; mesmo</li> <li>Estudos (Melhorando h&aacute;bitos) e saindo da rotina</li> <li>Construindo projetos pessoais e agregando valor</li> <li>Chegou a hora de aproveitar a quarentena e melhorar seus Skills</li> <li>De onde vem as grandes ideias?</li> </ul> <p><strong>Links</strong></p> <ul> <li><a href="https://www.youtube.com/watch?v=pIS48zoRzog&amp;feature=youtu.be" target="_blank" rel="noopener" title="v&iacute;deo">https://www.youtube.com/watch?v=pIS48zoRzog&amp;feature=youtu.be</a></li> <li><a href="https://dorly.blog/quatro-livros-sobre-como-trabalhar-remoto-sem-surtar/" target="_blank" rel="noopener" title="quatro livros sobre como trabalhar remoto sem surtar">https://dorly.blog/quatro-livros-sobre-como-trabalhar-remoto-sem-surtar/</a><br /><a href="https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2020/06/11/xp-pode-ganhar-sede-no-interior-de-sao-paulo-e-home-office-para-sempre.ghtml" target="_blank" rel="noopener" title="valor invest home office nas empresas">https://valorinveste.globo.com/mercados/renda-variavel/empresas/noticia/2020/06/11/xp-pode-ganhar-sede-no-interior-de-sao-paulo-e-home-office-para-sempre.ghtml</a></li> <li><a href="https://guiadoestudante.abril.com.br/blog/dicas-estudo/veja-como-aumentar-a-sua-produtividade-nos-estudos-com-a-tecnica-pomodoro/" target="_blank" rel="noopener" title="guia do estudante dicas de estudo como aumentar a produtividade">https://guiadoestudante.abril.com.br/blog/dicas-estudo/veja-como-aumentar-a-sua-produtividade-nos-estudos-com-a-tecnica-pomodoro/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Software Developer Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github:<a href="https://github.com/JessicaNathany/" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany/</a><br /><br />Dorly Neto (Ajudo pessoas a irem dormir mais inteligente do que quando acordaram.)<br />LinkedIn: <a href="https://www.linkedin.com/in/dorlyneto/" target="_blank" rel="noopener" title="Linkedin do Dorly Neto">https://www.linkedin.com/in/dorlyneto/</a><br />Twitter: <a href="https://www.twitter.com/dorlyneto" target="_blank" rel="noopener" title="twitter Dorly Neto">https://www.twitter.com/dorlyneto</a><br />Instagram: <a href="https://www.instagram.com/dorlyneto" target="_blank" rel="noopener" title="instagram Dorly Neto">https://www.instagram.com/dorlyneto</a><br /><br />Gustavo (Fullstack developer)<br />LinkedIn:<a href="https://www.linkedin.com/in/gustavo-figueira/" target="_blank" rel="noopener" title="Linkedin do Gustavo Figueira">https://www.linkedin.com/in/gustavo-figueira/</a><br /><br />Apoie :)<br />https://apoia.se/cafedebug</p>',
           'A quarentena mudou a rotina e hábitos de pessoas do mundo inteiro, e claro das empresas também. E tiramos um tempo pra falar dessas mudanças, mudanças do modo como trabalhamos, criamos e entregamos nosso produto e mesmo nesse momento tão triste e caótico, o que podemos tirar de algo de bom?',
@@ -827,8 +877,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/d889236f-eed9-4b48-8500-822b63e49a06home-office.jpg',
           '2020-08-03 07:30:00', '["home office", "programas não técnicos"]', 'published', 47, 22, 2756, 1265, '2020-08-03 07:30:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-48-os-desafios-do-ux-para-o-crescimento-dos-negocios-e-produtos', @episode_fixture_audio_url, 2,
           '#48 Os desafios do UX para o crescimento dos negócios e produtos',
           '<p>Nessa grava&ccedil;&atilde;o iremos falar sobre a uni&atilde;o entre design de UX e desenvolvimento de software para neg&oacute;cios<br /><br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>O que a equipe de design de UX faz?</li> <li>O que a equipe de desenvolvimento faz?</li> <li>Como trabalhar juntos UX, DEV e um Business UX (ou outro nome no lugar de UX)</li> <li>Os desafios</li> <li>Uni&atilde;o dos Devs e UX</li> <li>Business design</li> <li>Mercado de trabalho</li> </ul> <p><br /><strong>Links&nbsp;</strong></p> <ul> <li><a href="https://garimpoux.com.br/" target="_blank" rel="noopener" title="garimpoux">https://garimpoux.com.br/</a></li> <li><a href="https://www.ideo.com/" target="_blank" rel="noopener" title="ideo">https://www.ideo.com/</a></li> <li><a href="https://www.instagram.com/2share_it/" target="_blank" rel="noopener" title="2share it">https://www.instagram.com/2share_it/</a></li> <li><a href="https://www.instagram.com/garimpoux/" target="_blank" rel="noopener" title="instagram do garimpoux">https://www.instagram.com/garimpoux/</a></li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer Backend Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany/" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany/</a><br /><br />Fernanda (Oliveira CEO Garimpo UX)<br />Linkedin: <a href="https://www.linkedin.com/in/feralvesoliveira/" target="_blank" rel="noopener" title="Linkedin da Fernanda Oliveira">https://www.linkedin.com/in/feralvesoliveira/</a><br /><br />Raquel Nishimura (New Business Manager Garimpo UX)<br />Linkedin: <a href="https://www.linkedin.com/in/raquelanishimura/" target="_blank" rel="noopener" title="Linkedin da Raquel Nishimura">https://www.linkedin.com/in/raquelanishimura/</a><br /><br />Twitter: @cafedebug</p>',
           'Nessa gravação iremos falar sobre a união entre design de UX e desenvolvimento de software para negócios.',
@@ -836,8 +887,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0ea7f2fe-bee9-4e09-8ad7-3355c2a0cf8fux.jpg',
           '2020-08-16 10:10:00', '["UX", "negócios"]', 'published', 48, 26, 2746, 1181, '2020-08-16 10:10:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-49-react', @episode_fixture_audio_url, 2,
           '#49 React',
           '<p>Hoje faremos uma grava&ccedil;&atilde;o sobre React, vamos entender mais sobre esse framework e como vem crescendo e ganhando for&ccedil;a a cada dia.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Um pouco sobre React</li> <li>Prop&oacute;sitos que o React veio resolver</li> <li>Ambientes</li> <li>Vantagens do React</li> <li>React &eacute; o framework Js preferido dos frontends e full stack?</li> <li>Cases de sucesso</li> <li>Para aprender React &eacute; necess&aacute;rio ter um bom dom&iacute;nio em</li> <li>Testes unit&aacute;rios</li> <li>Carreiras</li> <li>Mercado de trabalho</li> </ul> <p><br /><br /><strong>Links</strong></p> <ul> <li><a href="https://pt-br.reactjs.org/" target="_blank" rel="noopener" title="reactjs.org">https://pt-br.reactjs.org/</a></li> <li><a href="https://blog.geekhunter.com.br/um-guia-para-usar-react-js/" target="_blank" rel="noopener" title="guia para usar reactjs">https://blog.geekhunter.com.br/um-guia-para-usar-react-js/</a></li> <li><a href="https://2019.stateofjs.com/overview/" target="_blank" rel="noopener" title="stateofjs">https://2019.stateofjs.com/overview/</a></li> <li><a href="https://testing-library.com/docs/react-testing-library/intro" target="_blank" rel="noopener" title="react testing library info">https://testing-library.com/docs/react-testing-library/intro</a></li> <li><a href="https://jestjs.io/" target="_blank" rel="noopener" title="jetjs.io">https://jestjs.io/</a></li> <li><a href="https://github.com/react-brasil" target="_blank" rel="noopener" title="react Brasil">https://github.com/react-brasil</a></li> <li><a href="https://medium.com/reactbrasil" target="_blank" rel="noopener" title="react brasil blog">https://medium.com/reactbrasil</a></li> <li><a href="https://sharerh.com/women-can-code-2/" target="_blank" rel="noopener" title="women can code">https://sharerh.com/women-can-code-2/</a></li> <li><a href="https://www.venturus.org.br/4tech/" target="_blank" rel="noopener" title="ventures vagas react">https://www.venturus.org.br/4tech/</a></li> <li><a href="https://sibelius.substack.com/p/your-qa-wont-get-this-bug" target="_blank" rel="noopener" title="Sibelius substack">https://sibelius.substack.com/p/your-qa-wont-get-this-bug</a></li> <li><a href="https://sibelius.substack.com/p/time-preference-and-software" target="_blank" rel="noopener" title="substack time preference and software">https://sibelius.substack.com/p/time-preference-and-software</a></li> <li><a href="https://github.com/react-brasil/vagas/issues" target="_blank" rel="noopener" title="github vagas">https://github.com/react-brasil/vagas/issues</a></li> <li><a href="https://reactconf.com.br/" target="_blank" rel="noopener" title="reactconf">https://reactconf.com.br/</a></li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Desenvolvedora Backend Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br /><br />Sibelius Seraphini(CTO na Feedback House)<br />Linkedin: <a href="https://www.linkedin.com/in/sibeliusseraphini/" target="_blank" rel="noopener" title="Linkedin Sibeluius">https://www.linkedin.com/in/sibeliusseraphini/</a><br />Github: <a href="https://github.com/sibelius" target="_blank" rel="noopener" title="github Sibelius">https://github.com/sibelius</a><br />Twitter: <a href="https://twitter.com/sseraphini" target="_blank" rel="noopener" title="twitter Sibelius">https://twitter.com/sseraphini</a><br /><br />Jo&atilde;o Victor Ignacio (Fullstack Engineer na Venturus - Centro de Inova&ccedil;&atilde;o e Tecnologia)<br />LinkedIn: <a href="https://www.linkedin.com/in/ignaciojv/" target="_blank" rel="noopener" title="Linkedin do Inacio">https://www.linkedin.com/in/ignaciojv/</a><br />Github: <a href="https://github.com/ignaciojvig" target="_blank" rel="noopener" title="github Jo&atilde;o Victor">https://github.com/ignaciojvig</a><br />Twitter:<a href="https://twitter.com/Lost_In_Ignacio" target="_blank" rel="noopener" title="Linkedin Jo&atilde;o Victor"> https://twitter.com/Lost_In_Ignacio</a><br /><br />Laura Beatris (Frontend Engineer - Jungsoft) <br />Linkedin: <a href="https://www.linkedin.com/in/laurabeatris/" target="_blank" rel="noopener" title="Linkeidn da Laura Beatris">https://www.linkedin.com/in/laurabeatris/</a> <br />Github: <a href="https://github.com/LauraBeatris" target="_blank" rel="noopener" title="github da Laura Beatris">https://github.com/LauraBeatris</a> <br />Twitter: <a href="https://twitter.com/lauradotjs" target="_blank" rel="noopener" title="twiter Laura">https://twitter.com/lauradotjs</a></p>',
           'Hoje faremos uma gravação sobre React, vamos entender mais sobre esse framework e como vem crescendo e ganhando força a cada dia.',
@@ -845,8 +897,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ffa32ebd-26a6-415a-bc19-a9ed9c2d4eefreact.jpg',
           '2020-08-24 08:31:10', '["react", "framework"]', 'published', 49, 13, 2750, 1188, '2020-08-24 08:31:10', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-50-go-o-que-mudou-durante-um-ano', @episode_fixture_audio_url, 2,
           '#50 GO! O que mudou durante um ano?',
           '<p>J&aacute; faz mais ou menos um ano que fizemos uma grava&ccedil;&atilde;o sobre GO, e desta vez, vamos ver o que mudou de l&aacute; pra c&aacute; com essa linguagem, suas libs, ferramentas, tecnologias etc.<br /><br /></p> <p><strong>Assuntos do tema</strong></p> <ul> <li>Novidades de Go desde o epis&oacute;dio anterior sobre a linguagem (de 21/05/19)</li> <li>Novidades no error handling (go 1.13)</li> <li>Design draft de Generics</li> <li>Go.dev (post no blog) - uma abordagem mais amig&aacute;vel</li> <li>Anivers&aacute;rio de 10 anos em novembro/2019</li> <li>Modules - entrou na vers&atilde;o 1.12 (de mar&ccedil;o/19) mas desde ent&atilde;o tem sido mais</li> <li>dotado e abordado</li> <li>Por onde come&ccedil;ar?</li> <li>Que materiais s&atilde;o mais amig&aacute;veis? As pessoas costumam indicar o Tour of Go, mas ele serve apenas pra quem j&aacute; programa. Ent&atilde;o &eacute; importante dividir em dois perfis:<br />1) pra quem j&aacute; programa;<br />2) pra quem n&atilde;o programa<br />Aprenda go com testes: https://larien.gitbook.io/aprenda-go-com-testes/<br />Testes unit&aacute;rios<br /><a href="https://github.com/stretchr/testify" target="_blank" rel="noopener" title="Stretchr testify">https://github.com/stretchr/testify</a></li> <li><a href="https://github.com/golang/mock" target="_blank" rel="noopener" title="github golang mock">https://github.com/golang/mock</a></li> <li><a href="https://insights.stackoverflow.com/survey/2020" target="_blank" rel="noopener" title="stackoverflow survey 2020">https://insights.stackoverflow.com/survey/2020</a></li> <li><a href="https://blog.golang.org/survey2019-results" target="_blank" rel="noopener" title="blog golang survey 2019">https://blog.golang.org/survey2019-results</a></li> <li><a href="https://medium.com/@denis_santos/primeiros-passos-com-golang-c3368f6d707a" target="_blank" rel="noopener" title="primeiros passos para golang">https://medium.com/@denis_santos/primeiros-passos-com-golang-c3368f6d707a</a></li> <li><a href="https://www.alura.com.br/artigos/criando-uma-simples-aplicacao-web-com-go" target="_blank" rel="noopener" title="criando uma simples aplica&ccedil;&atilde;o web com Go">https://www.alura.com.br/artigos/criando-uma-simples-aplicacao-web-com-go</a></li> <li>Tooling</li> <li>Dicas da caixinha de ferramentas das participantes</li> <li>Comunidades</li> <li>Venha pela linguagem, fique pelas pessoas (a frase &eacute; da talk do Nathan Davies)</li> <li>Eventos e lives</li> <li>Mercado</li> <li>Mudou alguma coisa de um ano pra c&aacute;? Impacto do COVID?</li> <li><a href="https://github.com/Gommunity/vagas/issues" target="_blank" rel="noopener" title="vagas Go community github">https://github.com/Gommunity/vagas/issues</a></li> <li><a href="https://golang.org/" target="_blank" rel="noopener" title="golang.org">https://golang.org/</a></li> <li><a href="https://www.meetup.com/golangbr/" target="_blank" rel="noopener" title="meetup golang">https://www.meetup.com/golangbr/</a></li> <li><a href="https://www.meetup.com/Women-Who-Go-Sampa/" target="_blank" rel="noopener" title="Meetup Women who Go Sampa">https://www.meetup.com/Women-Who-Go-Sampa/</a></li> <li>Women Who Go:<a href="https://womenwhogocwb.github.io" target="_blank" rel="noopener" title="github p&aacute;gina women go "> https://womenwhogocwb.github.io</a></li> </ul> <p><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer Backend .NET e Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="github J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br />Medium: <a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener" title="Medium da J&eacute;ssica Nathany">https://medium.com/@JessicaNathanyF</a><br /><br />Marcela Sisiliani(Co Organizer at Golang SP and Women Who Go Sampa)<br />LinkedIn: <a href="https://www.linkedin.com/in/masisiliani/" target="_blank" rel="noopener" title="Linkedin da Marcela Sisiliani">https://www.linkedin.com/in/masisiliani/</a><br />Medium: <a href="https://medium.com/rd-shipit" target="_blank" rel="noopener" title="Medium">https://medium.com/rd-shipit</a><br /><br />Erika Carvalho (Desenvolvedora Back-end na Stone, organizadora do Women Who Go Curitiba)<br />Linkedin: <a href="https://www.linkedin.com/in/erika-carvalho/" target="_blank" rel="noopener" title="Linkedin da Erika Carvalho">https://www.linkedin.com/in/erika-carvalho/</a><br />Twitter: <a href="https://twitter.com/erikones_" target="_blank" rel="noopener" title="twitter Erika Carvalho">https://twitter.com/erikones_</a><br /><br />Alex Rios (Tech Lead e organizador das comunidades de Kotlin e Golang na cidade de curitiba)<a href="https://t.me/grupoDeEstudosGolang" target="_blank" rel="noopener" title="grupo de estudos Golang">https://t.me/grupoDeEstudosGolang</a><br />site: <a href="alexrios.dev" target="_blank" rel="noopener" title="site do Alex">alexrios.dev</a><br />Comunidades:<br />Golang CWB: <a href="https://www.meetup.com/GolangCWB/" target="_blank" rel="noopener" title="Meetup Golang CWB">https://www.meetup.com/GolangCWB/</a><br /><br />Jefferson Otoni Lima (Senior Software Engineer and Architect)<br />Linkedin: <a href="https://www.linkedin.com/in/jeffotoni" target="_blank" rel="noopener" title="Linkedin do Jefferson Otoni">https://www.linkedin.com/in/jeffotoni</a><br />Twitter: <a href="https://twitter.com/jeffotoni" target="_blank" rel="noopener" title="twitter do Jefferson Otoni">https://twitter.com/jeffotoni</a><br />Github: <a href="https://github.com/jeffotoni" target="_blank" rel="noopener" title="Github do Jefferson Otoni">https://github.com/jeffotoni</a><br />Posts: <a href="https://medium.com/@jeffotoni" target="_blank" rel="noopener" title="Medium do Jefferson Ottoni">https://medium.com/@jeffotoni</a><br />Palestras: <a href="https://speakerdeck.com/jeffotoni" target="_blank" rel="noopener" title="palestras">https://speakerdeck.com/jeffotoni</a><br />Comunidades:<br />Golang Belo Horizonte: <a href="https://www.meetup.com/pt-BR/go-belo-horizonte" target="_blank" rel="noopener" title="Golang Belo Horizonte">https://www.meetup.com/pt-BR/go-belo-horizonte</a><br />Grupos:<br /><a href="https://gophers.slack.com/" target="_blank" rel="noopener" title="slack">https://gophers.slack.com/</a><br /><br /><a href="https://t.me/go_br">ttps://t.me/go_br</a></p>',
           'Já faz mais ou menos um ano que fizemos uma gravação sobre GO, e desta vez, vamos ver o que mudou de lá pra cá com essa linguagem, suas libs, ferramentas, tecnologias etc.',
@@ -854,8 +907,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/13e2a55c-ebe6-4710-9ad7-11fbcecf445fgolang.jpg',
           '2020-08-31 08:30:01', '["go", "goland"]', 'published', 50, 17, 2896, 1392, '2020-08-31 08:30:01', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-51-como-a-tecnologia-contribuiu-para-a-producao-da-cerveja', @episode_fixture_audio_url, 2,
           '#51 Como a tecnologia contribuiu para a produção da cerveja',
           '<p>Nesta grava&ccedil;&atilde;o vamos falar algumas das tecnologias que foram criadas a partir da cerveja.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>Antibioterapia, Egito, s&eacute;culo III-V</li> <li>Guilherme IV, Reinheitsgeboot,1516</li> <li>Processo de pasteriza&ccedil;&atilde;o, 1857</li> <li>Geladeira 1876, Carl von Linde</li> <li>Michael Owens, 1908, automatiza&ccedil;&atilde;o</li> <li>William Sealy Gosset, 1908, t-student</li> <li>Soren Sorensen, 1909, pH</li> <li>Relev&acirc;ncia da cerveja na sociedade, inclusive no seu aparecimento, 3500 AC</li> <li>O que a tecnologia tem haver com a cerveja?</li> <li>Os avan&ccedil;os tecnol&oacute;gicos contribu&iacute;ram com a mudan&ccedil;a da f&oacute;rmula ou a produ&ccedil;&atilde;o em si da cerveja?</li> </ul> <p><br />Links&nbsp;</p> <ul> <li><a href="https://www.facebook.com/iq.usp/posts/2653167874697427/" target="_blank" rel="noopener" title="Facebook da entrevista do Luis">https://www.facebook.com/iq.usp/posts/2653167874697427/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer Backend .NET e Host)<br />LinkedIn:<a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany"> https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br />Medium: <a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener" title="Medium J&eacute;ssica Nathany">https://medium.com/@JessicaNathanyF</a><br /><br />Lu&iacute;s Francisco Moreira Gon&ccedil;alves (Qu&iacute;mica no Instituto de Qu&iacute;mica da Universidade de S&atilde;o Paulo (IQ-USP) e Mestre em Medicina (Universidade do Minho))<br /><a href="http://www.iq.usp.br/lmgoncalves/" target="_blank" rel="noopener" title="usp">http://www.iq.usp.br/lmgoncalves/</a><br /><a href="http://lattes.cnpq.br/1060630132131137" target="_blank" rel="noopener" title="cnpq lattes">http://lattes.cnpq.br/1060630132131137</a></p>',
           'Nesta gravação vamos falar algumas das tecnologias que foram criadas a partir da cerveja.',
@@ -863,8 +917,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/09503538-e2ae-4c69-b902-47f57929eae2cerveja.jpg',
           '2020-09-14 09:01:55', '["programas não técnico", "pesquisas", "ciência"]', 'published', 51, 22, 2750, 1188, '2020-09-14 09:01:55', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-52-entendo-melhor-sobre-o-processo-de-recrutamento-e-recrutadores', @episode_fixture_audio_url, 2,
           '#52 Entendo melhor sobre o processo de recrutamento e recrutadores',
           '<p>Nesta grava&ccedil;&atilde;o vamos falar sobre Recrutamento de profissionais na &aacute;rea de tecnologia. Conversamos com a Co-founder da Taque que &eacute; uma plataforma de sele&ccedil;&atilde;o digital.<br /><br /><strong>Assuntos do tema</strong></p> <ul> <li>O processo seletivo precisa ser r&aacute;pido e efetivo;</li> <li>Perfil pessoal deve estar alinhado a cultura e valores da empresa;</li> <li>Perfil profissional - conhecimento e habilidades - alinhados com a &aacute;rea t&eacute;cnica</li> <li>aquela vaga (exemplo: &aacute;rea de produtos)</li> <li>&ldquo;A busca pelos devs&rdquo; no Linkdln</li> <li>Comportamento de recrutadores e profissionais</li> <li>A falta de feedback de algumas empresas</li> <li>RH despreparada para dialogar com profissionais com especialidades em</li> <li>ecnologia</li> <li>Processo seletivo precisa ser r&aacute;pido e efetivo</li> <li>Processo feito em etapas: triagem, entrevistas e tempo de contrata&ccedil;&atilde;o</li> <li>Processo para o RH, como um candidato se destaca</li> </ul> <p><br /><strong>Links&nbsp;</strong></p> <ul> <li><a href="https://www.facebook.com/iq.usp/posts/2653167874697427/">https://www.facebook.com/iq.usp/posts/2653167874697427/</a></li> <li><a href="https://docs.google.com/document/d/1GbDBim5W03H0tfWaW3mrjBSgqaPyYJT1P5JMqw8RhOE/edit%20(pauta%20sobre%20Recrutamento%20digital)">https://docs.google.com/document/d/1GbDBim5W03H0tfWaW3mrjBSgqaPyYJT1P5JMqw8RhOE/edit (pauta sobre Recrutamento digital)</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer Backend .NET e Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br /><br /><br />Denise (S&oacute;cia da Taqe, aplicativo para recrutamento de jovens, S&oacute;cia-Diretora da Or&eacute; Consultoria Educa&ccedil;&atilde;o e Desenvolvimento Humano)<br />Linkdln: <a href="https://www.linkedin.com/in/denise-asnis-519154/" target="_blank" rel="noopener" title="Linkedin da Denis Asnis">https://www.linkedin.com/in/denise-asnis-519154/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou divulgar a marca da sua empresa, entre em contato em <a href="mailto:debugcafe@gmail.com">debugcafe@gmail.com</a></p>',
           'Nesta gravação vamos falar sobre Recrutamento de profissionais na área de tecnologia. Conversamos com a Co-founder da Taque que é uma plataforma de seleção digital.',
@@ -872,8 +927,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0821ee62-f11b-482a-bab1-b5c84ff304d7recrutamento.jpg',
           '2020-09-21 08:45:32', '["programas não técnico", "recrutadores"]', 'published', 52, 22, 2730, 1197, '2020-09-21 08:45:32', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-53-sirius-conheca-o-maior-acelerador-de-particulas-do-brasil', @episode_fixture_audio_url, 2,
           '#53 [Sirius] conheça o maior acelerador de partículas do Brasil',
           '<p>Sirius &eacute; um acelerador de part&iacute;culas do tipo s&iacute;ncrotron localizado no CNPEM (Centro Nacional de Pesquisa em Energia e Materiais), no munic&iacute;pio de Campinas, no interior de S&atilde;o Paulo, Brasil. O Laborat&oacute;rio Nacional de Luz S&iacute;ncrotron, que j&aacute; administrava o primeiro acelerador de part&iacute;culas do Brasil, o UVX, que foi desligado no ano passado, coordena tamb&eacute;m o projeto do Sirius.<br /><br /><strong>Assuntos abordados no tema</strong></p> <ul> <li>Sobre o Sirius e como surgiu</li> <li>Curiosidades</li> <li>Quais softwares &eacute; utilizado para trabalhar com as imagens fornecidas pelo Sirius?</li> <li>O que &eacute; e como funciona o acelerador de part&iacute;culas?</li> <li>Equipamentos fabricados no Brasil</li> <li>Quantos aceleradores de part&iacute;culas existem no Brasil?</li> <li>Como um pesquisador pode ter uma an&aacute;lise feita no Sirius?</li> <li>Contribui&ccedil;&otilde;es com rela&ccedil;&atilde;o ao coronav&iacute;rus</li> <li>Visita&ccedil;&atilde;o</li> <li>Men&ccedil;&otilde;es e contribui&ccedil;&otilde;es Sirius</li> </ul> <p><br /><strong>Links</strong></p> <ul> <li><a href="https://jornal.usp.br/ciencias/ciencias-exatas-e-da-terra/maior-acelerador-de-particulas-do-mundo-passa-por-um-upgrade-o-que-vem-por-ai/" target="_blank" rel="noopener" title="jornal usp acelerador de part&iacute;culas">https://jornal.usp.br/ciencias/ciencias-exatas-e-da-terra/maior-acelerador-de-particulas-do-mundo-passa-por-um-upgrade-o-que-vem-por-ai/</a></li> <li><a href="https://vejasp.abril.com.br/cidades/estrutura-cientifica-campinas-coronavirus/" target="_blank" rel="noopener" title="Veja - estrutura cient&iacute;fica campinas coronav&iacute;rus">https://vejasp.abril.com.br/cidades/estrutura-cientifica-campinas-coronavirus/</a></li> <li><a href="https://www.lnls.cnpem.br/sirius/" target="_blank" rel="noopener" title="site CNPEM">https://www.lnls.cnpem.br/sirius/</a></li> <li><a href="https://www.youtube.com/watch?v=S_cx96fFFss" target="_blank" rel="noopener" title="v&iacute;deos sobre o S&iacute;rius">https://www.youtube.com/watch?v=S_cx96fFFss</a></li> <li><a href="https://www.lnls.cnpem.br/ciencia/" target="_blank" rel="noopener" title="site lns cnpem">https://www.lnls.cnpem.br/ciencia/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Software Developer e Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br /><br />Weslley Fratini (Software Developer Backend | Software engineering student e Co-host)<br />Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub: <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="github do Weslley Fratini">https://github.com/WeslleyFratini</a> <br /><br />Douglas Galante(Researcher and group leader at the Brazilian Center for Research in Energy and Materials )<br />LinkedIn: <a href="https://www.linkedin.com/in/douglas-galante/" target="_blank" rel="noopener" title="Linkedin Douglas Galante">https://www.linkedin.com/in/douglas-galante/</a><br />Email: <a href="mailto:douglas.galante@lnls.br">douglas.galante@lnls.br</a></p> <p>D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou anunciar envie um email no debugcafe@gmail.com</p>',
           'Sirius é um acelerador de partículas do tipo síncrotron localizado no CNPEM (Centro Nacional de Pesquisa em Energia e Materiais), no município de Campinas, no interior de São Paulo, Brasil.',
@@ -881,8 +937,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/8b74012f-a17b-4d1a-b97d-a473c6114a44sirius.jpg',
           '2020-10-26 08:45:32', '["ciência", "acelerador de partículas sírius"]', 'published', 53, 5, 2750, 1188, '2020-10-26 08:45:32', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-54-facilidade-de-criar-interfaces-mobile-utilizando-flutter', @episode_fixture_audio_url, 2,
           '#54 Facilidade de criar interfaces mobile utilizando Flutter',
           '<p>Flutter &eacute; um kit de desenvolvimento de interface de usu&aacute;rio, de c&oacute;digo aberto, criado pelo Google, que possibilita a cria&ccedil;&atilde;o de aplicativos compilados nativamente.<br />O Flutter utiliza como linguagem de programa&ccedil;&atilde;o o DART, criada em 2011 e tamb&eacute;m mantida pela Google, que j&aacute; &eacute; uma grande vantagem, pois a mesma empresa que mant&eacute;m o framework tamb&eacute;m manter a linguagem. <br /><br /><strong>Assuntos abordados no tema</strong></p> <ul> <li>Da onde veio a ideia de criar um canal pra falar sobre Flutter?</li> <li>Um pouco sobre flutter</li> <li>Linguagem Dart do flutter</li> <li>Como come&ccedil;ar aprender Flutter?</li> <li>Em compara&ccedil;&atilde;o com o React Native, quais s&atilde;o os diferenciais positivos do Flutter?</li> <li>Quais empresas usam flutter?</li> <li>Vale a pena mudar um aplicativo para o flutter?</li> <li>Vantagens e desvantagens de usar flutter?</li> <li>Quais as perspectivas do flutter?</li> <li>Como &eacute; o mercado em flutter?</li> </ul> <p><br /><strong>Links&nbsp;</strong></p> <ul> <li>Site Flutter - <a href="https://flutter.dev/" target="_blank" rel="noopener" title="flutter site">https://flutter.dev/</a></li> <li>Canal Flutter <a href="https://www.youtube.com/channel/UCplT2lzN6MHlVHHLt6so39A" target="_blank" rel="noopener" title="canal Flutter youtube">https://www.youtube.com/channel/UCplT2lzN6MHlVHHLt6so39A</a></li> <li>Artigo sobre Flutter - <a href="https://medium.com/toshiossada/por-que-flutter-8f17cc2bb02e" target="_blank" rel="noopener" title="Medium - Flutter">https://medium.com/toshiossada/por-que-flutter-8f17cc2bb02e</a></li> <li>Flutterando - <a href="https://linktr.ee/Flutterando" target="_blank" rel="noopener" title="Flutterando">https://linktr.ee/Flutterando</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Software Developer backend e host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br /><br />Weslley Fratini (Developer Backend e co-host)<br />Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub: <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="github do Weslley Fratini">https://github.com/WeslleyFratini</a><br />Medium:<a href="https://medium.com/@weslleyfratini" target="_blank" rel="noopener" title="Medium Weslley"> https://medium.com/@weslleyfratini</a> <br /><br />Jacob (GDE Flutter | Flutterando Founder | CEO F-Team)<br />Linkdln: <a href="https://www.linkedin.com/in/jacob-moura/" target="_blank" rel="noopener" title="Linkedin do Jacob Moura">https://www.linkedin.com/in/jacob-moura/</a> <br />GitHub: <a href="https://github.com/jacobaraujo7" target="_blank" rel="noopener" title="github Jacob Moura">https://github.com/jacobaraujo7</a><br />Site: <a href="https://flutterando.com.br/" target="_blank" rel="noopener" title="flutterando site ">https://flutterando.com.br/</a> <br />Canal Youtube: <a href="https://www.youtube.com/user/jacobaraujo7" target="_blank" rel="noopener" title="canal Jacob Moura">https://www.youtube.com/user/jacobaraujo7</a> <br /><br />D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou anunciar envie um email no debugcafe@gmail.com</p>',
           'Flutter é um kit de desenvolvimento de interface de usuário, de código aberto, criado pelo Google, que possibilita a criação de aplicativos compilados nativamente.',
@@ -890,8 +947,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0979d3ab-9391-4545-854f-207c6d5a38fcflutter.jpg',
           '2020-10-26 00:00:00', '["flutter", "frameworks"]', 'published', 54, 13, 2750, 1188, '2020-10-26 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-55-um-pouco-sobre-devops-e-como-e-trabalhar-no-github-com-priscila-heller', @episode_fixture_audio_url, 2,
           '#55 Um pouco sobre DevOps e como é trabalhar no GitHub, com Priscila Heller',
           '<p>Nesta grava&ccedil;&atilde;o&nbsp; conversamos com a Priscila Heller Tech Lead do GitHub falar sobre DevOps e como &eacute; trabalhar no GitHub. <br /><br /><strong>Assuntos abordados no tema</strong></p> <ul> <li>Carreira de DevOps</li> <li>Continuous Integration</li> <li>Deploy Cont&iacute;nuo</li> <li>Desenvolvedor tamb&eacute;m deve entender o b&aacute;sico de DevOps?</li> <li>Custo X Desempenho na cloud para aplica&ccedil;&otilde;es pequenas e projetos pessoais</li> <li>Trajet&oacute;ria para trabalhar no gitHub</li> <li>Diversidade das pessoas no gitHub</li> <li>Como &eacute; trabalhar no gitHub</li> <li>Processo seletivo</li> <li>Git terminal ou Git desktop, qual usar?</li> </ul> <p><br /><strong>Links</strong>&nbsp;</p> <ul> <li><a href="https://bitzen.tech/pt-br/tecnologia/o-que-e-gitflow-fluxo-de-desenvolvimento-com-gitflow/" target="_blank" rel="noopener" title="fluxo do gitflow ">https://bitzen.tech/pt-br/tecnologia/o-que-e-gitflow-fluxo-de-desenvolvimento-com-gitflow/</a></li> <li><a href="https://hipsters.tech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213/" target="_blank" rel="noopener" title="integra&ccedil;&atilde;o cont&iacute;nua hipsters ponto tech">https://hipsters.tech/integracao-continua-deploy-continuo-e-github-actions-hipsters-213/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Programadora e host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="github da J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br /><br />Weslley Fratini (Developer Backend e co-host)<br />Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub: <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="github Weslley Fratini">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini" target="_blank" rel="noopener" title="Medium Weslley">https://medium.com/@weslleyfratini</a> <br /><br />Priscila Heller (Engenheira de Suporte no GitHub)<br />Linkdln:<a href="https://www.linkedin.com/in/priscila-heller/" target="_blank" rel="noopener" title="Linkeidn Priscila Heller"> https://www.linkedin.com/in/priscila-heller/</a><br />GitHub: <a href="https://github.com/talktopri?tab=repositories" target="_blank" rel="noopener" title="github Priscila Heller">https://github.com/talktopri?tab=repositories</a><br />Site:<a href="https://github.com/about/diversity" target="_blank" rel="noopener" title="site github diversity"> https://github.com/about/diversity</a><br />Projeto: <a href="https://github.com/brasilidade" target="_blank" rel="noopener" title="github pagina Priscila Heller">https://github.com/brasilidade</a><br /><br />D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou anunciar envie um email no debugcafe@gmail.com</p>',
           'Nesta gravação  conversamos com a Priscila Heller Tech Lead do GitHub falar sobre DevOps e como é trabalhar no GitHub.',
@@ -899,8 +957,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/b96efe5b-8752-484c-b997-47272921ddcbgithub-devops.jpg',
           '2020-11-03 00:00:00', '["devops", "carreira github"]', 'published', 55, 10, 2738, 1188, '2020-11-03 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-56-linguagem-kotlin-com-micael-mota', @episode_fixture_audio_url, 2,
           '#56 Linguagem Kotlin com Micael Mota',
           '<p>Nesta grava&ccedil;&atilde;o conversamos sobre Kotlin e como &eacute; o mercado de trabalho no Canad&aacute;.<br /><br /><strong>Assuntos abordados no tema</strong></p> <ul> <li>Um pouco sobre Micael Mota</li> <li>Como conseguiu uma vaga de desenvolvedor mobile no canad&aacute;?</li> <li>Como &eacute; trabalhar com desenvolvimento kotlin</li> <li>Trabalha com desenvolvimento Nativo ou Hibrido (flutter/react)</li> <li>Qual a diferen&ccedil;a de Kotlin para Java?]</li> <li>Mercado de trabalho</li> </ul> <p><strong>Links</strong></p> <ul> <li><a href="https://developer.android.com/kotlin?hl=pt-br" target="_blank" rel="noopener" title="Kotlin">https://developer.android.com/kotlin?hl=pt-br</a></li> </ul> <p><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Programadora e host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="github J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br /><br />Weslley Fratini (Developer Backend e co-host)<br />Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub: <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="github Weslley Fratini">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini" title="medium Weslley Fratini">https://medium.com/@weslleyfratini</a> <br /><br />Micael Mota (Software Enginner at C&aacute;nada)<br />Linkdln: <a href="https://www.linkedin.com/in/micaelomota/" target="_blank" rel="noopener" title="Linkedin Micael Motta">https://www.linkedin.com/in/micaelomota/</a> <br />Github:<a href="https://github.com/micaelomota" target="_blank" rel="noopener" title="github Micael Motta"> https://github.com/micaelomota</a><br />Youtube: <a href="https://www.youtube.com/user/micaelomota" target="_blank" rel="noopener" title="canal do Micael">https://www.youtube.com/user/micaelomota</a><br />Site: <a href="https://devmicaelomota.com.br/" target="_blank" rel="noopener" title="site do Micael">https://devmicaelomota.com.br/</a> <br />Curso: <a href="https://www.udemy.com/course/logica-de-programacao-para-todos/" target="_blank" rel="noopener" title="programa&ccedil;&atilde;o para todos">https://www.udemy.com/course/logica-de-programacao-para-todos/</a></p> <p>D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou anunciar envie um email no debugcafe@gmail.com</p>',
           'Nesta gravação conversamos sobre Kotlin e como é o mercado de trabalho no Canadá.',
@@ -908,8 +967,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1d0e5a9a-ef66-4616-9a71-74dccee09c772ed2a49b-4e1e-4130-9beb-0a015f290138kotlin.jpg',
           '2020-11-25 00:00:00', '["kotlin", "frameworks"]', 'published', 56, 13, 2750, 1188, '2020-11-25 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-57-design-de-software-patterns-anemicos-e-clean-arquitecture', @episode_fixture_audio_url, 2,
           '#57 Design de Software, Patterns Anêmicos e Clean Arquitecture',
           '<p>Nesta grava&ccedil;&atilde;o falamos sobre patterns an&ecirc;micos e alguns conceitos sobre patterns, design de software e clean arquitecture. Entrevistamos o F&aacute;bio Falavinha que &eacute; Arquiteto de Software da Interplayers e explica de forma simplista todos esses conceitos de arquitetura.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li>Utilizando patterns na sua arquitetura sem perder a simplicidade</li> <li>Modelos an&ecirc;micos</li> <li>Sem dom&iacute;nio, mas com muito servi&ccedil;o!</li> <li>Clean Arquitetura (Design vs Arquitetura)</li> <li>&ldquo;Patternite&rdquo; o excessivo uso de patterns na arquitetura, olhando as necessidades</li> <li>Patterns &amp; Anti-Patterns de Design</li> <li>Patterns &amp; Anti-Patterns de Arquitetura</li> <li>Arquitetura orientado a cebola</li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora e Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathanyn">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend&nbsp; e co-host)<br />Linkedln:<a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini"> https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="Github Weslley Fratini">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;&nbsp;" target="_blank" rel="noopener" title="blog do Weslley Fratini">https://medium.com/@weslleyfratini&nbsp;&nbsp;</a></p> <p>F&aacute;bio Falavinha (Software Architect / Tech Lead Evangelist at Grupo InterPlayers)<br />Linkedln: <a href="https://www.linkedin.com/in/fabiofalavinha/" target="_blank" rel="noopener" title="Linkedin do Fabio Falavinha">https://www.linkedin.com/in/fabiofalavinha/</a><br />Gmail: <a href="mailto:fabio.falavinha@gmail.com" target="_blank" rel="noopener" title="Email do F&aacute;bio Falavinha">fabio.falavinha@gmail.com</a><br />GitHub: <a href="http://github.com/fabiofalavinha" target="_blank" rel="noopener" title="Github do Fabio Falavinha">github.com/fabiofalavinha</a><br />Twitter: @fabiofalavinha</p> <p>D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou anunciar envie um e-mail no debugcafe@gmail.com</p>',
           'Nesta gravação falamos sobre patterns anêmicos e alguns conceitos sobre patterns, design de software e clean arquitecture. Entrevistamos o Fábio Falavinha que é Arquiteto de Software da Interplayers e explica de forma simplista todos esses conceitos de arquitetura.',
@@ -917,8 +977,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/bfa868cb-e270-4dc3-993c-0c164b8b7ed8design-software.jpg',
           '2020-12-06 06:50:49', '["design patterns", "clean code", "arquitetura de software"]', 'published', 57, 1, 2750, 1188, '2020-12-06 06:50:49', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-58-tudo-o-que-voce-precisa-saber-para-trabalhar-na-irlanda', @episode_fixture_audio_url, 2,
           '#58 Tudo o que você precisa saber para trabalhar na Irlanda"',
           '<p>Neste programa falamos sobre como é trabalhar na Irlanda, processo de recrutamento, documenta&ccedil;&atilde;o, clima e estilo de vida.</p><p><strong>Assuntos abordados no tema</strong></p><ul style="text-align: left;"><li>Por onde come&ccedil;ar? (vagas, sites, portf&oacute;lio..)</li><li>Documenta&ccedil;&atilde;o (documentos essenciais, visto, vacina&ccedil;&atilde;o etc..)</li><li>L&iacute;ngua</li><li>S&iacute;ndrome do impostor</li><li>Cheguei! E agora? Como abrir conta? Alugar uma casa ou apartamento compartilhado?</li><li>Transferir meu sal&aacute;rio para minha conta do Brasil</li><li>Como funciona a burocracia e documenta&ccedil;&atilde;o para levar meu pet?</li><li>Plano de sa&uacute;de, compensa?</li><li>Hobby, rotina e atividades fora do trabalho</li><li>Eventos e meetups</li></ul><p><strong>Participantes</strong></p><p>J&eacute;ssica Nathany (Desenvolvedora backend&nbsp; e&nbsp; host)<br />LinkedIn:<a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener"> https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener">https://github.com/JessicaNathany</a><br />Medium: <a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener">https://medium.com/@JessicaNathanyF</a></p><p>Weslley Fratini (Developer Backend e co-host)<br />Linkedln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="https://medium.com/@weslleyfratini&nbsp;">medium</a></p><p>Igor Siqueira&nbsp; (Senior Android Developer na Verizon Connect)<br />Linkedln: <a href="https://www.linkedin.com/in/igorms/" target="_blank" rel="noopener" title="linkedln">https://www.linkedin.com/in/igorms/</a></p><p>Gabriel Moraes (iOS Engineer&nbsp; Squarespace)<br />LinkedIn: <a href="https://www.linkedin.com/in/gabriel-gomes-de-moraes/" target="_blank" rel="noopener" title="Linkedln">https://www.linkedin.com/in/gabriel-gomes-de-moraes/</a><br />Twitter: <a href="https://twitter.com/gabrielmoraees" target="_blank" rel="noopener" title="twitter">https://twitter.com/gabrielmoraees</a></p>',
           'Neste programa vamos falar tudo sober como trabalhar na Irlanda, processo de recrutamento, documentação, clima e estilo de vida.',
@@ -926,8 +987,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/2188e036-1cca-40e5-b9b9-4faf5645bb43trabalho-irlanda.jpg',
           '2020-12-20 08:10:51', '["carreira", "trabalho no exterior"]', 'published', 58, 4, 2750, 1188, '2020-12-20 08:10:51', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-59-entrevista-com-leticia-maine-chega-de-tretar-com-os-qas', @episode_fixture_audio_url, 2,
           '#59 Entrevista com Letícia Maine "Chega de tretar com os QAs"',
           '<p>Nesta grava&ccedil;&atilde;o um batemos papo com a Let&iacute;cia Maine QA da Oracle e Digital influencer no mundo de TI / QA.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Um pouco sobre a Leticia</li> <li aria-level="1">Como se tornar um QA, o que estudar?</li> <li aria-level="1">Um pouco do seu trabalho na Oracle</li> <li aria-level="1">O papel do&nbsp; QA</li> <li aria-level="1">O QA tem que estar desde o in&iacute;cio no projeto ou pode entrar em um projeto j&aacute; pronto?</li> <li aria-level="1">Hoje em dia, na sua opini&atilde;o QA tamb&eacute;m precisa saber programar? E o BDD?</li> <li aria-level="1">Desenvolvedor e QA juntos para entrega com qualidade</li> <li aria-level="1">Mercado de trabalho</li> <li aria-level="1">O que te inspirou fazer os v&iacute;deos? Como voc&ecirc; produz?</li> <li aria-level="1">Dicas, truques, treinamentos e o que mais?</li> <li aria-level="1">H&aacute;bitos, hobby como manter a qualidade de vida fora do PC</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://linktr.ee/lelemaine" target="_blank" rel="noopener" title="site Let&iacute;cia Maine">https://linktr.ee/lelemaine</a></li> <li aria-level="1"><a href="https://www.youtube.com/user/thatpeace" target="_blank" rel="noopener" title="canal that peace">https://www.youtube.com/user/thatpeace</a></li> <li aria-level="1">Vaga: Engenheiro de Dados</li> </ul> <p>Requisitos:&nbsp; Logstash, CDAP, Jobs, SQL, BigQuery e ter dom&iacute;nio de uma &nbsp; ou mais linguagens de programa&ccedil;&atilde;o como Python, Net Core ter conhecimento de deploy em Kubernetes, Linux, cloud Storage e AWS.</p> <p><strong>Contato</strong>: curriculos@vidalink.com.br</p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="Github Weslley Fratini">https://github.com/WeslleyFratini</a><br />Medium:<a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="blog Weslley Fratini"> https://medium.com/@weslleyfratini&nbsp;</a></p> <p>Leticia Maine (QA na Oracle)</p> <p>Linkdln: <a href="https://www.linkedin.com/in/lelemaine/" target="_blank" rel="noopener" title="Linkedin Leticia Maine">https://www.linkedin.com/in/lelemaine/</a><br />Treinamentos: <a href="https://linktr.ee/lelemaine" target="_blank" rel="noopener" title="Leticia Maine treinamentos">https://linktr.ee/lelemaine</a><br />Youtube: <a href="https://www.youtube.com/user/thatpeace" target="_blank" rel="noopener" title="canal that peace">https://www.youtube.com/user/thatpeace</a><br />Instagram:<a href="https://www.instagram.com/lelemaine/?hl=pt-br&nbsp;" target="_blank" rel="noopener" title="Instagram Leticia Maine"> https://www.instagram.com/lelemaine/?hl=pt-br&nbsp;</a></p> <p>D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou anunciar envie um e-mail no debugcafe@gmail.com</p>',
           'Nesta gravação um batemos papo com a Letícia Maine QA da Oracle e Digital influencer no mundo de TI / QA.',
@@ -935,8 +997,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/c957bfc4-f4db-48da-b03b-7e3d836122fdleticia-maine.jpg',
           '2021-01-17 00:00:00', '["QA", "Quality engineer"]', 'published', 59, 25, 2750, 1188, '2021-01-17 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-60-bate-papo-com-diego-fernandes-empreender-programacao-e-rocketseat', @episode_fixture_audio_url, 2,
           '#60 Bate papo com Diego Fernandes: empreender, programação  e Rocketseat',
           '<p>E nesta grava&ccedil;&atilde;o conversamos com o Diego Fernandes o CTO da Rocketseat. Vamos conhecer o Diego, falar sobre carreira, desenvolvimento pessoal e muito mais.&nbsp;</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Um pouco da hist&oacute;ria do Diego e o que motivou ser CTO da Rocketseat</li> <li aria-level="1">De desenvolvedor a CTO,&nbsp; para quem deseja tomar o mesmo rumo, quais as dicas?</li> <li aria-level="1">Da onde surgiu a ideia de criar uma plataforma de ensino cujo abordagem &eacute; framework?</li> <li aria-level="1">Quais os desafios e as estrat&eacute;gias para fundar uma empresa cujo foco &eacute; ensino?</li> <li aria-level="1">Frameworks s&atilde;o bons, mas n&atilde;o podemos esquecer que estrutura de dados s&atilde;o ainda melhor</li> <li aria-level="1">Profissionais de hoje e do futuro</li> <li aria-level="1">Projetos e contribui&ccedil;&otilde;es open source</li> <li aria-level="1">Brasil est&aacute; perdendo desenvolvedores para outros pa&iacute;ses?</li> <li aria-level="1">Metas da rocketseat para 2021</li> <li aria-level="1">N&atilde;o estamos t&atilde;o atr&aacute;s do Vale do Sil&iacute;cio</li> <li aria-level="1">Desenvolvimento pessoal, treinamentos e dicas do Diego para quem n&atilde;o quer sentir aquela &ldquo;s&iacute;ndrome do impostor&rdquo; e ser mais focado</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://rocketseat.com.br/" target="_blank" rel="noopener" title="site Rocketseat">https://rocketseat.com.br/</a></li> <li aria-level="1"><a href="https://www.youtube.com/channel/UCSfwM5u0Kce6Cce8_S72olg" target="_blank" rel="noopener" title="canal do youtube ">https://www.youtube.com/channel/UCSfwM5u0Kce6Cce8_S72olg</a></li> <li aria-level="1"><a href="https://open.spotify.com/show/3TNsKUGlP9YbV1pgy3ACrW" target="_blank" rel="noopener" title="spotify posdcast Fala Dev">https://open.spotify.com/show/3TNsKUGlP9YbV1pgy3ACrW</a></li> <li aria-level="1"><a href="https://exame.com/pme/startup-do-ano-shawee-anuncia-fusao-com-escola-de-programacao-rocketseat/" target="_blank" rel="noopener" title="startup do ano shawee anuncia fus&atilde;o com escola de programa&ccedil;&atilde;o Rocketseat">https://exame.com/pme/startup-do-ano-shawee-anuncia-fusao-com-escola-de-programacao-rocketseat/</a></li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><a href="https://github.com/JessicaNathany/cafedebug"></a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp;<a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="Github do Weslley Fratini"> https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="blog do Weslley Fratini">https://medium.com/@weslleyfratini&nbsp;</a></p> <p>Diego Shell Fernantes(CTO da Rocketseat)<br />Linkdln:<a href="https://www.linkedin.com/in/diego-schell-fernandes/" target="_blank" rel="noopener" title="Linkedin do Diego Fernandes">https://www.linkedin.com/in/diego-schell-fernandes/</a><br />GitHub: <a href="https://github.com/diego3g" target="_blank" rel="noopener" title="Github do Diego Fernandes">https://github.com/diego3g</a></p> <p>D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou anunciar envie um email no debugcafe@gmail.com</p>',
           'E nesta gravação conversamos com o Diego Fernandes o CTO da Rocketseat. Vamos conhecer o Diego, falar sobre carreira, desenvolvimento pessoal e muito mais.',
@@ -944,8 +1007,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/6e1100f5-bb0c-4574-b322-a32b69428bf3diego-fernandes.jpg',
           '2021-02-01 05:10:00', '["tecnologia das empresas"]', 'published', 60, 24, 3180, 1347, '2021-02-01 05:10:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-61-chatbot-com-python', @episode_fixture_audio_url, 2,
           '#61 Chatbot com Python',
           '<p>Neste programa falamos um pouco sobre a experi&ecirc;ncia em criar chatbots usando Python e falar sobre alguns frameworks e ferramentas.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Conhecendo um pouco da hist&oacute;ria da Robyn Bitner&nbsp;</li> <li aria-level="1">A escolha da linguagem Python</li> <li aria-level="1">Plataformas e frameworks: Rasa</li> <li aria-level="1">Cria&ccedil;&atilde;o de modelos,estruturas e comunica&ccedil;&atilde;o</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://rasa.com/" target="_blank" rel="noopener" title="rasa">https://rasa.com/</a></li> <li aria-level="1"><a href="https://www.datacamp.com/community/tutorials/building-a-chatbot-using-chatterbot" target="_blank" rel="noopener" title="datacamp building a chatbot using chatterbot">https://www.datacamp.com/community/tutorials/building-a-chatbot-using-chatterbot</a></li> <li aria-level="1"><a href="https://chatterbot.readthedocs.io/en/stable/" target="_blank" rel="noopener" title="chatterbot">https://chatterbot.readthedocs.io/en/stable/</a></li> <li aria-level="1"><a href="https://realpython.com/python-web-scraping-practical-introduction/" target="_blank" rel="noopener" title="realpython">https://realpython.com/python-web-scraping-practical-introduction/</a></li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora e Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Mathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />Linkedln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="Github do Weslley Fratini">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="blog do Weslley Fratini">https://medium.com/@weslleyfratini&nbsp;</a></p> <p>Robyn Bitner (Desenvolvedora Python)<br />Linkedin: <a href="https://www.linkedin.com/in/robyn-bitner/" target="_blank" rel="noopener" title="Linkedin da Robyn Bitner">https://www.linkedin.com/in/robyn-bitner/</a></p> <p>D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou at&eacute; anuncar envie para: debugcafe@gmail.com</p>',
           'Neste programa falamos um pouco sobre a experiência em criar chatbots usando Python e falar sobre alguns frameworks e ferramentas.',
@@ -953,8 +1017,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/9e092c09-1357-4236-9e1d-70e9f46ad03achat-python.jpg',
           '2021-02-14 00:00:00', '["chat bot", "python"]', 'published', 61, 28, 2748, 1203, '2021-02-14 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-62-entendo-o-funcionamento-do-sistemas-embarcados', @episode_fixture_audio_url, 2,
           '#62 Entendo o funcionamento do sistemas embarcados',
           '<p>Neste programa batemos&nbsp; um papo com Diego Rezende e entender um pouco sobre sistemas embarcados.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Um pouco mais sobre Diego</li> <li aria-level="1">O que s&atilde;o sistemas embarcados?</li> <li aria-level="1">Onde surgiu essa vontade de entrar no mundo de sistemas embarcados?</li> <li aria-level="1">Onde usamos sistemas embarcados?</li> <li aria-level="1">&Eacute; simples usar microcontroladores para IOT</li> <li aria-level="1">Como programar um sistema embarcado?</li> <li aria-level="1">Pode ser programado em C/C++ ou em outra linguagem</li> <li aria-level="1">Quais as vantagens e desvantagens dos sistemas embarcados?</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://www.embarcados.com.br/sistemas-embarcados-e-microcontroladores/" target="_blank" rel="noopener" title="embarcados - sistemas embarcados e microcontroladores">https://www.embarcados.com.br/sistemas-embarcados-e-microcontroladores/</a></li> <li aria-level="1"><a href="https://www.tinkercad.com/&nbsp;" target="_blank" rel="noopener" title="tinkercard ">https://www.tinkercad.com/&nbsp;</a></li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><a href="https://medium.com/@JessicaNathanyF"></a></p> <p><br />Weslley Fratini (Developer Backend e co-host)<br />Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="Github do  Weslley">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="Medium do Weslley Fratini">https://medium.com/@weslleyfratini&nbsp;</a></p> <p><br />Diego Rezende (Analista de Automa&ccedil;&atilde;o)<br />Linkdln: <a href="https://www.linkedin.com/in/diego-rezende-13642692/" target="_blank" rel="noopener" title="Linkedin do Diego Rezende">https://www.linkedin.com/in/diego-rezende-13642692/</a></p> <p>D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou anunciar envie um e-mail no debugcafe@gmail.com</p>',
           'Neste programa batemos  um papo com Diego Rezende e entender um pouco sobre sistemas embarcados.',
@@ -962,8 +1027,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fe0ce9e7-0d26-4cdd-b448-871aeeaec8d7sistemas-embarcados.jpg',
           '2021-02-28 00:00:00', '["sistemas embarcados"]', 'published', 62, 16, 2750, 1188, '2021-02-28 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-63-mulheres-tecnologia-e-comunidades-vai-achando-que-e-facil', @episode_fixture_audio_url, 2,
           '#63 Mulheres, tecnologia e comunidades. Vai achando que é fácil!',
           '<p>Em especial do dia da mulher, trouxemos umas convidadas para fazer um bate papo sobre, carreira, tecnologia, comunidade e futuro.</p> <p>&nbsp;</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Comunidades que evolu&iacute;ram e abriram carreiras (She Sharp, Programaria etc..)</li> <li aria-level="1">Projetos e trabalhos</li> <li aria-level="1">Como &eacute; feita a organiza&ccedil;&atilde;o das comunidades?</li> <li aria-level="1">Ainda falta espa&ccedil;o na lideran&ccedil;a para as mulheres, ser&aacute; que as coisas realmente est&atilde;o mudando?</li> <li aria-level="1">Lista de mulheres inspiradoras</li> <li aria-level="1">Mulheres empreendedoras&nbsp;</li> <li aria-level="1">O crescimento de comunidades, oportunidades e novas l&iacute;der t&eacute;cnica</li> <li aria-level="1">Startup liderada por mulheres</li> </ul> <p>&nbsp;</p> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://www.bbc.com/portuguese/internacional-46259740" target="_blank" rel="noopener" title="BBC mulheres influencer">https://www.bbc.com/portuguese/internacional-46259740</a></li> <li aria-level="1"><a href="https://exame.com/pme/10-mulheres-que-tiveram-sucesso-empreendendo-no-brasil/" target="_blank" rel="noopener" title="Exame - 10 mulheres que tiveram sucesso empreendendo">https://exame.com/pme/10-mulheres-que-tiveram-sucesso-empreendendo-no-brasil/</a></li> <li aria-level="1"><a href="https://blog.nubank.com.br/cristina-junqueira-fortune-under-40-2020/" target="_blank" rel="noopener" title="Nubankblog - Cristina Junqueira fortune under 40-2020">https://blog.nubank.com.br/cristina-junqueira-fortune-under-40-2020/</a></li> <li aria-level="1"><a href="https://troposlab.com/10-startups-lideradas-por-mulheres-para-voce-ficar-de-olho/" target="_blank" rel="noopener" title="10 startups lideradas por mulheres">https://troposlab.com/10-startups-lideradas-por-mulheres-para-voce-ficar-de-olho/</a></li> <li aria-level="1"><a href="https://www.meetup.com/pt-BR/DevelopersBr" target="_blank" rel="noopener" title="Meetup DevelopersBR">https://www.meetup.com/pt-BR/DevelopersBr</a></li> <li aria-level="1">@devbrOfficial</li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong></p> <p><br />J&eacute;ssica Nathany (Software Developer&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica ">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany/cafedebug" target="_blank" rel="noopener" title="Github da J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br />Medium: <a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener" title="Medium da J&eacute;ssica Nathany">https://medium.com/@JessicaNathanyF</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp;<a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="Github Weslley"> https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="Medium Weslley">https://medium.com/@weslleyfratini&nbsp;</a></p> <p>Thamyres Gamieiro (Engenheira de Software)<br />LinkedIn: <a href="https://www.linkedin.com/in/thamirys-gameiro-5535a520/" target="_blank" rel="noopener" title="Linkedin Thamyres Gamieiro">https://www.linkedin.com/in/thamirys-gameiro-5535a520/</a></p> <p>Alessandra Soares(Analista de Sistemas S&ecirc;nior| Produtora conte&uacute;do t&eacute;cnico)<br />LinkedIn: <a href="https://www.linkedin.com/in/alessandrasoaressantos/" target="_blank" rel="noopener" title="Linkedin Alessandra Santos">https://www.linkedin.com/in/alessandrasoaressantos/</a></p> <p>Thais Emannuelle Mafra(Microsoft MVP for Office Apps | MCT | MCSE )<br />LinkedIn:&nbsp; <a href="https://www.linkedin.com/in/thaismafra/" target="_blank" rel="noopener" title="Linkedin Thais Mafra">https://www.linkedin.com/in/thaismafra/</a></p>',
           'Em especial dia Internacional das Mulheres, fizemos uma gravação com algumas mulheres que fazem diferença na área de TI e comunidades.',
@@ -971,8 +1037,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/da3cf4fd-7508-4762-aa04-00e454f8e52cmulheres-ti-part2.jpg',
           '2021-03-08 00:00:00', '["comunidades tecnologia", "mulheres na tecnologia"]', 'published', 63, 29, 2750, 1188, '2021-03-08 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-64-desenvolvimento-games-freelancer-e-mobile-ios-com-attekita', @episode_fixture_audio_url, 2,
           '#64 Desenvolvimento games, freelancer e mobile IOS com Attekita',
           '<p>Nesta grava&ccedil;&atilde;o falamos sobre a Desenvolvedora de software entusiasta em UX. Especialista em aplicativos e games com mais de 10 anos de experi&ecirc;ncia em m&iacute;dias interativas. Possui experi&ecirc;ncia com equipes multinacionais, al&eacute;m de certifica&ccedil;&atilde;o compat&iacute;vel e 4 pr&ecirc;mios de reconhecimento nacional junto &agrave; Funbites. Atualmente Dev IOS S&ecirc;nior na Akkurat Software House e Game Dev na Funbites Game Studio. Ama Zelda, adora viajar e quer mudar o mundo com o poder da informa&ccedil;&atilde;o.</p> <p><strong>Assuntos abordados:</strong></p> <ul> <li aria-level="1">Um pouco sobre Bullas Attekita Dev</li> <li aria-level="1">O por que ser conhecida como&nbsp; Attekita Dev?</li> <li aria-level="1">Como come&ccedil;ou na &aacute;rea de desenvolvimento de games?</li> <li aria-level="1">O que preciso ter o m&iacute;nimo de no&ccedil;&atilde;o para come&ccedil;ar criar um game, seja ele para mobile ou desktop?</li> <li aria-level="1">Como &eacute; o desenvolvimento de games&nbsp; para mobile ou desktop utilizando a unity 3D.</li> <li aria-level="1">Conte como &eacute; trabalhar como freelancer, desafios enfrentados</li> <li aria-level="1">Um pouco sobre desenvolvimento de aplicativos nativos para IOS, WATCH IOS ou Apple TV programados em Swift</li> <li aria-level="1">De onde veio a inspira&ccedil;&atilde;o para cria&ccedil;&atilde;o de conte&uacute;do para o canal do youtube</li> <li aria-level="1">H&aacute;bitos, hobby como manter a qualidade de vida fora do PC</li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany/cafedebug" target="_blank" rel="noopener" title="github J&eacute;ssica Nathany">https://github.com/JessicaNathany</a><br /><br />Weslley Fratini (Developer Backend e co-host)<br />Linkdln:<a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="linkedin Weslley Fratini"> https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="github Weslley Fratini">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="medium ">https://medium.com/@weslleyfratini&nbsp;</a><br /><br /></p> <p>Karol (Bullas) Attekita (iOS Engineer Freelancer - Youtube Content Creator)<br />Linkdln:<a href="https://www.linkedin.com/in/bullas-attekita/?originalSubdomain=br&nbsp;" target="_blank" rel="noopener" title="Linkedin Attekita">https://www.linkedin.com/in/bullas-attekita/?originalSubdomain=br&nbsp;</a><br />Youtube: <a href="https://www.youtube.com/c/AttekitaDev/featured&nbsp;" target="_blank" rel="noopener" title="canal da Attekita">https://www.youtube.com/c/AttekitaDev/featured&nbsp;</a><br />Site: <a href="http://www.attekita.com/&nbsp;" target="_blank" rel="noopener" title="site Attekita">http://www.attekita.com/&nbsp;</a><br />Twitter: <a href="https://twitter.com/attekitabullas">https://twitter.com/attekitabullas</a></p> <p>D&uacute;vidas, sugest&otilde;es, cr&iacute;ticas construtivas ou anunciar envie um email no debugcafe@gmail.com</p>',
           'Nesta gravação falamos sobre a Desenvolvedora de software entusiasta em UX. Especialista em aplicativos e games com mais de 10 anos de experiência em mídias interativas.',
@@ -980,8 +1047,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f8ecbbd9-00f8-49d0-b2b0-99ec6afc3e56entrevista-attekita.jpg',
           '2021-03-15 00:00:00', '["desenvolvimento modile", "IOS"]', 'published', 64, 20, 2865, 1237, '2021-03-15 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-65-ddd-e-outras-curiosidades-com-daniel-jesus', @episode_fixture_audio_url, 2,
           '#65 DDD e outras curiosidades com Daniel Jesus',
           '<p>E nesta grava&ccedil;&atilde;o vamos entrevistar o Daniel Jesus e fazer um bate papo sobre DDD</p> <p><strong>Assuntos do tema</strong></p> <ul> <li aria-level="1">Um pouco sobre DDD</li> <li aria-level="1">Como come&ccedil;ar aprender DDD?</li> <li aria-level="1">DDD n&atilde;o &eacute; desenvolvimento em camadas</li> <li aria-level="1">DDD &eacute; o modelo ideal para se trabalhar?</li> <li aria-level="1">DDD &eacute; uma arquitetura?</li> <li aria-level="1">Migra&ccedil;&atilde;o de um projeto para uma nova vers&atilde;o, vale a pena implementar o DDD?</li> <li aria-level="1">Empresas fora do pa&iacute;s est&atilde;o solicitando mais conhecimento sobre o DDD?</li> <li aria-level="1">Quando o DDD contribui com a complexidade do software</li> </ul> <p>&nbsp;</p> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1">curso sobre DDD canal Daniel Jesus- <a href="https://www.youtube.com/watch?v=c29T-6Bwz2c&amp;list=PLfpYVugeLJLZ9fu7RCM9m2H-UTsFb0nba" target="_blank" rel="noopener" title="Canal do Daniel Jesus">https://www.youtube.com/watch?v=c29T-6Bwz2c&amp;list=PLfpYVugeLJLZ9fu7RCM9m2H-UTsFb0nba</a> -&nbsp;</li> <li aria-level="1">Atacando a complexidade do DDD do jeito certo por Elemar Jr -&nbsp;<a href="https://www.youtube.com/watch?v=2X9Q97u4tUg&amp;t=5s" target="_blank" rel="noopener" title="S&eacute;rie sobre DDD por Elemar Jr">&nbsp;https://www.youtube.com/watch?v=2X9Q97u4tUg&amp;t=5s </a></li> <li aria-level="1">&nbsp;Refactor Guru -&nbsp; <a href="https://refactoring.guru/&nbsp;" target="_blank" rel="noopener" title="Refactor Guru">https://refactoring.guru/&nbsp;</a></li> <li aria-level="1">Refactor Guru Github -&nbsp; <a href="https://github.com/RefactoringGuru&nbsp;" title="Refactor Guru gthub" target="_blank" rel="noopener">https://github.com/RefactoringGuru&nbsp;</a></li> <li aria-level="1">&nbsp;</li> </ul> <p><strong>Participantes</strong></p> <p>&nbsp;</p> <p>J&eacute;ssica Nathany (Developer backend&nbsp; e&nbsp; host)</p> <p>LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a>Github: <a href="https://github.com/JessicaNathany/cafedebug">https://github.com/JessicaNathany</a><br />Medium: <a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener" title="Blog da J&eacute;ssica Nathany">https://medium.com/@JessicaNathanyF</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="github do Weslley">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="Medium do Weslley">https://medium.com/@weslleyfratini&nbsp;</a></p> <p>Daniel Jesus (Senior System Software Engineer at XP Inc)<br />Linkedln:<a href="https://www.linkedin.com/in/djesusnet/" target="_blank" rel="noopener" title="Linkedin do Daniel Jesus">https://www.linkedin.com/in/djesusnet/</a></p>',
           'E nesta gravação vamos entrevistar o Daniel Jesus e fazer um bate papo sobre DDD',
@@ -989,8 +1057,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/54d48f28-a628-44c9-8c07-538ec7c1e3c7ddd-daniel-jesus.jpg',
           '2021-03-22 00:00:00', '["design patterns", "DDD"]', 'published', 65, 1, 2733, 1189, '2021-03-22 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-66-novidades-net-5-e-6-e-mercado-trabalho-com-andre-baltieri', @episode_fixture_audio_url, 2,
           '#66 Novidades .NET 5 e 6  e mercado trabalho com André Baltieri',
           '<p>Falamos com o Andr&eacute; Baltieri pra saber um pouco mais sobre as novidades do .NET 5 e 6 e saber do mercado de trabalho da plataforma.</p> <p><strong>Assuntos do tema</strong></p> <ul> <li aria-level="1">O que esperamos do .NET 5?</li> <li aria-level="1">Principais mudan&ccedil;as em compara&ccedil;&atilde;o do .Net Core para o .Net ?</li> <li aria-level="1">N&atilde;o ter&aacute; mais suporte ao longo prazo</li> <li aria-level="1">C# 9 e F# 5 e Xamarin 5</li> <li aria-level="1">.NET 5 Software Livre</li> <li aria-level="1">Acabo de migrar para o .Net Core, vale a pena migrar para o 5?</li> <li aria-level="1">Como fica minha aplica&ccedil;&atilde;o legada?</li> <li aria-level="1">Teremos XUnit no .NET 5</li> <li aria-level="1">C# 9 (e source generators) e F# 5</li> <li aria-level="1">Processos seletivos .NET</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://devblogs.microsoft.com/dotnet/announcing-net-5-0/" target="_blank" rel="noopener" title="devblogs Microsoft .net 5 e 6">https://devblogs.microsoft.com/dotnet/announcing-net-5-0/</a></li> <li aria-level="1"><a href="https://docs.microsoft.com/pt-br/archive/msdn-magazine/2019/july/csharp-net-reunified-microsoft%E2%80%99s-plans-for-net-5%20-" target="_blank" rel="noopener" title="blog Microsoft">https://docs.microsoft.com/pt-br/archive/msdn-magazine/2019/july/csharp-net-reunified-microsoft%E2%80%99s-plans-for-net-5 -</a> Microfsoft blog</li> <li aria-level="1"><a href="https://imasters.com.br/dotnet/asp-net-5-nada-sera-como-antes" target="_blank" rel="noopener" title="Imasters dotnet 5">https://imasters.com.br/dotnet/asp-net-5-nada-sera-como-antes</a> - NET 5</li> <li aria-level="1"><a href="https://docs.microsoft.com/pt-br/archive/msdn-magazine/2019/july/csharp-net-reunified-microsoft%E2%80%99s-plans-for-net-5" target="_blank" rel="noopener" title="Microsoft">https://docs.microsoft.com/pt-br/archive/msdn-magazine/2019/july/csharp-net-reunified-microsoft%E2%80%99s-plans-for-net-5</a> - NET 5</li> <li aria-level="1"><a href="https://www.youtube.com/watch?v=cmaVEOqBKKY">https://www.youtube.com/watch?v=cmaVEOqBKKY</a> - Perguntas processo seletivo .NET</li> <li aria-level="1"><a href="https://balta.io/blog/novidades-dotnet-6-preview-1" target="_blank" rel="noopener" title="novidades dotnet 6 Andr&eacute; Baltieri">https://balta.io/blog/novidades-dotnet-6-preview-1</a> - .NET 6</li> <li aria-level="1"><a href="https://balta.io/blog/perguntas-entrevista-csharp" target="_blank" rel="noopener" title="perguntas entrevistas .net e c#">https://balta.io/blog/perguntas-entrevista-csharp</a> - Perguntas C# processo seletivo</li> </ul> <p>&nbsp;<strong>Mural</strong></p> <ul> <li>Vagas - Cheesecake Labs&nbsp;<a href="https://cheesecakelabs.com/br/" target="_blank" rel="noopener" title="cheesecakes vagas">https://cheesecakelabs.com/br/</a></li> <li>Software Engineer - React Native</li> <li>Software Engineer - Python</li> <li>Senior Mobile Engineer - iOS</li> <li>Senior Mobile Engineer - Android</li> <li>Mobile Engineer Flutter</li> <li>UI/UX Designer</li> <li>Quality Assurance</li> </ul> <p>Envie cv par: <strong>helena@ckl.io</strong></p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="Github Weslley">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="Medium Weslley">https://medium.com/@weslleyfratini&nbsp;</a></p> <p>Andr&eacute; Baltieri (8x Microsoft MVP | Palestrante | Desenvolvedor Fullstack | CEO - balta.io | Mentor no Atitude Infinita)<br />Linkedin: <a href="https://www.linkedin.com/in/andrebaltieri/" target="_blank" rel="noopener" title="Linkedin Andr&eacute; Baltieri">https://www.linkedin.com/in/andrebaltieri/</a></p> <p>D&uacute;vidas, informa&ccedil;&otilde;es, divulga&ccedil;&atilde;o entre em contato com debugcafe@gmail.com</p>',
           'Conversamos com o André Baltieri que contou pra gente as novidades do .NET 6 perview e aproveitou pra falar sobre o mercado de trabalho com c# e NET',
@@ -998,8 +1067,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1ffb205c-703d-476e-b0b6-fcfd686bc2c0andre-baltieri.jpg',
           '2017-03-29 00:00:00', '["dotnet", "framework", "dotnet5"]', 'published', 66, 13, 2750, 1188, '2017-03-29 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-67-bioinformatica', @episode_fixture_audio_url, 2,
           '#67 Bioinformática',
           '<p>A bioinform&aacute;tica &eacute; uma ci&ecirc;ncia multidisciplinar que surgiu da necessidade de se compreender as fun&ccedil;&otilde;es biol&oacute;gicas, mais especificamente os genes. Fonte: Brasil Escola</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">O que &eacute; Bioinform&aacute;tica?</li> <li aria-level="1">Import&acirc;ncia e miss&atilde;o da Bioinform&aacute;tica</li> <li aria-level="1">Aplica&ccedil;&atilde;o da Bioinform&aacute;tica</li> <li aria-level="1">Como a tecnologia atua na Bioinform&aacute;tica?</li> <li aria-level="1">An&aacute;lise e interpreta&ccedil;&atilde;o de v&aacute;rios tipos de dados biol&oacute;gicos</li> <li aria-level="1">O que &eacute; computa&ccedil;&atilde;o fisiol&oacute;gica?&nbsp;</li> <li aria-level="1">Quais linguagens da para usar para an&aacute;lise de dados em bioinform&aacute;tica</li> <li aria-level="1">O que se estuda em bioinformatica?</li> </ul> <p>&nbsp;</p> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://brasilescola.uol.com.br/biologia/bioinformatica.htm" target="_blank" rel="noopener" title="Brasil escola bioinform&aacute;tica">https://brasilescola.uol.com.br/biologia/bioinformatica.htm</a></li> <li aria-level="1"><a href="https://jornal.usp.br/ciencias/laboratorio-de-bioinformatica-une-computacao-e-biologia-na-solucao-de-problemas/" target="_blank" rel="noopener" title="jornal da usp bioinform&aacute;tica">https://jornal.usp.br/ciencias/laboratorio-de-bioinformatica-une-computacao-e-biologia-na-solucao-de-problemas/</a></li> <li aria-level="1"><a href="https://www.ufsm.br/pet/sistemas-de-informacao/2020/12/03/o-que-e-a-bioinformatica/" target="_blank" rel="noopener" title="usfm sistemas de informa&ccedil;&atilde;o - bioinform&aacute;tica">https://www.ufsm.br/pet/sistemas-de-informacao/2020/12/03/o-que-e-a-bioinformatica/</a></li> <li aria-level="1"><a href="https://covid-19.ensembl.org/index.html" target="_blank" rel="noopener" title="covid-19 ensembl.org">https://covid-19.ensembl.org/index.html</a></li> <li aria-level="1"><a href="https://www.ebi.ac.uk/about/news/feature-story/repurposing-bioinformatics-tools-pandemic" target="_blank" rel="noopener" title="ebi.ac.uk/news biotech pandemic">https://www.ebi.ac.uk/about/news/feature-story/repurposing-bioinformatics-tools-pandemic</a></li> <li aria-level="1"><a href="https://link.springer.com/chapter/10.1007%2F978-3-030-63007-2_44" target="_blank" rel="noopener" title="springer">https://link.springer.com/chapter/10.1007%2F978-3-030-63007-2_44</a></li> <li aria-level="1"><a href="https://globaltalentaccelerator.com/" target="_blank" rel="noopener" title="blogal talent accelerator">https://globaltalentaccelerator.com/</a></li> </ul> <p><br /><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora e Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="linkedin weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="github Weslley Fratini">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="medium weslley">https://medium.com/@weslleyfratini&nbsp;</a></p> <p>Robyn Bitner (Desenvolvedora Python)<br />Linkedin: <a href="https://www.linkedin.com/in/robyn-bitner/" target="_blank" rel="noopener" title="Linkedin Robyn Bitner">https://www.linkedin.com/in/robyn-bitner/</a></p>',
           'A bioinformática é uma ciência multidisciplinar que surgiu da necessidade de se compreender as funções biológicas, mais especificamente os genes. Fonte: Brasil Escola.',
@@ -1007,8 +1077,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/7f1d691c-c994-4cae-bac5-854932999d3bbio-informatica.jpg',
           '2021-04-05 05:50:00', '["ciência", "bioinformática"]', 'published', 67, 5, 2813, 1192, '2021-04-05 05:50:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-68-arquitetura-orientada-a-eventos-mensageria-e-outras-curiosidades', @episode_fixture_audio_url, 2,
           '#68 Arquitetura Orientada a Eventos, mensageria e outras curiosidades',
           '<p>Neste programa vamos falar um pouco sobre Mensageria e o conceito da Arquitetura Orientado a Eventos, como funciona e qual objetivo.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li>O que &eacute; Arquitetura Orientada a eventos, afinal?&nbsp;</li> <li>Para que serve?&nbsp;</li> <li>Desacoplar servicos, regras de neg&oacute;cios, facilitar monitoramento, aumento de disponibilidade, seguran&ccedil;a (API X API &rarr; mensagem)</li> <li>Modelos de arquitetura orientada a eventos&nbsp;</li> <li>Message Broker&nbsp;</li> <li>Se voc&ecirc; tem uma aplica&ccedil;&atilde;o grande que se comunica com outras N aplica&ccedil;&otilde;es, talvez seja necess&aacute;rio voc&ecirc; utilizar mensageria&nbsp;</li> <li>Quais s&atilde;o os riscos/problemas/desafios arquitetura orientada a eventos?</li> <li>Consist&ecirc;ncia de dados, desformaliza&ccedil;&atilde;o, contrato mensagem&nbsp;</li> </ul> <p>Impacto do tipo de bancos de dados relacional e n&atilde;o relacional sobre arquitetura</p> <p>&nbsp;Conceitos sobre Event, Producer, Queue e Consumer</p> <p><strong>Links</strong></p> <ul> <li aria-level="1"><a href="https://www.redhat.com/pt-br/topics/integration/what-is-event-driven-architecture&nbsp;" target="_blank" rel="noopener" title="redhat artigo sobre whats is event driven architecture">https://www.redhat.com/pt-br/topics/integration/what-is-event-driven-architecture&nbsp;</a></li> <li aria-level="1"><a href="https://medium.com/@devbrito91/mensageria-1330c6032049" target="_blank" rel="noopener" title="medium artigo sobre mensageria">https://medium.com/@devbrito91/mensageria-1330c6032049</a></li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; Host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><a href="https://medium.com/@JessicaNathanyF"></a></p> <p>Weslley Fratini (Developer Backend e co-host)<strong><br /></strong>Linkdln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a><br />GitHub:&nbsp; <a href="https://github.com/WeslleyFratini" target="_blank" rel="noopener" title="Github do Weslley Fratini">https://github.com/WeslleyFratini</a><br />Medium: <a href="https://medium.com/@weslleyfratini&nbsp;" target="_blank" rel="noopener" title="Medium Weslley Fratini">https://medium.com/@weslleyfratini&nbsp;</a></p> <p>Cleriston Bernardes (Engineering Team Lead)<br />Linkdln: <a href="https://www.linkedin.com/in/cleristonb/&nbsp;" target="_blank" rel="noopener" title="Linkedin do Cleriston Bernardes">https://www.linkedin.com/in/cleristonb/&nbsp;</a><br />Medium: <a href="https://medium.com/@cbernardes" target="_blank" rel="noopener" title="Medium Cleriston Bernarndes">https://medium.com/@cbernardes</a></p>',
           'Neste programa vamos falar um pouco sobre Mensageria e o conceito da Arquitetura Orientado a Eventos, como funciona e qual objetivo.',
@@ -1016,8 +1087,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/c3bf295a-984e-42b9-b498-2a2c8e9c75bamensageria.jpg',
           '2021-04-12 00:00:00', '["arquitetura de software", "event driven design", "mensageria"]', 'published', 68, 1, 2909, 1272, '2021-04-12 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-69-episodio-dedicado-para-aqueles-apaixonados-por-cafe', @episode_fixture_audio_url, 2,
           '#69 Episódio dedicado para aqueles apaixonados por Café',
           '<p>Hoje n&atilde;o teremos um tema t&eacute;cnico, n&atilde;o iremos falar de linguagens de programa&ccedil;&atilde;o, stacks, padr&otilde;es etc., mas o tema &eacute; algo que todo mundo deve gostar. Caf&eacute;. Ent&atilde;o, pegue sua caneca prepare seu caf&eacute; e aproveite esse programa.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Caf&eacute;s e os c&oacute;digos - (Por que programadores amam caf&eacute;?)</li> <li aria-level="1">Qual a diferen&ccedil;a entre os caf&eacute;s no mercado? (O que &eacute; caf&eacute; de especialidade?)</li> <li aria-level="1">Bebidas com caf&eacute;: coados, espresso, cappuccino, irish coffee, macchiato, mocha, etc.</li> <li aria-level="1">(Em tempos de quarentena) Quais as dicas para come&ccedil;ar a preparar caf&eacute; em casa?</li> <li aria-level="1">Quais s&atilde;o as dicas para quem gosta de um caf&eacute; &ldquo;mais fraco&rdquo;?</li> <li aria-level="1">E para aqueles que amam caf&eacute;s &ldquo;mais fortes&rdquo;?</li> <li aria-level="1">Moedores, tipos, valores, onde comprar qual melhor&hellip;</li> <li aria-level="1">Para quem n&atilde;o &eacute; t&atilde;o f&atilde; assim de caf&eacute;...</li> <li aria-level="1">Receitas sazonais com caf&eacute;</li> <li aria-level="1">Para quem quiser saber e aprender mais sobre caf&eacute; de especialidade, onde encontrar conte&uacute;dos especializados?</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site Kamo Coffee">https://www.kamocoffee.com.br/ </a>- Kamo Coffee</li> <li aria-level="1"><a href="https://www.mexidodeideias.com.br/curiosidades/cultura/vida-de-programador-o-cafe-e-seus-codigos/" target="_blank" rel="noopener" title="Vida de programador sobre caf&eacute;s">https://www.mexidodeideias.com.br/curiosidades/cultura/vida-de-programador-o-cafe-e-seus-codigos/ </a>- Vida de programador Caf&eacute;s</li> <li aria-level="1"><a href="https://www.blogdocafe.com.br/2020/07/porque-programadores-gostam-de-cafe.html" target="_blank" rel="noopener" title="por que programador gosta tanto de caf&eacute;?">https://www.blogdocafe.com.br/2020/07/porque-programadores-gostam-de-cafe.html </a>- Por que&nbsp; programadores amam caf&eacute;?</li> <li aria-level="1"><a href="https://www.baressp.com.br/noticias/tudo-sobre-cafe" target="_blank" rel="noopener" title="noticias baressp - tudo sobre caf&eacute;">https://www.baressp.com.br/noticias/tudo-sobre-cafe</a> - cultura do caf&eacute;</li> <li aria-level="1"><a href="https://coffeeadastra.com/" target="_blank" rel="noopener" title="this is page is dedicated to methos data to improve preparation of pour over coffee">https://coffeeadastra.com/ </a>- <em>This page is dedicated to methods and data to improve the preparation of pour over coffee</em></li> <li aria-level="1"><a href="https://www.youtube.com/channel/UCMb0O2CdPBNi-QqPk5T3gsQ" target="_blank" rel="noopener" title="Canal James Hoffmann - caf&eacute;">https://www.youtube.com/channel/UCMb0O2CdPBNi-QqPk5T3gsQ </a>- Canal do James Hoffmann</li> <li aria-level="1"><a href="https://www.instagram.com/thecoffeesensorium/?hl=pt-br" target="_blank" rel="noopener" title="instagram Coffee Ssensorium">https://www.instagram.com/thecoffeesensorium/?hl=pt-br</a> - Instagram Coffee Sensorium&nbsp;</li> </ul> <p></p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />Linkedin:<a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini"> https://www.linkedin.com/in/weslley-fratini/</a><br /><br />Mariana Nakagawa (Fundadora do Kamo Coffee)<br />Site: <a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site Kamo Coffee">https://www.kamocoffee.com.br/</a><br />Instagram Kamo Coffee: <a href="https://www.instagram.com/kamocoffeeschool/" target="_blank" rel="noopener" title="Instagram Kamo Coffee">https://www.instagram.com/kamocoffeeschool/</a><br />Instagram Mariana Nakagawa: <a href="https://www.instagram.com/mariana.nakagawa/" target="_blank" rel="noopener" title="Instagram Mariana Nakagawa">https://www.instagram.com/mariana.nakagawa/</a></p> <p>Micael Rodrigues(Analista de Testes e Montanhista)<br />Instagram: <a href="https://www.instagram.com/micaelrodrigues/" target="_blank" rel="noopener" title="Instagram Micael Rodrigues">https://www.instagram.com/micaelrodrigues/</a></p>',
           'Hoje não teremos um tema técnico, não iremos falar de linguagens de programação, stacks, padrões etc., mas o tema é algo que todo mundo deve gostar. Café. Então, pegue sua caneca prepare seu café e aproveite esse programa.',
@@ -1025,8 +1097,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/8a4a6e72-bedc-4881-9d0b-14c94b035b62cafe.jpg',
           '2021-04-19 00:00:00', '["programas não técnico", "cafés"]', 'published', 69, 22, 2750, 1188, '2021-04-19 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-70-perfis-de-arquitetos-de-software-e-como-trabalham', @episode_fixture_audio_url, 2,
           '#70 Perfis de Arquitetos de Software e como trabalham',
           '<p>Neste programa falamos um pouco sobre os perfis de arquiteto de software, quais s&atilde;o os tipos de perfis, como trabalham, e o que &eacute; preciso para se tornar um arquiteto de software e muito mais.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Fun&ccedil;&atilde;o de um arquiteto</li> <li aria-level="1">Qual a import&acirc;ncia da arquitetura de software</li> <li aria-level="1">Qual o perfil de um arquiteto</li> <li aria-level="1">Um pouco sobre Arquiteto Corporativo</li> <li aria-level="1">Um pouco sobre Arquiteto de Solu&ccedil;&otilde;es</li> <li>Um pouco sobre Arquiteto Corporativo</li> <li aria-level="1">Um pouco sobre Arquiteto de Software</li> <li aria-level="1">Um pouco sobre Arquiteto de Seguran&ccedil;a</li> <li aria-level="1">Um pouco sobre Arquiteto de Infraestrutura</li> <li aria-level="1">O que &eacute; necess&aacute;rio para se tornar um arquiteto?&nbsp;</li> <li aria-level="1">Futuro dos arquitetos</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://www.igti.com.br/blog/arquitetura-de-software-definicao-negocios/" target="_blank" rel="noopener" title="arquitetura de software blog">https://www.igti.com.br/blog/arquitetura-de-software-definicao-negocios/</a></li> </ul> <p><strong>Mural&nbsp;</strong></p> <p>Desenvolvedor Web/Mobile (2 vagas)</p> <p>- Experi&ecirc;ncia com desenvolvimento web e mobile preferencialmente com .NET/MVC, Android e banco de dados SQL SERVER</p> <p>Desenvolvedor Web (4 vagas)</p> <p>- Conhecimento t&eacute;cnico:&nbsp;<br />&nbsp; &nbsp; C# .NET,&nbsp;<br />&nbsp; &nbsp; SQL SERVER&nbsp;</p> <p>Angular - Diferencial: Conhecimentos em DDD / CQRS</p> <p>Analista de Infraestrutura Cloud (1 vaga)</p> <p>- Conhecimentos avan&ccedil;ados em Sistemas Operacionais (Windows Server, Linux), Arquiteturas de nuvem p&uacute;blica (Google) e Shell Script / Powershell;</p> <p>Enviar cv para: <a href="mailto:michel.macedo@gpssa.com.br">michel.macedo@gpssa.com.br</a></p> <p>Empresa: <strong>Grupo GPS&nbsp;</strong></p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a>Weslley Fratini (Developer Backend e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Eduardo Batista (Gerente de Tecnologia | Consultor Especialista em Arquitetura | Professor da P&oacute;s do IEC PUC Minas)<br />LinkedIn: <a href="https://www.linkedin.com/in/ebosantos/" target="_blank" rel="noopener" title="Linkedin Eduardo Batista">https://www.linkedin.com/in/ebosantos/</a></p>',
           'Neste programa falamos um pouco sobre os perfis de arquiteto de software, quais são os tipos de perfis, como trabalham, e o que é preciso para se tornar um arquiteto de software e muito mais.',
@@ -1034,8 +1107,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f0fd623b-98d8-4158-aee5-d1fef9e299f8perfis-artquiteto.jpg',
           '2020-04-18 21:15:00', '["design patterns", "arquitetura de software"]', 'published', 70, 4, 2750, 1188, '2020-04-18 21:15:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-71-tudo-o-que-voce-precisa-saber-sobre-bitcoin', @episode_fixture_audio_url, 2,
           '#71 Tudo o que você precisa saber sobre Bitcoin',
           '<p>Ser&aacute; que essa alta do bitcoin pode se tornar a m&atilde;e de todas as bolhas? Vale a pena investir? Acredite ou n&atilde;o, bitcoin vem se valorizado muito durante os &uacute;ltimos meses e o crescimento que vem tendo, chega ser assustador. Acompanhe esta grava&ccedil;&atilde;o que conversamos com alguns investidores e entender melhor o cen&aacute;rio de risco desta moeda.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">O que &eacute; Bitcoin? Entendo um pouco</li> <li aria-level="1">Bitcoin &eacute; a bolha do momento?</li> <li aria-level="1">A incr&iacute;vel oscila&ccedil;&atilde;o do Bitcoin</li> <li aria-level="1">Com o crescimento do bitcoin, vale a pena investir?</li> <li aria-level="1">Regula&ccedil;&atilde;o</li> <li aria-level="1">Bitcoin pode entrar na lista dos reguladores?</li> <li aria-level="1">Quais os primeiros passos e quanto arriscar para quem &eacute; leigo no assunto?</li> <li aria-level="1">Corretoras de bitcoin para investir</li> <li aria-level="1">Sobre o mercado bitcoin e suas opera&ccedil;&otilde;es</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://www.cnnbrasil.com.br/business/2021/01/10/bitcoin-e-considerado-a-mae-de-todas-as-bolhas-diz-especialista" target="_blank" rel="noopener" title="CNN brasil bitcoin &eacute; considerado a m&atilde;e de todas as bolhas">https://www.cnnbrasil.com.br/business/2021/01/10/bitcoin-e-considerado-a-mae-de-todas-as-bolhas-diz-especialista</a></li> <li aria-level="1"><a href="https://www.infomoney.com.br/mercados/bitcoin-pode-entrar-na-mira-de-reguladores-apos-rali-recorde/" target="_blank" rel="noopener" title="Infomoney bitcopin pode entrar na mira dos reguladores ">https://www.infomoney.com.br/mercados/bitcoin-pode-entrar-na-mira-de-reguladores-apos-rali-recorde/</a></li> <li aria-level="1"><a href="https://coinmarketcap.com/pt-br/" target="_blank" rel="noopener" title="conmarketcap">https://coinmarketcap.com/pt-br/</a></li> <li aria-level="1"><a href="https://biscoint.io/" target="_blank" rel="noopener" title="biscoint">https://biscoint.io/</a></li> <li aria-level="1"><a href="https://www.binance.com/" target="_blank" rel="noopener" title="binance">https://www.binance.com/</a></li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Wellington Santos &nbsp;(Analista de Engenharia TI Pleno no Ita&uacute; Unibanco e Investidor)<br />LinkedIn: <a href="https://www.linkedin.com/in/wtondossantos/" target="_blank" rel="noopener" title="Linkedin Wellignton Santos">https://www.linkedin.com/in/wtondossantos/</a></p> <p>Renato Martins(Teach Leda<br />Linkedin: <a href="https://www.linkedin.com/in/renato-vittoruzzo/" target="_blank" rel="noopener" title="Linkedin Renato Vitorruzzo">https://www.linkedin.com/in/renato-vittoruzzo/</a></p>',
           'Será que essa alta do bitcoin pode se tornar a mãe de todas as bolhas? Vale a pena investir? Acredite ou não, bitcoin vem se valorizado muito durante os últimos meses e o crescimento que vem tendo, chega ser assustador. Acompanhe esta gravação que conversamos com alguns investidores e entender melhor o cenário de risco desta moeda.',
@@ -1043,8 +1117,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f94437b4-48b5-4624-ba3b-cfe3055e5081bitcoin.jpg',
           '2021-05-09 00:00:00', '["bitcoin", "criptomoedas"]', 'published', 71, 27, 2750, 1188, '2021-05-09 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-72-o-que-devemos-levar-em-consideracao-antes-de-escolher-uma-cloud', @episode_fixture_audio_url, 2,
           '#72 O que devemos levar em consideração antes de escolher uma Cloud',
           '<p>Neste programa falamos sobre cloud, o que devemos considerar antes de escolher uma cloud e subir nossa aplica&ccedil;&atilde;o nela. Tamb&eacute;m falamos sobre ass principais vantagens, desvantagens e considera&ccedil;&otilde;es.</p> <p>&nbsp;</p> <p><strong>Assuntos abordados na grava&ccedil;&atilde;o:</strong></p> <ul> <li aria-level="1">&nbsp;Como &eacute; realizada a migra&ccedil;&atilde;o para a nuvem?</li> <li aria-level="1">&nbsp;Quais as vantagens e desvantagens</li> <li aria-level="1">&nbsp;O que deve ser levado em considera&ccedil;&atilde;o quando escolher uma cloud?</li> <li aria-level="1">&nbsp;Escalabilidade, consist&ecirc;ncia e seguran&ccedil;a</li> <li aria-level="1">&nbsp;Quais aspectos t&eacute;cnicos devem ser levados em considera&ccedil;&atilde;o?</li> <li aria-level="1">&nbsp;Performance e custo</li> <li aria-level="1">&nbsp;A briga entre as gigantes no mundo na cloud, qual compensa mais?</li> <li aria-level="1">Como planejar a migra&ccedil;&atilde;o?</li> <li aria-level="1">Certifica&ccedil;&otilde;es Cloud</li> <li aria-level="1">Mercado de trabalho vagas</li> <li aria-level="1">O que fazer quais rumos se tornar respons&aacute;vel pela infraestrutura cloud?</li> </ul> <p><strong><br />Links</strong>:</p> <ul> <li aria-level="1"><a href="https://www.locaweb.com.br/cloud/" target="_blank" rel="noopener" title="locaweb">https://www.locaweb.com.br/cloud/</a></li> <li aria-level="1"><a href="https://blogbrasil.westcon.com/10-consideracoes-importantes-ao-escolher-um-provedor-de-cloud" target="_blank" rel="noopener" title="blogbrasil.westom 10 considera&ccedil;&otilde;es importantes antess de escolher um provedor cloud">https://blogbrasil.westcon.com/10-consideracoes-importantes-ao-escolher-um-provedor-de-cloud</a></li> <li aria-level="1"><a href="https://thiagoviola.wordpress.com/certificacoes-cloud/" target="_blank" rel="noopener" title="certifica&ccedil;&otilde;es cloud">https://thiagoviola.wordpress.com/certificacoes-cloud/</a></li> <li aria-level="1">&nbsp;Jornada pra Nuvem - infogr&aacute;ficos&nbsp; Localweb <a href="https://www.linkedin.com/posts/nextios_nextiostalks-activity-6785969333093855232-gIiq" target="_blank" rel="noopener" title="post nextios ">https://www.linkedin.com/posts/nextios_nextiostalks-activity-6785969333093855232-gIiq</a></li> <li aria-level="1">Vagas Locaweb: <a href="https://jobs.kenoby.com/locaweb" target="_blank" rel="noopener" title="vagas locaweb">https://jobs.kenoby.com/locaweb</a></li> <li aria-level="1">Webinar Jornada para Nuvem &ndash; Passo 2: banco de Dados:<a href="https://lnkd.in/dYRMe6c" target="_blank" rel="noopener" title="webinar locaweb"> https://lnkd.in/dYRMe6c</a></li> <li aria-level="1">O primeiro webinar dessa Jornada, que falou de Migra&ccedil;&atilde;o, est&aacute; no Youtube:<a href="https://www.youtube.com/watch?v=qOuk6jnwSMc&amp;list=PLp-iR6dbMP9-9Dwcj3nX3ejp_aZECJQTb" target="_blank" rel="noopener" title="primeiro webinar migra&ccedil;&atilde;o cloud locaweb"> https://www.youtube.com/watch?v=qOuk6jnwSMc&amp;list=PLp-iR6dbMP9-9Dwcj3nX3ejp_aZECJQTb</a></li> <li aria-level="1">Esteira de conte&uacute;do do Nextios Cloud:</li> </ul> <ul> <li aria-level="1">V&iacute;deos: <a href="https://www.youtube.com/watch?v=iNHD-B0YC2s&amp;list=PLp-iR6dbMP99Nr-J9GpYYC8OIEhSy-CKx">https://www.youtube.com/watch?v=iNHD-B0YC2s&amp;list=PLp-iR6dbMP99Nr-J9GpYYC8OIEhSy-CKx</a></li> <li aria-level="1">Infogr&aacute;ficos (link para o &uacute;ltimo publicado):<a href="https://www.linkedin.com/feed/update/urn:li:activity:6785969333093855232" target="_blank" rel="noopener" title="infrograficos"> https://www.linkedin.com/feed/update/urn:li:activity:6785969333093855232</a></li> </ul> <p><strong>Mural</strong></p> <ul> <li aria-level="1">Vagas Locaweb: <a href="https://jobs.kenoby.com/locaweb" target="_blank" rel="noopener" title="vagas locaweb">https://jobs.kenoby.com/locaweb</a></li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora e host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />Linkedln: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Guilherme Barreiro (Diretor Geral Nextios | Diretor Executivo Locaweb)<br />Linkdln:<a href="https://www.linkedin.com/in/barreiro/" target="_blank" rel="noopener" title="Linkedin Guilherme Barreiro">https://www.linkedin.com/in/barreiro/</a></p>',
           'Neste programa falamos sobre cloud, o que devemos considerar antes de escolher uma cloud e subir nossa aplicação nela. Também falamos sobre ass principais vantagens, desvantagens e considerações.',
@@ -1052,8 +1127,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/880a9f14-4953-4d3d-8fdd-00e189aefe98cloud.jpg',
           '2021-05-10 06:00:00', '["cloud computing"]', 'published', 72, 6, 3002, 1399, '2021-05-10 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-73-skills-de-um-dev-backend-e-por-onde-comecar', @episode_fixture_audio_url, 2,
           '#73 Skills de um Dev Backend e por onde começar',
           '<ul> <li>Neste programa falamos sobre a import&acirc;ncia de alguns soft skills para Devs backend, e conversamos um pouco sobre alguns skills exigidos em algumas empresas. E seguimos a conversa com o roadmap do dev backend.</li> </ul> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">O que s&atilde;o os hard skills e soft skills</li> <li aria-level="1">Roadmap do desenvolvedor(a) backend</li> <li aria-level="1">A incr&iacute;vel jornada profissional do dev, o que &eacute; preciso estudar para n&atilde;o voltar atr&aacute;s?</li> <li aria-level="1">O que as empresas buscam?</li> <li aria-level="1">Plano de estudos e ensino qual a melhor maneira pra me preparar?</li> <li aria-level="1">Foco e prop&oacute;sito</li> <li aria-level="1">Muitos conte&uacute;dos, muitos cursos e muita informa&ccedil;&atilde;o: quando vc absorve tudo n&atilde;o aprende nada</li> <li aria-level="1">A import&acirc;ncia em manter o foco</li> <li aria-level="1">Domine uma linguagem ou stack e n&atilde;o se torne um pato</li> <li aria-level="1">Ingl&ecirc;s que n&atilde;o nos falte!</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://roadmap.sh/backend&nbsp;" target="_blank" rel="noopener" title="roadmal backend">https://roadmap.sh/backend&nbsp;</a></li> <li aria-level="1">Canal DotNet - Carreiras&nbsp; <a href="https://www.youtube.com/watch?v=5f1Rt0W8ywQ" target="_blank" rel="noopener" title="Canal DotNet Carreiras">https://www.youtube.com/watch?v=5f1Rt0W8ywQ</a></li> <li aria-level="1">Canal Dev.io - <a href="https://www.youtube.com/watch?v=L5miPGIElak" target="_blank" rel="noopener" title="Live Canal DevIO carreiras">https://www.youtube.com/watch?v=L5miPGIElak</a></li> <li aria-level="1">Canal Dev.io - entrevistas <a href="https://www.youtube.com/watch?v=RqNvo2FodSs" target="_blank" rel="noopener" title="Canal Dev.IO entrevistas">https://www.youtube.com/watch?v=RqNvo2FodSs</a></li> <li aria-level="1">A dor de aprender cursos e livros - <a href="https://www.youtube.com/watch?v=HEaIsKm-pao" target="_blank" rel="noopener" title="A dor de Aprender cursos e livros canal Akitta">https://www.youtube.com/watch?v=HEaIsKm-pao</a></li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />LinkedIn:<a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini"> https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Daniel Jesus (Senior System Software Engineer at XP Inc)<br />Linkedin: <a href="https://www.linkedin.com/in/djesusnet/" target="_blank" rel="noopener" title="Linkedin Daniel Jesus">https://www.linkedin.com/in/djesusnet/</a></p>',
           'Neste programa falamos sobre a importância de alguns soft skills para Devs backend, e conversamos um pouco sobre alguns skills exigidos em algumas empresas. E seguimos a conversa com o roadmap do dev backend.',
@@ -1061,8 +1137,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f6b29305-6bd4-44d2-b23d-0f57ebd0a58eskills.jpg',
           '2021-05-17 06:00:00', '["skills", "carreira", "backend"]', 'published', 73, 4, 2736, 1198, '2021-05-17 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-74-conhecendo-o-neo4j-com-jhonathan-soares', @episode_fixture_audio_url, 2,
           '#74 Conhecendo o Neo4J com Jhonathan Soares',
           '<p>Neste programa falamos sobre o banco de dados NoSQL Neo4j, um banco de dados orientado a grafos.</p> <ul> <li aria-level="1">Uma introdu&ccedil;&atilde;o sobre o Neo4j</li> <li aria-level="1">Um melhor cen&aacute;rio para se utilizar o Neo4j</li> <li aria-level="1">Aplica&ccedil;&otilde;es conhecidas que utilizam o Neo4j (Netflix, IBM, Walmart, Airbnb)</li> <li aria-level="1">Quais as vantagens que podemos obter pelos grafos?</li> <li aria-level="1">Comunica&ccedil;&atilde;o via REST</li> <li aria-level="1">Aplica&ccedil;&otilde;es e performance</li> <li aria-level="1">Oportunidades e skill Neo4J</li> <li aria-level="1">Neo4j Aura</li> <li aria-level="1">Neo4j Graphql Library / GrandStack</li> <li aria-level="1">Por onde come&ccedil;ar com Nosql/Neo4j?</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://neo4j.com/" title="https://neo4j.com/" target="_blank" rel="noopener">https://neo4j.com/</a></li> <li aria-level="1"><a href="https://imasters.com.br/banco-de-dados/dando-superpoderes-aos-seus-dados-com-neo4j-e-grafos" target="_blank" rel="noopener" title="banco de dados superpoderosos neo4j">https://imasters.com.br/banco-de-dados/dando-superpoderes-aos-seus-dados-com-neo4j-e-grafos</a></li> <li aria-level="1"><a href="https://medium.com/accendis-tech/uma-gentil-introdu%C3%A7%C3%A3o-ao-uso-de-banco-de-dados-orientados-a-grafos-com-neo4j-ca148df2d352" target="_blank" rel="noopener">https://medium.com/accendis-tech/uma-gentil-introdu%C3%A7%C3%A3o-ao-uso-de-banco-de-dados-orientados-a-grafos-com-neo4j-ca148df2d352</a></li> <li aria-level="1"><a href="https://medium.com/labcodes/graph-databases-discutindo-o-relacionamento-dos-seus-dados-com-python-79688b557eec" target="_blank" rel="noopener">https://medium.com/labcodes/graph-databases-discutindo-o-relacionamento-dos-seus-dados-com-python-79688b557eec</a></li> <li aria-level="1"><a href="https://neo4j.com/graphacademy/" target="_blank" rel="noopener">https://neo4j.com/graphacademy/</a></li> <li aria-level="1"><a href="https://neo4j.com/graphacademy/neo4j-certification/" target="_blank" rel="noopener" title="graphacademy">https://neo4j.com/graphacademy/neo4j-certification/</a></li> <li aria-level="1"><a href="https://codigosimples.net/2019/11/11/neo4j-as-a-service-conheca-a-aura/" target="_blank" rel="noopener" title="c&oacute;digo simples">https://codigosimples.net/2019/11/11/neo4j-as-a-service-conheca-a-aura/</a></li> <li aria-level="1">Vagas Vortx - <a href="https://vortx.com.br/" target="_blank" rel="noopener" title="vagas Vortx">https://vortx.com.br/</a></li> <li aria-level="1">Biblioteca - <a href="https://herbsjs.org/" target="_blank" rel="noopener" title="lib Herbsjs.org">https://herbsjs.org/</a></li> <li aria-level="1"><a href="https://github.com/herbsjs" target="_blank" rel="noopener" title="Github herbsjs">https://github.com/herbsjs</a> GithubHerbsJs</li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Developer Backend e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Jhonathan Soares (Solutions Architect | Microsoft MVP | Neo4j MVP | MongoDB Evangelist)<br />Linkedin: <a href="https://www.linkedin.com/in/jhonathansouza/" target="_blank" rel="noopener" title="Linkedin do Jhonathan Souza">https://www.linkedin.com/in/jhonathansouza/</a></p>',
           'Neste programa falamos sobre o banco de dados NoSQL Neo4j, um banco de dados orientado a grafos.',
@@ -1070,8 +1147,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ce81fad7-5fdd-4468-ab99-bfaa3e72badaneo4j.jpg',
           '2021-05-31 05:40:00', '["banco de dados", "neo4j"]', 'published', 74, 3, 2786, 1224, '2021-05-31 05:40:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-75-vida-de-dev-no-mercado-bitcoin', @episode_fixture_audio_url, 2,
           '#75 Vida de Dev no Mercado Bitcoin',
           '<p>J&aacute; pensou como &eacute; trabalhar no Mercado Bitcoin? Conversamos com o Rafael Reimberg que contou pra gente algumas tecnologias utilizadas no Mercado Bitcoin e como &eacute; a rotina e o trabalho de quem programa para esta grande exchange de criptomoedas.</p> <p><strong><br />Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Por tr&aacute;s do Mercado Bitcoin</li> <li aria-level="1">Requisitos para um programador trabalhar em uma empresa de minera&ccedil;&atilde;o</li> <li aria-level="1">Tecnologias e linguagens utilizadas (Golang e Python)</li> <li aria-level="1">Como &eacute; trabalhar para uma exchange de criptomoedas</li> <li aria-level="1">O que muda de uma exchange comum? Tirando o fato das criptomoedas</li> <li aria-level="1">Mercado aberto 24hrs como &eacute; a vida de um Dev na exchange?</li> <li aria-level="1">Dicas, sugest&otilde;es e vagas</li> </ul> <p><strong><br />Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://www.mercadobitcoin.com.br/" target="_blank" rel="noopener" title="mercado bitcoin">https://www.mercadobitcoin.com.br/</a></li> <li aria-level="1"><a href="https://www.brunobrito.net.br/grpc/" target="_blank" rel="noopener" title="bruno brito grpc">https://www.brunobrito.net.br/grpc/</a></li> </ul> <p><strong><br />Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Weslley Fratini (Developer Backend e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Rafael Reimberg Lima (Tech Lead Mercado Bitcoin)<br />Linkedin: <a href="https://www.linkedin.com/in/rreimberg/" target="_blank" rel="noopener" title="Linkedin do Rafael Reimberg">https://www.linkedin.com/in/rreimberg/</a></p> <p>d&uacute;vidas, sugest&atilde;o, divulga&ccedil;&atilde;o e cr&iacute;ticas construtitvas envie um email para debugcafe@gmail.com.br</p>',
           'Já pensou como é trabalhar no Mercado Bitcoin? Conversamos com o Rafael Reimberg que contou pra gente algumas tecnologias utilizadas no Mercado Bitcoin e como é a rotina e o trabalho de quem programa para esta grande exchange de criptomoedas.',
@@ -1079,8 +1157,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/411fb46c-69c1-4a5d-8063-9cb944b9bc96dev-mercadobitcoin.jpg',
           '2021-06-14 06:00:00', '["tecnologia das empresas", "mercado bitcoin"]', 'published', 75, 24, 2894, 1147, '2021-06-14 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-76-tecnologias-por-tras-dos-meios-de-pagamentos-digitais-na-iugu', @episode_fixture_audio_url, 2,
           '#76  Tecnologias por trás dos meios de pagamentos digitais na Iugu',
           '<p>Neste programa fizemos um bate papo com o Noel Rocha da empresa iugu, uma plataforma&nbsp; para automa&ccedil;&atilde;o financeira de servi&ccedil;os digitais. Fomos conversar com ele para poder entender mais como funciona a tecnologia por tr&aacute;s dos meios de pagamentos digitais, ferramentas, processos e linguagens de programa&ccedil;&atilde;o utilizada.</p> <p></p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Um pouco sobre a iugu</li> <li aria-level="1">O que est&aacute; por tr&aacute;s do servi&ccedil;o de pagamentos digitais?</li> <li aria-level="1">Qual o maior desafio t&eacute;cnico hoje que a iugu se depara com a plataforma?</li> <li aria-level="1">Escalar plataforma, performance, monitoramento</li> <li aria-level="1">Como funciona a comunica&ccedil;&atilde;o na parte de servi&ccedil;os de pagamento?</li> <li aria-level="1">Quais as linguagens de programa&ccedil;&atilde;o e&nbsp; ferramentas</li> <li aria-level="1">Qual banco de dados &eacute; utilizado</li> <li aria-level="1">Um pouco sobre a arquitetura da plataforma</li> <li aria-level="1">iugu contrata!</li> </ul> <p><strong><br />Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://www.iugu.com/" target="_blank" rel="noopener" title="site iugu">https://www.iugu.com/</a></li> <li aria-level="1"><a href="https://www.instagram.com/go.iugu/" target="_blank" rel="noopener" title="iinstagram iugu">https://www.instagram.com/go.iugu/</a></li> <li aria-level="1"><a href="https://www.youtube.com/channel/UCPCYLgRxrxbqguZYSRk5LHg" target="_blank" rel="noopener" title="youtube">https://www.youtube.com/channel/UCPCYLgRxrxbqguZYSRk5LHg</a></li> <li aria-level="1"><a href="https://jobs.kenoby.com/iugu-4-devs&nbsp;" target="_blank" rel="noopener" title="jobs kenoby">https://jobs.kenoby.com/iugu-4-devs&nbsp;</a></li> <li aria-level="1"><a href="https://www.iugu.com/blog&nbsp;" target="_blank" rel="noopener" title="iugu blog">https://www.iugu.com/blog&nbsp;</a></li> <li aria-level="1"><a href="https://www.linkedin.com/company/iugu/&nbsp;" target="_blank" rel="noopener" title="linkedin iugu">https://www.linkedin.com/company/iugu/&nbsp;</a></li> <li aria-level="1"><a href="https://www.iugu.com/resenha-b2b" target="_blank" rel="noopener" title="iugu">https://www.iugu.com/resenha-b2b</a></li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a>Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Noel Rocha (Superintendente de Engenharia na iugu)<br />Linkedin: <a href="https://www.linkedin.com/in/noelrocha/&nbsp;" target="_blank" rel="noopener" title="Linkedin do Noel Rocha">https://www.linkedin.com/in/noelrocha/&nbsp;</a></p>',
           'Neste programa fizemos um bate papo com o Noel Rocha da empresa iugu, uma plataforma  para automação financeira de serviços digitais. Fomos conversar com ele para poder entender mais como funciona a tecnologia por trás dos meios de pagamentos digitais, ferramentas, processos e linguagens de programação utilizada.',
@@ -1088,8 +1167,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/63df9dae-3e21-439a-8a39-c99570c5720fpagamentos-digitais.jpg',
           '2021-06-28 06:00:00', '["tecnologia das empresas", "iugu plataforma de pagamento"]', 'published', 76, 24, 2961, 1437, '2021-06-28 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-77-processamento-de-streams-com-apache-kafka', @episode_fixture_audio_url, 2,
           '#77 Processamento de streams com Apache Kafka',
           '<p>Neste epis&oacute;dio falamos sobre o Apache Kafka, que &eacute; uma plataforma open source&nbsp; de processamento de streams desenvolvida pela Apache Software Foundation, escrita em Scala e Java.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Uma breve introdu&ccedil;&atilde;o ao Kafka</li> <li aria-level="1">Qual seria o cen&aacute;rio ideal para utilizar o Kafka?</li> <li aria-level="1">Como utilizar o Kafka?</li> <li aria-level="1">Mensageria</li> <li aria-level="1">Ao pensar em uma tecnologia para mensageria</li> <li aria-level="1">O que diferencia o Kafka de um RabbitMQ ?</li> <li aria-level="1">KSQL</li> <li aria-level="1">Uber, Udemy, Spotify, Nubank algumas empresas que usam Kafka</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1"><a href="https://www.confluent.io/blog/ksql-streaming-sql-for-apache-kafka/" target="_blank" rel="noopener" title="KSQL Kafka">https://www.confluent.io/blog/ksql-streaming-sql-for-apache-kafka/</a> KSQL</li> <li aria-level="1"><a href="https://www.redhat.com/pt-br/topics/integration/what-is-apache-kafka" target="_blank" rel="noopener" title="O que &eacute; Kafka?">https://www.redhat.com/pt-br/topics/integration/what-is-apache-kafka</a> O que &eacute; Kafka&nbsp;</li> <li aria-level="1"><a href="https://omny.fm/shows/cafe-de-bug/68-arquitetura-orientada-a-eventos-mensageria-e-ou" target="_blank" rel="noopener" title="epis&oacute;dio Mensageria do Caf&eacute; Debug">https://omny.fm/shows/cafe-de-bug/68-arquitetura-orientada-a-eventos-mensageria-e-ou</a> arquitetura orientado a mensageria epis&oacute;dio 68 Caf&eacute; Debug</li> <li aria-level="1">&nbsp;<a href="https://www.youtube.com/watch?v=o5yviW6QSrE" target="_blank" rel="noopener" title="introdu&ccedil;&atilde;o ao Kafka v&iacute;deo youtube">https://www.youtube.com/watch?v=o5yviW6QSrE</a> Introdu&ccedil;&atilde;o ao Kafka</li> <li aria-level="1"><a href="https://stackshare.io/kafka" target="_blank" rel="noopener" title="Stackshare Kafka">https://stackshare.io/kafka </a>Stackshare</li> <li aria-level="1"><a href="https://www.cloudamqp.com/blog/when-to-use-rabbitmq-or-apache-kafka.html&nbsp;" target="_blank" rel="noopener" title="comparando RabbitMQ e Kafka">https://www.cloudamqp.com/blog/when-to-use-rabbitmq-or-apache-kafka.html&nbsp;</a></li> <li aria-level="1"><a href="https://blog.geekhunter.com.br/apache-kafka/" target="_blank" rel="noopener" title="Blog do Gighunter apache kafka">https://blog.geekhunter.com.br/apache-kafka/ </a>- Blog Geekhunter sobre Kafka</li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Bruno Boassi (Especialista IT Ita&uacute;)<br />Linkedin: <a href="https://www.linkedin.com/in/brunoboassi/" target="_blank" rel="noopener" title="Linkedin do Bruno Boassi">https://www.linkedin.com/in/brunoboassi/</a></p> <p>Taiolor Morais (Especialista de tecnologia no Ita&uacute;)<br />Linkedin: <a href="https://www.linkedin.com/in/taiolor/" target="_blank" rel="noopener" title="Linkedin Taiolor">https://www.linkedin.com/in/taiolor/</a></p> <p>anuncie no <a href="http://www.cafedebug.com.br/" target="_blank" rel="noopener" title="site do Caf&eacute; Debug">http://www.cafedebug.com.br/</a><br />d&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas construtivas envie para: debugcafe@gmail.com</p>',
           'Neste episódio falamos sobre o Apache Kafka, que é uma plataforma open source  de processamento de streams desenvolvida pela Apache Software Foundation, escrita em Scala e Java.',
@@ -1097,8 +1177,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/85e28551-d461-45cb-a059-820561bc71dakafka.jpg',
           '2019-07-12 06:00:00', '["ferramentas", "kafka"]', 'published', 77, 30, 2952, 1294, '2019-07-12 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-78-skills-de-um-dev-frontend-e-por-onde-comecar', @episode_fixture_audio_url, 2,
           '#78 Skills de um Dev Frontend e por onde começar',
           '<p>Neste epis&oacute;dio falamos sobre carreiras de frontend e batemos um papo com Douglas Toledo do canal e Mayk Brito, e tiramos todas as d&uacute;vidas para quem quer seguir carreira de Desenvolvedor Frontend.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Como iniciar a carreira com frontend? Qual o &ldquo;caminho das pedras&rdquo;</li> <li aria-level="1">Roadmap do frontEnd</li> <li aria-level="1">A import&acirc;ncia do JavaScript na carreira de frontend</li> <li aria-level="1">Qual&nbsp; framework escolher?</li> <li aria-level="1">React, Vue ou Angular?</li> <li aria-level="1">A import&acirc;ncia do Framework JS tem relev&acirc;ncia?</li> <li aria-level="1">Como &eacute; feito a comunica&ccedil;&atilde;o da aplica&ccedil;&atilde;o front com o backend?</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1">Canal Douglas Toledo <a href="https://www.twitch.tv/dwtoledo" target="_blank" rel="noopener" title="twitch do Douglas Toledo">https://www.twitch.tv/dwtoledo</a></li> <li aria-level="1">Canal Mayk Brito <a href="https://www.twitch.tv/maykbrito" target="_blank" rel="noopener" title="twitch Mayk Brito">https://www.twitch.tv/maykbrito</a></li> <li aria-level="1"><a href="https://roadmap.sh/frontend" target="_blank" rel="noopener" title="roadmap Frontend">https://roadmap.sh/frontend </a>- Roadmap Frontend</li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)</p> <p>LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Douglas Toledo (Desenvolvedor Frontend)<br />Linkedin: <a href="https://www.linkedin.com/in/dwtoledo/" target="_blank" rel="noopener" title="Linkedin do Douglas Toledo">https://www.linkedin.com/in/dwtoledo/</a></p> <p>Mayk Brito (Instrutor Rocketseat)<br />Linkedin: <a href="https://www.linkedin.com/in/maykbrito/" target="_blank" rel="noopener" title="Linkedin do Mayk Brito">https://www.linkedin.com/in/maykbrito/</a></p> <p>anuncie no&nbsp;<a href="http://www.cafedebug.com.br/" target="_blank" rel="noopener" title="site do Caf&eacute; Debug">http://www.cafedebug.com.br/</a><br />d&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas construtivas envie para: debugcafe@gmail.com</p>',
           'Neste episódio falamos sobre carreiras de frontend e batemos um papo com Douglas Toledo do canal e Mayk Brito, e tiramos todas as dúvidas para quem quer seguir carreira de Desenvolvedor Frontend.',
@@ -1106,8 +1187,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/5407711c-6fd3-4807-b74c-b07435bdad3dfrontend.jpg',
           '2020-07-26 06:00:00', '["carreira", "skills", "frontend"]', 'published', 78, 4, 2750, 1188, '2020-07-26 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-79-o-que-e-maui-e-o-que-aconteceu-com-o-xamarin', @episode_fixture_audio_url, 2,
           '#79 O que é MAUI e o que aconteceu com o Xamarin?',
           '<p><span style="font-weight: 400;">Fizemos um programa sobre MAUI, para quem n&atilde;o conhece o MAUI &eacute; a sigla para Mult Application User Interface, ou interfaces para m&uacute;ltiplas plataformas. Mas ent&atilde;o o MAUI &eacute; o novo Xamarin? Ent&atilde;o, vamos saber um pouco mais sobre essa nova proposta da Microsoft e o que mudou durante a vers&atilde;o .NET 6 Preview.</span></p> <p>&nbsp;</p> <p><b>Assuntos abordados no tema</b></p> <ul> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Para quem nunca ouviu falar, o que &eacute; o MAUI?</span></li> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Quando o MAUI come&ccedil;ou ser usado?</span></li> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">MAUI novo Xamarin? Introdu&ccedil;&atilde;o</span></li> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">O que mudou da vers&atilde;o .NET Preview at&eacute; o momento?</span></li> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Build, execu&ccedil;&atilde;o do App, ferramentas o que melhorou ou piorou para o dev?</span></li> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">O que vai acontecer com o Xamarin?</span></li> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Algum app que foi desenvolvido em MAUI, caso de uso</span></li> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Mercado trabalho MAUI</span></li> </ul> <p></p> <p><b>Links &uacute;teis</b></p> <ul> <li style="font-weight: 400;" aria-level="1"><a href="https://balta.io/blog/dotnet-6-preview-2-maui-handson" target="_blank" rel="noopener" title="blog Andr&eacute; Baltieri dotnet6 perview"><span style="font-weight: 400;">https://balta.io/blog/dotnet-6-preview-2-maui-handson</span></a><span style="font-weight: 400;"> - Balta.IO - MAUI</span></li> <li style="font-weight: 400;" aria-level="1"><a href="https://github.com/dotnet/maui-samples" target="_blank" rel="noopener" title="Github MAUI "><span style="font-weight: 400;">https://github.com/dotnet/maui-samples</span></a></li> <li style="font-weight: 400;" aria-level="1"><a href="http://www.macoratti.net/20/10/net_maui1.htm" target="_blank" rel="noopener" title="artigo Macoratti MAUI"><span style="font-weight: 400;">http://www.macoratti.net/20/10/net_maui1.htm</span></a><span style="font-weight: 400;"> - Macoratti - MAUI</span></li> <li style="font-weight: 400;" aria-level="1"><a href="https://www.getrevue.co/profile/a-semana-dotnet-maui-e-winui/issues/a-semana-net-maui-issue-1-270017" target="_blank" rel="noopener" title="Blog do William"><span style="font-weight: 400;">https://www.getrevue.co/profile/a-semana-dotnet-maui-e-winui/issues/a-semana-net-maui-issue-1-270017</span></a><span style="font-weight: 400;"> - blog William Rodriguez</span></li> <li style="font-weight: 400;" aria-level="1"><a href="https://www.getrevue.co/profile/a-semana-dotnet-maui-e-winui/issues/a-semana-net-maui-e-winui-3-edicao-n-6-282164&nbsp;" target="_blank" rel="noopener" title="getrevuew semana dotnet"><span style="font-weight: 400;">https://www.getrevue.co/profile/a-semana-dotnet-maui-e-winui/issues/a-semana-net-maui-e-winui-3-edicao-n-6-282164</span></a><span style="font-weight: 400;"><a href="https://www.getrevue.co/profile/a-semana-dotnet-maui-e-winui/issues/a-semana-net-maui-e-winui-3-edicao-n-6-282164&nbsp;" target="_blank" rel="noopener" title="getrevuew semana dotnet">&nbsp;</a> blog William Rodriguez</span></li> <li style="font-weight: 400;" aria-level="1"><a href="https://www.youtube.com/channel/UCFaQBRaoHrAxcGoeY8E5jvQ" target="_blank" rel="noopener" title="Monkey Nights canal Youtube"><span style="font-weight: 400;">(48) Monkey Nights - YouTube</span></a></li> <li style="font-weight: 400;" aria-level="1"><a href="https://devblogs.microsoft.com/dotnet/announcing-net-maui-preview-6/" target="_blank" rel="noopener" title="documenta&ccedil;&atilde;o Microsoft announcing dotnet maui preview"><span style="font-weight: 400;">https://devblogs.microsoft.com/dotnet/announcing-net-maui-preview-6/</span></a><span style="font-weight: 400;"> .NET 6 MAUI</span></li> <li style="font-weight: 400;" aria-level="1"><a href="https://github.com/dotnet/maui/wiki/Roadmap" target="_blank" rel="noopener" title="roadmap MAUI"><span style="font-weight: 400;">https://github.com/dotnet/maui/wiki/Roadmap</span></a><span style="font-weight: 400;"> - roadmap MAUI</span></li> <li style="font-weight: 400;" aria-level="1"><a href="https://github.com/dotnet/maui/wiki/Status" target="_blank" rel="noopener" title="status dotnet maui"><span style="font-weight: 400;">Status &middot; dotnet/maui Wiki (github.com)</span></a></li> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Vagas </span><a href="https://boards.greenhouse.io/xpinc" target="_blank" rel="noopener" title="vagas XP Inc. "><span style="font-weight: 400;">Jobs at XP Inc. (greenhouse.io)</span></a></li> <li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">Vagas </span><a href="https://arctouch.com/careers/" target="_blank" rel="noopener" title="vagas artouch "><span style="font-weight: 400;">https://arctouch.com/careers/</span></a></li> </ul> <p>&nbsp;</p> <p><b>Participantes</b></p> <p>&nbsp;</p> <p><span style="font-weight: 400;">J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br /></span><span style="font-weight: 400;">LinkedIn: </span><a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p><span style="font-weight: 400;">Weslley Fratini (Software Developer e co-host)<br /></span><span style="font-weight: 400;">LinkedIn: </span><a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini"><span style="font-weight: 400;">https://www.linkedin.com/in/weslley-fratini/</span></a></p> <p>&nbsp;<br /><span style="font-weight: 400;">Angelo Belchior (Microsoft MVP AI &amp; Dev Tech | Engineering Manager na XP Inc.)<br /></span><span style="font-weight: 400;">Linkedin: </span><a href="https://www.linkedin.com/in/angelobelchior/" target="_blank" rel="noopener" title="Linkedin Angelo Belchior"><span style="font-weight: 400;">https://www.linkedin.com/in/angelobelchior/</span></a></p> <p>&nbsp;<br /><span style="font-weight: 400;">William Rodriguez (</span><span style="font-weight: 400;">Master Software Engineer at ArcTouch | Microsoft MVP</span><span style="font-weight: 400;">)<br /></span><span style="font-weight: 400;">Linkedin: </span><a href="https://www.linkedin.com/in/willbuildapps/" target="_blank" rel="noopener" title="Linkedin William Rodriguez"><span style="font-weight: 400;">https://www.linkedin.com/in/willbuildapps/</span></a></p>',
           'Neste episódio falamos sobre carreiras de frontend e batemos um papo com Douglas Toledo do canal e Mayk Brito, e tiramos todas as dúvidas para quem quer seguir carreira de Desenvolvedor Frontend.',
@@ -1115,8 +1197,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0afc3111-a118-4c21-b908-8d86d58bbb8amaui.png',
           '2021-08-09 00:00:00', '["mobile", "maui"]', 'published', 79, 20, 2879, 1286, '2021-08-09 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-80-conhecendo-os-servicos-da-aws-e-como-utilizar-para-seus-projetos', @episode_fixture_audio_url, 2,
           '#80 Conhecendo os serviços da AWS e como utilizar para seus projetos',
           '<p>Fizemos um bate papo sobre servi&ccedil;os AWS, conversamos com Andr&eacute; Kanayama pra entender um pouco dos servi&ccedil;os da AWS e porque hoje se tornou uma das clouds mais utilizadas pelas empresas.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">O que s&atilde;o servi&ccedil;os AWS,&nbsp; free-tier, Lambda</li> <li aria-level="1">Em termos de carreira, o qu&atilde;o &eacute; exigido de um dev ter o conhecimento em alguma cloud?</li> <li aria-level="1">Hospedar conte&uacute;do est&aacute;tico com backend sem servidor</li> <li aria-level="1">Quais linguagens aceitas na plataforma da AWS?</li> <li aria-level="1">EC2, Elastic IP como , como manter seu produto na nuvem mantendo um custo baixo?</li> <li aria-level="1">Servi&ccedil;os b&aacute;sicos para subir uma aplica&ccedil;&atilde;o na cloud: EC2, S3 e RDS</li> <li aria-level="1">DevOps Engineer para quem quer seguir carreira</li> <li aria-level="1">Qual a Cloud do Z&eacute; Delivery?</li> <li aria-level="1">Para quem quer seguir carreira DevOps</li> <li aria-level="1">DevOps + Dev?</li> <li aria-level="1">Dev do futuro</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1">Cupom de desconto Kamo Coffee <strong>CAFEDEBUG10 </strong>compre seu caf&eacute; no site abaixo</li> <li aria-level="1"><a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site Kamo Coffee"><strong>https://www.kamocoffee.com.br/</strong></a></li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Andr&eacute; Spanguero Kanayama<br />Linkedin: <a href="https://www.linkedin.com/in/askanayama/&nbsp;" target="_blank" rel="noopener" title="Linkedin Andr&eacute; Kanayama">https://www.linkedin.com/in/askanayama/&nbsp;</a><br />Experts Club: <a href="https://rocketseat.com.br/expertsclub" target="_blank" rel="noopener" title="Experts Club RockeatSeat">https://rocketseat.com.br/expertsclub</a></p> <p>Quem quiser trabalhar comigo e com AWS, temos vagas: <a href="https://jobs.kenoby.com/zedelivery">https://jobs.kenoby.com/zedelivery</a><br />Medium: <a href="https://medium.com/@askanayama">https://medium.com/@askanayama</a></p>',
           'Fizemos um bate papo sobre serviços AWS, conversamos com André Kanayama pra entender um pouco dos serviços da AWS e porque hoje se tornou uma das clouds mais utilizadas pelas empresas.',
@@ -1124,8 +1207,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/a1c13036-9d1d-4e2f-ab84-fb2d2ef4e7ccaws-servicos.jpg',
           '2021-08-23 06:00:00', '["cloud", "AWS"]', 'published', 80, 6, 2773, 1168, '2021-08-23 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-81-como-surgiu-papodev-conteudos-que-ajudam-iniciantes-em-ti-com-isadora-stangarlin', @episode_fixture_audio_url, 2,
           '#81 Como surgiu PapoDev? Conteúdos que ajudam iniciantes em TI com  Isadora Stangarlin',
           '<p>Entrevistamos a Isadora Stangarlin, dona do canal PapoDev no Instagram, desenvolvedora frontend e influencer. Fomos conhecer um pouco da hist&oacute;ria dela e entender de onde veio a ideia de disseminar o conhecimento, seus projetos e carreiras tech lead.</p> <p><strong><br />Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Um pouco sobre a Isadora Stangarlin</li> <li aria-level="1">Onde veio a brilhante id&eacute;ia de criar o Papodev e ensinar programa&ccedil;&atilde;o?</li> <li aria-level="1">Durante quanto tempo e quais as responsabilidades de um tech lead?</li> <li aria-level="1">Desafios e trabalho de um tech lead frontend</li> <li aria-level="1">Carreira Desenvolvedor Frontend primeiros passos</li> <li aria-level="1">S&iacute;ndrome do impostor</li> <li aria-level="1">H&aacute;bitos de estudos para se tornar um progamador(a) melhor, eficiente e mais zen</li> <li aria-level="1">Projetos e desafios da Isadora</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1">Cupom de desconto Kamo Coffee <strong>CAFEDEBUG10 </strong>compre seu caf&eacute; no site abaixo</li> <li aria-level="1"><a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site Kamo Coffee"><strong>https://www.kamocoffee.com.br/</strong></a></li> <li aria-level="1"><strong>&nbsp;</strong>PapoDev - <a href="https://www.instagram.com/papodedev/" target="_blank" rel="noopener" title="instagram PapoDev">https://www.instagram.com/papodedev/</a></li> </ul> <p><strong>Participantes</strong></p> <p><strong><br /></strong>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Isadora Stangarlin&nbsp;<br />Linkedin: <a href="https://www.linkedin.com/in/isadorastangarlin/&nbsp;" target="_blank" rel="noopener" title="instagram da Isadora Stangarlin">https://www.linkedin.com/in/isadorastangarlin/&nbsp;</a><br />Youtube: <a href="https://www.youtube.com/channel/UCRhKK6VrISnIWPJjYxBPKnA&nbsp;" target="_blank" rel="noopener" title="canal Papo Deve Youtube">https://www.youtube.com/channel/UCRhKK6VrISnIWPJjYxBPKnA&nbsp;</a></p>',
           'Entrevistamos a Isadora Stangarlin, dona do canal PapoDev no Instagram, desenvolvedora frontend e influencer. Fomos conhecer um pouco da história dela e entender de onde veio a ideia de disseminar o conhecimento, seus projetos e carreiras tech lead.',
@@ -1133,8 +1217,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/02ba7a16-c47b-4a8a-bcc1-20e92e283a88isadora-stangarlin.jpg',
           '2021-09-06 06:00:00', '["entrevista"]', 'published', 81, 1, 2639, 1105, '2021-09-06 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-82-carreira-net-em-portugal-com-daniel-jesus', @episode_fixture_audio_url, 2,
           '#82 Carreira .NET em Portugal com Daniel Jesus',
           '<p>E pela terceira vez participante conosco Daniel Jesus vai contar pra gente como &eacute; a experi&ecirc;ncia, falar um pouco de carreira para quem almeja trabalhar como desenvolvedor(a) .NET em Portugal.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Por que Portugal?</li> <li aria-level="1">Primeiros passos</li> <li aria-level="1">Quais os hard skill para um dev .NET que as empresas de Portugal mais necessita?</li> <li aria-level="1">Como foram os testes?</li> <li aria-level="1">Como foi o processo de transi&ccedil;&atilde;o para sair do Brasil e ir para o Portugal?</li> <li aria-level="1">Documenta&ccedil;&atilde;o, benef&iacute;cios que empresa oferece, aluguel e etc</li> <li aria-level="1">Quais as dicas que voc&ecirc; daria para algu&eacute;m que deseja trabalhar em Portugal?</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1">Cupom de desconto Kamo Coffee <strong>CAFEDEBUG10 </strong>compre seu caf&eacute; no site abaixo</li> <li aria-level="1"><a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site KamoCoffee"><strong>https://www.kamocoffee.com.br/</strong></a></li> <li aria-level="1">Camisetas Caf&eacute; Debug <a href="http://www.cafedebug.com.br" target="_blank" rel="noopener" title="site do Caf&eacute; Debug">www.cafedebug.com.br</a></li> <li aria-level="1">Canal Daniel Jesus - Experi&ecirc;ncia Portugal <a href="https://youtu.be/t2GSz3RrwEM" target="_blank" rel="noopener" title="canal youtube Daniel Jesus - tema experi&ecirc;ncia em Portugal">https://youtu.be/t2GSz3RrwEM</a></li> <li aria-level="1">Site pra fazer cv formato europeu <a href="https://europa.eu/europass/pt" target="_blank" rel="noopener" title="site para fazer cv formato europeu">https://europa.eu/europass/pt</a></li> </ul> <p><br /><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="linkedin da J&eacute;ssica">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p><br />Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Daniel Jesus (Senior System Software Engineer at XP Inc. | Technical Writer e Speaker)<br />Linkedin: <a href="https://www.linkedin.com/in/djesusnet/" target="_blank" rel="noopener" title="Linkedin Daniel Jesus">https://www.linkedin.com/in/djesusnet/</a></p> <p>Anuncie em nosso site: <a href="http://www.cafedebug.com.br/" target="_blank" rel="noopener" title="site Caf&eacute; Debug">http://www.cafedebug.com.br/</a><br />d&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas construtivas envie para: debugcafe@gmail.com</p>',
           'E pela terceira vez participante conosco Daniel Jesus vai contar pra gente como é a experiência, falar um pouco de carreira para quem almeja trabalhar como desenvolvedor(a) .NET em Portugal.',
@@ -1142,8 +1227,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1e8afb8d-0a28-4491-a638-d48254ef3848carreira-portugal.jpg',
           '2021-09-22 06:00:00', '["carreira", "desenvolvedor dotnet em Portugal"]', 'published', 82, 4, 2822, 1124, '2021-09-22 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-83-streaming-e-o-modelo-de-distribuicao-de-conteudos-over-the-top', @episode_fixture_audio_url, 2,
           '#83  Streaming e o modelo de distribuição de conteúdos Over The Top',
           '<p>Mercado de plataformas de streaming valer&aacute; US$ 1 trilh&atilde;o em 2027 e &eacute; oportunidade para empreendedores digitais. Pois &eacute;, fizemos um bate papo pra entender melhor esse business e o que vem crescendo tanto e como ser&aacute; o futuro com o streaming.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">O que &eacute; streaming?</li> <li aria-level="1">O crescimento das plataformas e a gerra dos streaming</li> <li aria-level="1">Dispositivos, acessos e ser&aacute; que o streaming est&aacute; acess&iacute;vel para todos?</li> <li aria-level="1">Streaming tende a crescer ou foi so por conta da pandemia?</li> <li aria-level="1">Over The Top</li> <li aria-level="1">Quais os principais fatores para explicar o crescimento desse mercado foram os avan&ccedil;os tecnol&oacute;gicos?</li> <li aria-level="1">Tem um minimo de MB de internet para acesso a streaming?</li> </ul> <p><strong><br />Links &uacute;teis</strong></p> <ul> <ul> <li aria-level="1">Cupom de desconto Kamo Coffee <strong>CAFEDEBUG10 </strong>compre seu caf&eacute; no site abaixo</li> <li aria-level="1"><a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site Kamo Coffee"><strong>https://www.kamocoffee.com.br/</strong></a></li> </ul> </ul> <ul> <li aria-level="1">Vagas Netshow.me<strong> - </strong><a href="https://netshowme.gupy.io&nbsp;" target="_blank" rel="noopener" title="vagas NetShowme"><strong>https://netshowme.gupy.io</strong><strong>&nbsp;</strong></a></li> <li aria-level="1">@netshowme - linkedin: <a href="https://www.linkedin.com/company/netshow-me/" target="_blank" rel="noopener" title="Linkedin NetShowme">https://www.linkedin.com/company/netshow-me/</a></li> <li aria-level="1">@netshowme - instagram: <a href="https://www.instagram.com/netshowme/" target="_blank" rel="noopener" title="instagram Netshowme">https://www.instagram.com/netshowme/</a></li> </ul> <p><strong><br />Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="linkedin do Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Daniel Arcorverde (Co-founder Netshow.me)<br />Linkedin: <a href="https://www.linkedin.com/in/daniel-arcoverde/&nbsp;" target="_blank" rel="noopener" title="Linkedin Daniel Arcoverde">https://www.linkedin.com/in/daniel-arcoverde/&nbsp;</a><br />Instagram: <a href="@danarcoverde" target="_blank" rel="noopener" title="Instagram do Daniel Arcoverde">@danarcoverde</a></p> <p>Anuncie em nosso site:<a href="&nbsp;http://www.cafedebug.com.br/" target="_blank" rel="noopener" title="site caf&eacute; debug">&nbsp;http://www.cafedebug.com.br/</a><br />d&uacute;vidas, sugest&otilde;es, contribuir com o projeto ou cr&iacute;ticas construtivas envie para: debugcafe@gmail.com</p>',
           'Mercado de plataformas de streaming valerá US$ 1 trilhão em 2027 e é oportunidade para empreendedores digitais. Pois é, fizemos um bate papo pra entender melhor esse business e o que vem crescendo tanto e como será o futuro com o streaming.',
@@ -1151,8 +1237,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/c132fb8a-d414-4ea5-9f04-d5a43dab52fastreaming-business.jpg',
           '2021-10-10 06:00:00', '["streaming", "mercado streamming"]', 'published', 83, 23, 2730, 1035, '2021-10-10 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-84-entenda-o-que-e-o-apache-nifi', @episode_fixture_audio_url, 2,
           '#84 Entenda o que é o Apache Nifi',
           '<p>Nesse podcast falamos de NiFi, que &eacute; um projeto de software da Apache Software Foundation projetado para automatizar o fluxo de dados entre sistemas de software. Falamos tamb&eacute;m de inova&ccedil;&atilde;o na arquitetura.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Um pouco sobre Eliezer</li> <li aria-level="1">Atualmente, qual seu papel na Avanade?</li> <li aria-level="1">Um pouco sobre Nifi&hellip; O que &eacute; NiFi?&nbsp;</li> <li aria-level="1">Para o que serve o Nifi?</li> <li aria-level="1">Como funciona Apache NIFI?</li> <li aria-level="1">Arquitetura Nifi</li> <li aria-level="1">Que empresas grandes usam e com quais prop&oacute;sitos?</li> <li aria-level="1">Como fa&ccedil;o pra come&ccedil;ar a usar?</li> <li aria-level="1">Desafios ao lidarmos com fluxos de dados</li> </ul> <p>&nbsp;</p> <p><strong>Links &uacute;teis</strong></p> <ul> <ul> <li aria-level="1">Cupom de desconto Kamo Coffee <strong>CAFEDEBUG10 </strong>compre seu caf&eacute; no site abaixo</li> <li aria-level="1"><a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site Kamo Coffe"><strong>https://www.kamocoffee.com.br/</strong></a></li> <li aria-level="1">Apache Nifi - <a href="https://nifi.apache.org/" target="_blank" rel="noopener" title="site Apache.org">https://nifi.apache.org/</a></li> <li aria-level="1"><a href="https://medium.com/rapaduratech/crie-seu-dataflow-com-apache-nifi-88e50ee8a3d8" target="_blank" rel="noopener" title="medium data flow nifi">https://medium.com/rapaduratech/crie-seu-dataflow-com-apache-nifi-88e50ee8a3d8</a></li> <li aria-level="1"><a href="https://hub.docker.com/r/apache/nifi/" target="_blank" rel="noopener" title="imagem docker apache nifi">https://hub.docker.com/r/apache/nifi/</a></li> </ul> </ul> <ul> <li aria-level="1"><a href="http://nifi.apache.org/docs.html" target="_blank" rel="noopener" title="apachge.org docs">http://nifi.apache.org/docs.html</a></li> </ul> <ul> <li aria-level="1"><a href="https://nifi.apache.org/powered-by-nifi.html" target="_blank" rel="noopener" title="nifi apache powered">https://nifi.apache.org/powered-by-nifi.html</a></li> <li aria-level="1">Vagas Avanade: <a href="https://careers.avanade.com/" target="_blank" rel="noopener" title="site com vagas Avanade">https://careers.avanade.com/</a></li> </ul> <p>&nbsp;</p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Software Developer e co-host)</p> <p>LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin do Weslley">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Eliezer Zarpel&atilde;o (Tech Architect at Avanade | ANPPD&reg; Member)<br />LinkedIn: <a href="https://www.linkedin.com/in/eliezerzarpelao/" target="_blank" rel="noopener" title="Linkedin Eliezer">https://www.linkedin.com/in/eliezerzarpelao/&nbsp;</a><br />Instagram: <a href="https://www.instagram.com/eliezerzarpelao/" target="_blank" rel="noopener" title="instagram Eliezer">https://www.instagram.com/eliezerzarpelao/</a><br />YouTube: <a href="https://www.youtube.com/eliezerzarpelao" target="_blank" rel="noopener" title="canal do Eliezer Youtube">https://www.youtube.com/eliezerzarpelao</a><br />Minicurso NiFi: <a href="https://www.youtube.com/watch?v=RHnGinL2TEc" target="_blank" rel="noopener" title="curso mini Nifi">https://www.youtube.com/watch?v=RHnGinL2TEc</a><br />Telegram NiFi Brasil: <a href="https://t.me/nifibrasil" target="_blank" rel="noopener" title="telegram nifi brasil">https://t.me/nifibrasil</a></p>',
           'Nesse podcast falamos de NiFi, que é um projeto de software da Apache Software Foundation projetado para automatizar o fluxo de dados entre sistemas de software. Falamos também de inovação na arquitetura.',
@@ -1160,8 +1247,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/baa43c21-f87e-4dc5-9dee-49fff4db2aa5nifi.jpg',
           '2018-03-26 06:00:00', '["ferramentas", "arquitetura de software"]', 'published', 84, 30, 2863, 1180, '2018-03-26 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-85-carreira-internacional-com-tana-storani-seja-visto-pelas-empresas-internacionais', @episode_fixture_audio_url, 2,
           '#85 Carreira Internacional  com Tana Storani - seja visto pelas empresas internacionais',
           '<p>Nesse epis&oacute;dio falamos com Tana Storani, sabendo um pouco mais sobre carreira internacional. Aqui voc&ecirc; vai entender um pouco sobre a parte burocr&aacute;tica e o que voc&ecirc; precisa saber antes sair se candidatando as vagas europeias.</p> <p><strong><br />Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">Um pouco sobre Tana</li> <li aria-level="1">Como funciona o processo de consultoria? E suas vantagens e desvantagens</li> <li aria-level="1">Quais documentos necess&aacute;rios e a parte burocr&aacute;tica semelhante de cada pa&iacute;s?</li> <li aria-level="1">Requisitos para morar em outro pais, visto de trabalho, resid&ecirc;ncia,&nbsp;</li> <li aria-level="1">Processo de reconhecimento de cidadania europeia</li> <li aria-level="1">Reformula&ccedil;&atilde;o do curr&iacute;culo, melhorando seu Linkedin / Port&oacute;flio</li> <li aria-level="1">Melhores pa&iacute;ses para se trabalhar e viver na Europa</li> <li aria-level="1">Dicas para um processo seletivo excelente</li> </ul> <p><strong>Links &uacute;teis</strong></p> <ul> <li aria-level="1">Cupom de desconto Kamo Coffee <strong>CAFEDEBUG10 </strong>compre seu caf&eacute; no site abaixo</li> <li aria-level="1"><a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site Kamo Coffee"><strong>https://www.kamocoffee.com.br/</strong></a></li> <li aria-level="1"><a href="https://blog.geekhunter.com.br/emprego-como-programador-no-exterior/" target="_blank" rel="noopener" title="blo geekhunter emprego como programador exterior">https://blog.geekhunter.com.br/emprego-como-programador-no-exterior/</a></li> <li aria-level="1"><a href="https://storanicareers.com/" target="_blank" rel="noopener" title="storanicarreers">https://storanicareers.com/</a></li> <li aria-level="1"><a href="https://www.edublin.com.br/5-sites-de-emprego-para-quem-quer-trabalhar-com-ti-na-irlanda/" target="_blank" rel="noopener" title="5 sites para quem quer trabalhar na irlanda">https://www.edublin.com.br/5-sites-de-emprego-para-quem-quer-trabalhar-com-ti-na-irlanda/</a></li> <li aria-level="1"><a href="https://www.linkedin.com/sales/ssi" target="_blank" rel="noopener" title="sales Linkedin">https://www.linkedin.com/sales/ssi</a></li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p>Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Tana Storani(International Career Strategist)<br />LinkedIn: <a href="https://www.linkedin.com/in/tanastorani/&nbsp;" target="_blank" rel="noopener" title="Linkedin Tana Storani">https://www.linkedin.com/in/tanastorani/&nbsp;</a><br /><a href="mailto:tana@tanastorani.com" title="gmail Tana">tana@tanastorani.com</a><br /><a href="mailto:info@storanicareers.com">info@storanicareers.com</a></p> <p>&nbsp;??+353 86 792 3764 whatsapp</p> <p>@storanicareers&nbsp; - Instagram</p> <p>Youtube - Tana Storani&nbsp;<br /><a href="http://www.storanicareers.com" target="_blank" rel="noopener" title="Stoarani carreers site">www.storanicareers.com</a></p>',
           'Nesse episódio falamos com Tana Storani, sabendo um pouco mais sobre carreira internacional. Aqui você vai entender um pouco sobre a parte burocrática e o que você precisa saber antes sair se candidatando as vagas europeias.',
@@ -1169,8 +1257,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f8c0649b-dd70-4834-8343-aa13ae0281cfcarreira-internacional.jpg',
           '2021-11-08 06:00:00', '["carreira internacional"]', 'published', 85, 4, 3099, 1208, '2021-11-08 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-86-rest-versus-grpc-saiba-tudo-sobre-a-performance-do-grpc-e-http2', @episode_fixture_audio_url, 2,
           '#86 REST versus GRPC. Saiba tudo sobre a performance do GRPC e HTTP2',
           '<p>Neste programa abordamos sobre o servi&ccedil;o gRPC, &eacute; um framework&nbsp; criado pelo Google com objetivo de&nbsp; facilitar o processo de comunica&ccedil;&atilde;o entre sistemas, de uma forma extremamente r&aacute;pida.</p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <li aria-level="1">O que &eacute; gRPC?</li> <li aria-level="1">Para o que serve, de modo geral?</li> <li aria-level="1">Protocol Buffers (protobuf)</li> <li aria-level="1">API REST x gRPC e suas diferen&ccedil;as</li> <li aria-level="1">Principais vantagens do HTTP2</li> <li aria-level="1">Vantagem e desvantagens em utilizar gRPC</li> <li aria-level="1">Qual seria o cen&aacute;rio ideal para optar por gRPC e n&atilde;o REST?</li> </ul> <p><strong>&nbsp;Links &uacute;teis</strong></p> <ul> <li aria-level="1">Cupom de desconto Kamo Coffee <strong>CAFEDEBUG10 </strong>compre seu caf&eacute; no site abaixo</li> <li aria-level="1"><a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site Kamo Coffee"><strong>https://www.kamocoffee.com.br/</strong></a></li> <li aria-level="1"><a href="https://grpc.io/" target="_blank" rel="noopener" title="grpc">https://grpc.io/</a></li> <li aria-level="1"><a href="https://blog.lsantos.dev/guia-grpc-1/" target="_blank" rel="noopener" title="blog do Lucas Santos">https://blog.lsantos.dev/guia-grpc-1/</a></li> <li aria-level="1"><a href="https://medium.com/mobicareofficial/iniciando-com-grpc-c48d81774266" target="_blank" rel="noopener" title="medium  - artigo sobre grpc">https://medium.com/mobicareofficial/iniciando-com-grpc-c48d81774266</a></li> <li aria-level="1"><a href="https://gago.io/blog/grpc-no-asp-net-core-guia-introdutorio/" target="_blank" rel="noopener" title="blog gago.io - grpc com dotnet core">https://gago.io/blog/grpc-no-asp-net-core-guia-introdutorio/</a></li> <li aria-level="1"><a href="https://github.com/grpc/grpc-web" target="_blank" rel="noopener" title="gtihub grpc">https://github.com/grpc/grpc-web</a></li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora e host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868</a><br /><br />Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>Lucas Santos (Sr. Software Engineer na Klarna | Google Developer Expert | Docker Captain)<br />Site: <a href="https://info.lsantos.dev" target="_blank" rel="noopener" title="blog do Lucas Santos">https://info.lsantos.dev</a><br />Twitter: <a href="https://twitter.lsantos.dev" target="_blank" rel="noopener" title="twitter Lucas Santos">https://twitter.lsantos.dev</a><br />LinkedIn: <a href="https://linkedin.lsantos.dev" target="_blank" rel="noopener" title="Linkedin Lucas Santos">https://linkedin.lsantos.dev</a><br />Canal: <a href="https://youtube.lsantos.dev" target="_blank" rel="noopener" title="Canal Lucas Santos">https://youtube.lsantos.dev</a></p>',
           'Neste programa abordamos sobre o serviço gRPC, é um framework  criado pelo Google com objetivo de  facilitar o processo de comunicação entre sistemas, de uma forma extremamente rápida.',
@@ -1178,8 +1267,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/2574a8a5-97b3-431d-88de-84e82ff491b7grpc.jpg',
           '2021-11-22 06:00:00', '["ferramentas", "GRPC"]', 'published', 86, 1, 2796, 1233, '2021-11-22 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-87-construindo-bibliotecas-robustas-utilizando-clean-code-e-clean-architecture-com-python', @episode_fixture_audio_url, 2,
           '#87 Construindo bibliotecas robustas utilizando Clean Code e Clean Architecture com Python',
           '<p>Neste programa fizemos um bate papo com o Fabio Falavinha para olhar o Clean Code do c&oacute;digo Python. A id&eacute;ia de construir esses m&oacute;dulos como frameworks, usando conceito como Clean Code, Clean Architecture, ajuda demais a dar robustez e velocidade no desenvolvimento de aplica&ccedil;&otilde;es em Python.</p> <p></p> <p><strong>Assuntos abordados no tema</strong></p> <ul> <ul> <li aria-level="1">Python foco em scripts ou aplica&ccedil;&otilde;es escal&aacute;veis</li> <li aria-level="1">Django vs Flask</li> <li aria-level="1">Clean Code do c&oacute;digo do Python - podemos dizer que as vari&aacute;veis ser&atilde;o bem definidas</li> <ul> <li aria-level="2">Escopo? locals()? vars(__builtin__)? globals()</li> <li aria-level="2">Design fraco</li> </ul> <li aria-level="1">Constru&ccedil;&atilde;o de bibliotecas e frameworks - quando bem aplicado</li> <li aria-level="1">O que ainda falta para a comunidade&nbsp; Python construir bibliotecas com boas pr&aacute;ticas e um c&oacute;digo limpo?</li> <ul></ul> </ul> </ul> <ul> <li aria-level="2"><em>Refer&ecirc;ncia: Clean Code in Python - Develop maintainable and efficient code - Mariano Anaya - Packt</em></li> </ul> <p><strong>&nbsp;Links &uacute;teis</strong></p> <ul> <li aria-level="1">Cupom de desconto Kamo Coffee <strong>CAFEDEBUG10 </strong>compre seu caf&eacute; no site abaixo</li> <li aria-level="1"><a href="https://www.kamocoffee.com.br/" target="_blank" rel="noopener" title="site Kamo Coffee"><strong>https://www.kamocoffee.com.br/</strong></a></li> <li aria-level="1">Vaga MongoDB:&nbsp;</li> <ul> <li aria-level="2"><a href="https://www.mongodb.com/careers/jobs/2386459" target="_blank" rel="noopener" title="vagas MongoDb">https://www.mongodb.com/careers/jobs/2386459</a></li> </ul> <li aria-level="1">&nbsp;</li> </ul> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Programadora e host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a></p> <p><br />Weslley Fratini (Software Developer e co-host)<br />LinkedIn: <a href="https://www.linkedin.com/in/weslley-fratini/" target="_blank" rel="noopener" title="Linkedin Weslley Fratini">https://www.linkedin.com/in/weslley-fratini/</a></p> <p>F&aacute;bio Falavinha (Full Stack Engineer, GTM Operations at MongoDB)</p> <p>LinkedIn: <a href="https://www.linkedin.com/in/fabiofalavinha/" target="_blank" rel="noopener" title="Linkedin Fabio Falavinha">https://www.linkedin.com/in/fabiofalavinha/</a><br />Github: <a href="https://github.com/fabiofalavinha" target="_blank" rel="noopener" title="Github Favio Falavinha">https://github.com/fabiofalavinha</a></p> <p>Anuncie em nosso site: <a href="http://www.cafedebug.com.br/" target="_blank" rel="noopener" title="site Caf&eacute; Debug">http://www.cafedebug.com.br/</a><br />d&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas construtivas envie para: <a href="debugcafe@gmail.com">debugcafe@gmail.com</a></p>',
           'Neste programa fizemos um bate papo com o Fabio Falavinha para olhar o Clean Code do código Python. A idéia de construir esses módulos como frameworks, usando conceito como Clean Code, Clean Architecture, ajuda demais a dar robustez e velocidade no desenvolvimento de aplicações em Python.',
@@ -1187,8 +1277,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/2d8d446d-143a-45f2-b71d-0b8735609faaclean-code-python.jpg',
           '2021-12-06 06:00:00', '["arquiteture", "patterns", "clean code"]', 'published', 87, 1, 2764, 1311, '2021-12-06 06:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-88-formacao-tecnologica-o-que-esperar-de-uma-graduacao-ou-bootcamp-para-carreira-tech', @episode_fixture_audio_url, 2,
           '#88 Formação tecnológica - O que esperar de uma graduação ou bootcamp para carreira tech',
           '<p>Percebe-se que ainda h&aacute; muita discuss&atilde;o e d&uacute;vidas sobre qual caminho seguir. Seja ela uma gradua&ccedil;&atilde;o ou um bootcamp. De fato, ambas as escolhas te levam para o mesmo caminho, te tornar um desenvolvedor(a). Neste programa, fizemos&nbsp; um bate papo para entender melhor quais as propostas de uma gradua&ccedil;&atilde;o e o bootcamp e o que isso impacta na carreira de um dev. Falamos um pouco tamb&eacute;m do que esperar do dev do futuro e sua habildade em se comunicar.</p>
           <p>&nbsp;</p>
@@ -1224,8 +1315,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/formacao-tecnologica.jpg',
           '2020-04-18 21:15:00', '["carreira", "formação tecnológica"]', 'published', 88, 4, 2086, 1118, '2020-04-18 21:15:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-89-serverless', @episode_fixture_audio_url, 2,
           '#89 Serverless',
           '<p>Serverless &eacute; um modelo de desenvolvimento nativo em nuvem para cria&ccedil;&atilde;o e execu&ccedil;&atilde;o de aplica&ccedil;&otilde;es sem o gerenciamento de servidores.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1262,8 +1354,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/serverless.jpg',
           '2022-02-24 07:30:00', '["desenvolvimento de softwares", "conceitos"]', 'published', 89, 30, 2060, 1001, '2022-02-24 07:30:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-90-metodologia-agil-o-que-e-e-como-implementar', @episode_fixture_audio_url, 2,
           '#90 Metodologia Ágil - O que é e como implementar',
           '<p>Desenvolvimento &Aacute;gil de Software ou M&eacute;todo &aacute;gil &eacute; uma disciplina que estuda um conjunto de comportamentos, processos, pr&aacute;ticas e ferramentas utilizados para a cria&ccedil;&atilde;o de produtos e sua subsequente disponibiliza&ccedil;&atilde;o para os usu&aacute;rios finais.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1304,8 +1397,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/447f67ac-3367-492d-9024-b799efe5f29emetodos-ageis.jpg',
           '2020-02-07 05:30:01', '["Metodologia Ágil", "scrum"]', 'published', 90, 31, 2043, 874, '2020-02-07 05:30:01', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-91-progkids-a-importancia-do-ensino-da-programacao-para-criancas-e-jovens', @episode_fixture_audio_url, 2,
           '#91 ProgKids - A importância do ensino da programação para crianças e jovens',
           '<p>Conversamos neste programa com o Fred Beneti idealizador e fundador do projeto Prog Kids, que tem como objetivo ensinar crian&ccedil;as a programa&ccedil;&atilde;o, independente se um dia elas se tornar&atilde;o desenvolvedores ou n&atilde;o. Fred acredita na ideia que toda crian&ccedil;a precisa ter no&ccedil;&atilde;o de programa&ccedil;&atilde;o e l&oacute;gica.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1338,8 +1432,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fffb0bd7-b647-47a7-99d2-7e1994c1de93fred-beneti.jpg',
           '2020-02-27 07:30:01', '["entrevista"]', 'published', 91, 12, 100, 100, '2020-02-27 07:30:01', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-92-big-data-mudando-nossas-vidas-e-transformando-negocios-com-big-data-corp', @episode_fixture_audio_url, 2,
           '#92 Big Data mudando nossas vidas e transformando negócios com Big Data Corp',
           '<p>Neste programa conversamos sobre Big Data, que nada mais &eacute; an&aacute;lise e a interpreta&ccedil;&atilde;o de grandes volumes de dados. Ferramentas de Big Data ajudam empresas a criarem estrat&eacute;gia de marketing e com isso tomar decis&otilde;es inteligentes para oferecer melhores produtos e solu&ccedil;&otilde;es para seus clientes.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1370,8 +1465,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/50654b21-e3ba-45a0-8282-2284baceb5fcbig-data.jpg',
           '2017-10-07 06:38:40', '["big data", "tratamento de dados"]', 'published', 92, 3, 1970, 839, '2017-10-07 06:38:40', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-93-o-que-e-devsecops', @episode_fixture_audio_url, 2,
           '#93 O que é DevSecOps?',
           '<p>Fizemos um bate papo sobre DevSecOps, que significa desenvolvimento seguran&ccedil;a e opera&ccedil;&otilde;es. Ou seja, &eacute; pensar na seguran&ccedil;a da aplica&ccedil;&atilde;o e da infraestrutura desde o &iacute;nicio. Talvez seja um tema novo para voc&ecirc; ou n&atilde;o, equipes devem automatizar a seguran&ccedil;a para proteger seu ambiente e os dados.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1403,8 +1499,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/12ca67b1-5f3a-4276-a28e-b9682304739bdevsecops.jpg',
           '2022-03-23 08:50:00', '["devsecops", "devops", "cibersecurity"]', 'published', 93, 10, 1982, 833, '2022-03-23 08:50:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-94-voce-sabe-o-que-e-faas-e-baas', @episode_fixture_audio_url, 2,
           '#94 Você sabe o que é Faas e Baas?',
           '<p>Voc&ecirc; sabe o que &eacute; Faas e Baas? Trouxemos o S&eacute;rgio Gama em uma entrevista calorosa para entender melhor sobre esses termos na computa&ccedil;&atilde;o em nuvem. Quais as diferen&ccedil;as entre backend como servi&ccedil;o e fun&ccedil;&atilde;o como servi&ccedil;o? E entender sua real necessidade.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1433,8 +1530,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/77723519-14f5-4b88-9755-692b8a1362b7faasbaas.jpg',
           '2022-04-04 00:00:00', '["FAAS", "BAAS", "computação em nuvem"]', 'published', 94, 6, 2012, 906, '2022-04-04 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-95-entrevista-com-letticia-nicoli-ci-cd-mobile-engenharia-de-software-e-carreiras', @episode_fixture_audio_url, 2,
           '#95 Entrevista com Letticia Nicoli - CI/CD mobile, Engenharia de Software e carreiras',
           '<p>Entrevistamos a Letticia Nicoli que &eacute; Engenheira de Software no Nubank e Microsoft MVP e fizemos um bate papo sobre carreiras, os desafios do desenvolvimento mobile, engenharia de software e carreiras.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1470,8 +1568,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/leticia-nicoli40fb8dbb-baf8-4cb3-95f6-19eab0d2a38a.jpg',
           '2022-04-19 00:00:00', '["mobile", "CICD mobile"]', 'published', 95, 20, 1871, 797, '2022-04-19 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-96-como-funciona-o-machine-learning-na-astronomia', @episode_fixture_audio_url, 2,
           '#96 Como funciona o Machine Learning na Astronomia?',
           '<p>Neste programa conversamos sobre o Machine Learning na Astronomia. Conversamos com dois cientistas da computa&ccedil;&atilde;o Ahirton Lopes e Roberta Duarte, que nos explicou como isso funciona na pr&aacute;tica e a evolu&ccedil;&atilde;o das pesquisas.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1508,8 +1607,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/machine-learning-astronomia0433cc33-29ed-4890-83a0-de36bb493d88.jpg',
           '2022-05-02 00:00:00', '["machine learning", "astronomia"]', 'published', 96, 18, 1927, 739, '2022-05-02 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-97-diversidade-na-area-tech', @episode_fixture_audio_url, 2,
           '#97 Diversidade na área Tech',
           '<p>Chegou a hora de falarmos sobre diversidade na &aacute;rea da tecnologia da informa&ccedil;&atilde;o. Fizemos um programa para tratar sobre a import&acirc;ncia do tema, e discutir ideias que impactam o mundo em que vivemos. Como as empresas de tecnologia est&atilde;o adotando a diversidade e o que isso muda em nossas vidas.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1542,8 +1642,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/32cc22a6-56aa-4f69-9b99-ee3f6dc29bcfdiversidade.jpg',
           '2022-05-16 00:00:00', '["programas não técnico", "diversidade"]', 'published', 97, 22, 1807, 749, '2022-05-16 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-98-acessibilidade-os-desafios-e-o-dia-a-dia-de-um-desenvolvedor-cego', @episode_fixture_audio_url, 2,
           '#98 Acessibilidade - Os desafios e o dia a dia de um desenvolvedor cego',
           '<p>Fizemos um programa para entrevistar o dia a dia de um desenvolvedor de software com defici&ecirc;ncia visual. Quais as dificuldades, desafios e como hoje Alexandre Costa consegue ajudar outras pessoas que possui as mesmas dificuldades para engressar na &aacute;rea de tecnologia..</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1575,8 +1676,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/71475d0b-5185-46b6-ac7c-f157f715117facessibilidade.jpg',
           '2022-05-30 00:00:00', '["programas não técnico", "acessibilidade"]', 'published', 98, 22, 1895, 805, '2022-05-30 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-99-nodejs-stack-frameworks-e-aplicacoes-robustas', @episode_fixture_audio_url, 2,
           '#99 NodeJS: Stack, frameworks e aplicações robustas',
           '<p>Para saber um pouco mais sobre aplica&ccedil;&otilde;es escal&aacute;veis utilizando NodedJS, fizemos um bate papo com a Daniele Le&atilde;o.&nbsp; &Eacute; poss&iacute;vel criar aplica&ccedil;&otilde;es robustas em NodeJS? Quais os maiores desafios hoje em empresas adaptarem suas aplica&ccedil;&otilde;es com o NodeJs, bora entender um pouco?</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1608,8 +1710,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/nodejs.jpg',
           '2022-06-13 00:00:00', '["frameworks", "nodejs"]', 'published', 99, 13, 1963, 815, '2022-06-13 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-100-semana-qa-challenge-na-avenue', @episode_fixture_audio_url, 2,
           '#100 Semana QA Challenge  na Avenue',
           '<p>Fizemos um bate papo bem interessante. Diferente porque nosso programa foi focado mais para o time de qualidade. Gravamos com os representantes da Avenue, uma institui&ccedil;&atilde;o financeira que est&aacute; revolucionando a vida financeira dos brasileiros, democratizando o acesso ao mercado americano de investimentos, e o tema foi abordar a semana QA Challange.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1666,8 +1769,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/qa-challenge.jpg',
           '2022-06-27 00:00:00', '["tecnologia das empresas", "QA", "Avenue"]', 'published', 100, 24, 1538, 749, '2022-06-27 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-101-mobile-devops', @episode_fixture_audio_url, 2,
           '#101 Mobile DevOps',
           '<p>Neste programa falamos sobre Mobile DevOps, conversamos com a Letticia Nicoli e que nos explicou o processo de CICD nos app para mobile e como funciona o processo CICD de forma harm&ocirc;nica entre os times.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1702,8 +1806,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devops-mobile.jpg',
           '2022-07-04 00:00:00', '["mobile", "devops", "CICD"]', 'published', 101, 11, 1859, 801, '2022-07-04 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-102-devs-e-empreendedores-com-andre-baltieri', @episode_fixture_audio_url, 2,
           '#1 Devs e Empreendedores com André Baltieri',
           '<p><span style="font-weight: 400;">N&oacute;s come&ccedil;amos uma pequena s&eacute;rie sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu pr&oacute;prio neg&oacute;cio. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codando?</span></p>
           <p>&nbsp;</p>
@@ -1733,8 +1838,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-episodios-dev-empreendedor.jpg',
           '2022-07-11 00:00:00', '["devs e empreendedores", "André Baltieri"]', 'published', 102, 9, 1811, 766, '2022-07-11 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-103-o-trabalho-do-security-engineer-ataques-virus-e-certificacoes', @episode_fixture_audio_url, 2,
           '#102 O trabalho do Security Engineer - ataques, vírus e certificações',
           '<p>Voc&ecirc; sabe como &eacute; o trabalho de um Security Engineer? Fizemos uma entrevista com o Heitor Gouv&ecirc;a para entender melhor a &aacute;rea de seguran&ccedil;a, o trabalho e cases. Falamos sobre alguns cases de vazamento de dados, aplica&ccedil;&otilde;es seguras, ferramentas e &eacute;tica hacker e a diferen&ccedil;a entre o hacker e o cracker.</p>
           <p><strong><br />Assuntos abordados no tema</strong></p>
@@ -1770,8 +1876,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/cybersecurity.jpg',
           '2022-07-25 01:00:00', '["cybersecurity", "segurança da informação"]', 'published', 103, 7, 1880, 852, '2022-07-25 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-103-open-bank-e-open-finance', @episode_fixture_audio_url, 2,
           '#103 Open Bank e Open Finance',
           '<p>Nosso bate papo foi pra trazer o assunto sobre Open Bank, que significa Banco aberto, ou sistema banc&aacute;rio aberto ou partilhamento de dados banc&aacute;rios pessoais, &eacute; um termo da &aacute;rea de servi&ccedil;os financeiros, que &eacute; parte da tecnologia financeira, relativo a um conjunto de regras sobre o uso de compartilhamento de dados e informa&ccedil;&otilde;es financeiras entre institui&ccedil;&otilde;es, S&eacute;rio Gama pode nos explicar essa parte mais t&eacute;cnica.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1799,8 +1906,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/open-bank.jpg',
           '2022-08-01 00:00:00', '["open banking", "open finance"]', 'published', 103, 32, 1748, 866, '2022-08-01 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-105-vazamento-de-dados-ahirton-lopes', @episode_fixture_audio_url, 2,
           '#104 Vazamento de Dados - Ahirton Lopes',
           '<p>Neste programa conversamos com o Ahirton Lopes para falar sobre dados, mas n&atilde;o somente dados e sim o vazamento e a prote&ccedil;&atilde;o dos dados. Infelizmente, &eacute; muito comum vermos nos notici&aacute;rios mat&eacute;rias referente a vazamento de dados, por isso criamos esse programa pra dar mais &ecirc;nfase nos dados e como podemos nos proteger.&nbsp;</p>
           <p><strong><br />Assuntos abordados no tema</strong></p>
@@ -1838,8 +1946,9 @@ VALUES(
           '2022-08-15 00:00:00', '["vazamento de dados", "data leak"]', 'published', 105, 32, 1867, 827, '2022-08-15 00:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-106-projetos-open-source-italo-jose', @episode_fixture_audio_url, 2,
           '#105 Projetos Open Source - Italo José',
           '<p>Quando um projeto &eacute; open source, significa que qualquer pessoa pode ver, modificar e distribuir, ou seja, contribuir. E quando o projeto se torna open source ele ganha for&ccedil;a nas comunidades e pode resultar em projetos grandes onde toda comunidade contribui com um pouquinho. Mas, quais s&atilde;o os ganhos em se ter um projeto open source? &Eacute; nisso que discutimos vantagens e o que isso agrega a quem est&aacute; contribuindo.</p>
           <p><strong><br />Assuntos abordados no tema</strong></p>
@@ -1872,8 +1981,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/projetos-open-source.jpg',
           '2022-08-23 00:00:00', '["open source"]', 'published', 106, 21, 1979, 854, '2022-08-23 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-107-entrevista-com-rodrigo-branas', @episode_fixture_audio_url, 2,
           '#106 Entrevista com Rodrigo Branas',
           '<p>Entrevistamos o Rodrigo Branas, que &eacute; Arquiteto de Software, Professor e Criador de Conte&uacute;do em seu canal. Nosso papo trouxe um pouco sobre a trajet&oacute;ria do Rodrigo Branas e abordamos assuntos como carreiras e entrevistas de algumas refer&ecirc;ncias techs.</p>
           <p></p>
@@ -1908,8 +2018,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/rodrigo-branas.jpg',
           '2022-09-05 00:00:00', '["arquitetura de software", "clean architecture", "arquitetura hexagonal"]', 'published', 107, 1, 1933, 794, '2022-09-05 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-108-ecossistema-java-com-ana-neri', @episode_fixture_audio_url, 2,
           '#107 Ecossistema Java com Ana Neri',
           '<p>Fizemos um programa pra falar sobre a Linguagem de programa&ccedil;&atilde;o Java.E para explicar esse ecossistema, conversamos com a Ana Beatriz Neri e mostrar para os devs que Java est&aacute; mais vivo do que nunca.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1940,8 +2051,9 @@ VALUES(
           '2022-09-19 00:00:00', '["ecossistema java", "linguagem de programação"]', 'published', 108, 17, 1924, 830, '2022-09-19 00:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-109-inclusao-e-acessibilidade-como-e-o-trabalho-de-uma-qa-cega', @episode_fixture_audio_url, 2,
           '#108 - Inclusão e Acessibilidade - como é o trabalho de uma QA cega',
           '<p>H&aacute; alguns meses atr&aacute;s, fizemos um programa sobre Inclus&atilde;o e Acessibilidade e entrevistamos um desenvolvedor cego para entender melhor como era seu dia a dia como dev. E neste programa n&atilde;o foi diferente. Convidamos a Camila Garcia que &eacute; uma QA cega e contou pra gente suas dificuldades, ferramentas que utiliza e o que podemos fazer para melhorar ainda mais a acessibilidade, tanto para quem utiliza ou para quem desenvolve um software.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -1980,8 +2092,9 @@ VALUES(
           '2022-10-03 00:00:00', '["QE", "QA", "acessibilidade"]', 'published', 109, 25, 1660, 707, '2022-10-03 00:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-110-dados-esportivos-da-globo-com-a-dev-larissa-rodrigues', @episode_fixture_audio_url, 2,
           '#109 Dados Esportivos da Globo - Com a Dev Larissa Rodrigues',
           '<p>Conversamos com a Larissa Rodrigues pra entender um pouco mais sobre a stack, desafios e tecnologias utilizadas no time de Dados Esportivos da Globo, e compartilhou com a gente um pouco da sua experi&ecirc;ncia e seu dia a dia como desenvolvedora nesse time.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2011,8 +2124,9 @@ VALUES(
 
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-111-devs-e-empreendedores-com-alan-araujo', @episode_fixture_audio_url, 2,
           '#2 Devs e Empreendedores com Alan Araujo',
           '<p>N&oacute;s come&ccedil;amos uma pequena s&eacute;rie sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu pr&oacute;prio neg&oacute;cio. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codando?</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2045,8 +2159,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/d3737fc8-0088-4c90-9f6c-15af46edca66modelo-capa-episodios-dev-empreendedor-2.jpg',
           '2022-10-31 00:00:00', '["devs e empreendedores", "Alan Araújo"]', 'published', 111, 9, 1665, 727, '2022-10-31 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-112-processamento-de-linguagem-natural-cases-da-globo-leonardo-ribeiro', @episode_fixture_audio_url, 2,
           '#110 Processamento de Linguagem Natural cases da Globo - Leonardo Ribeiro',
           '<p>Os dados s&atilde;o um dos principais vetores para tomada de decis&otilde;es dentro de uma empresa, seja para otimizar processos, planejamento estrat&eacute;gicos, atrair clientes, melhorar perfil de consumo, etc e &eacute; com base nesse estudo, que convidamos Leonardo Ribeiro para explicar melhor esse assunto pra n&oacute;s, e como isso &eacute; utilizado no time Produ&ccedil;&atilde;o de Conte&uacute;do na Globo.</p>
           <p><strong><br />Assuntos abordados no tema</strong></p>
@@ -2077,8 +2192,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/cfb3b681-be4c-4a5c-bca2-e54d666590eemachine-learning.jpg',
           '2022-11-14 00:00:00', '["machine learning", "processamento de linguagem natural"]', 'published', 112, 18, 1759, 795, '2022-11-14 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-113-vida-de-dev-front-no-netflix-por-willian-martins', @episode_fixture_audio_url, 2,
           '#111 Vida de Dev Front no Netflix por Willian Martins',
           '<p>Convidamos o Willian Martins que &eacute; Desenvolvedor Frontend na Netflix e trouxe para n&oacute;s em uma conversa descontra&iacute;da como &eacute; o trabalho como dev na Netflix. A Netflix recentemente criou um time de engenharia no Brasil e esta pode ser uma oportunidade para voc&ecirc; que quer entrar em uma das grandes empresas de Entretenimento.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2109,8 +2225,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/b5d21d29-80d8-407e-8b1c-b198420ab872entrevista-willian-martins.jpg',
           '2022-11-28 00:00:00', '["carreira", "frontend", "William Martins", "Netflix"]', 'published', 113, 24, 1770, 771, '2022-11-28 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-113-live-streaming-da-globo-com-lais-lima', @episode_fixture_audio_url, 2,
           '#112 Live Streaming da Globo com Lais Lima',
           '<p>J&aacute; parou pra pensar como funciona e o que &eacute; Live Streaming da Globo? Entrevistamos nesse programa a Lais Lima, que compartilhou sobre a stack, linguagens de programa&ccedil;&atilde;o utilizada e ferramentas e como o time trabalha para entregar tanto conte&uacute;do de qualidade para sua casa.</p>
           <p><strong><br />Assuntos abordados no tema</strong></p>
@@ -2142,8 +2259,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fcdf134c-6b51-4a7e-a40a-d0265c770dc9live-streaming.jpg',
           '2022-12-16 00:00:00', '["streaming", "Globo", "Lais Lima"]', 'published', 113, 23, 1976, 728, '2022-12-16 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-115-devs-e-empreendedores-com-joao-carrilho', @episode_fixture_audio_url, 2,
           '#3 Devs e Empreendedores com João Carrilho',
           '<p>N&oacute;s come&ccedil;amos uma pequena s&eacute;rie sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu pr&oacute;prio neg&oacute;cio. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codando? Neste epis&oacute;dio, entrevistamos Jo&atilde;o Carrilho.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2176,8 +2294,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1d94da38-d3fb-4949-a01e-8adaa8047a69modelo-capa-episodios-dev-empreendedor-3.jpg',
           '2023-01-23 00:00:00', '["devs e empreendedores", "João Carrilho"]', 'published', 115, 9, 1607, 671, '2023-01-23 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-116-design-docs-e-rfc-syngenta-digital', @episode_fixture_audio_url, 2,
           '#113 Design Docs e RFC - Syngenta Digital',
           '<p>Neste programa fizemos um bate papo com o time da Syngenta Digital para tratar sobre o assunto Design Docs e RFCs. Design Docs s&atilde;o documentos feitos pelo time ou melhor especialmente pessoas desenvolvedoras cujo objetivo &eacute; tornar claro todo o processo de desenvolvimento de uma solu&ccedil;&atilde;o. Al&eacute;m disso, Syngenta compartilhou com n&oacute;s um pouco do seu trabalho no agroneg&oacute;cio.</p>
           <p><strong><br />Assuntos abordados no tema</strong></p>
@@ -2214,8 +2333,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/syngenta-digital-design-docs.jpg',
           '2023-02-14 00:00:00', '["Design Docs e RFC", "tecnologia das empresas", "Syngenta Digital"]', 'published', 116, 24, 1634, 699, '2023-02-14 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-117-dissecando-chatgpt-conhecendo-a-maravilha-da-ia', @episode_fixture_audio_url, 2,
           '#114 Dissecando ChatGpt - conhecendo a maravilha da IA',
           '<p>ChatGPT &eacute; uma excelente ferramenta e virou febre nos &uacute;ltimos meses, sendo assuntos ded podcast, palestras e at&eacute; mesmo de cria&ccedil;&atilde;o de muitos memes. Mas o ChatGPT n&atilde;o para por ai, a tend&ecirc;ncia que se espera &eacute; evoluir cada vez mais, e claro ter outros concorrentes.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2245,17 +2365,19 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/chatgpt.jpg',
           '2023-02-27 00:00:00', '["IA", "chatgpt"]', 'published', 117, 32, 6872, 734, '2023-02-27 00:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-118-desenvolvimento-seguro', @episode_fixture_audio_url, 2,
           '#115 Desenvolvimento Seguro',
           '<p>Nesse programa fizemos um bate papo para falar sobre desenvolvimento seguro, e alguns conceitos de seguran&ccedil;a tais como: Shift-left e SAMM, um pouco sobre vulnerabilidades e amea&ccedil;as. Como os desenvolvedores podem implementar um processo de desenvolvimento seguro?</p>',
           'Nesse programa fizemos um bate papo para falar sobre desenvolvimento seguro, e alguns conceitos de segurança tais como: Shift-left e SAMM, um pouco sobre vulnerabilidades e ameaças. Como os desenvolvedores podem implementar um processo de desenvolvimento seguro?. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codando?',
           'https://omny.fm/shows/cafe-de-bug/115-desenvolvimento-seguro',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/desenvolvimento-seguro.jpg',
-          '2023-03-13 07:10:00', '["desenvolvimento seguro", "cybersecurity"]', 7, 118, 1, 1572, 704, '2023-03-13 07:10:00', null);
+          '2023-03-13 07:10:00', '["desenvolvimento seguro", "cybersecurity"]', 'published', 118, 1, 1572, 704, '2023-03-13 07:10:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-119-pensar-cientificamente-o-trabalho-de-climatologia-com-karina-lima', @episode_fixture_audio_url, 2,
           '#1 Pensar Cientificamente -  O trabalho de Climatologia com Karina Lima',
           '<p>Pensar Cientificamente &eacute; mais uma s&eacute;rie do podcast Caf&eacute; Debug, que tem como objetivo trazer assuntos relacionados a Ci&ecirc;ncia. E para abrir nosso primeiro epis&oacute;dio, conversamos com a Karina Lima que explicou um pouco do seu trabalho sobre Climatologia.</p>',
           'Pensar Cientificamente é mais uma série do podcast Café Debug, que tem como objetivo trazer assuntos relacionados a Ciência. E para abrir nosso primeiro episódio, conversamos com a Karina Lima que explicou um pouco do seu trabalho sobre Climatologia.',
@@ -2263,8 +2385,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-ciencia.jpg',
           '2023-03-27 01:00:00', '["ciência", "climatologia"]', 'published', 119, 5, 1496, 703, '2023-03-27 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-121-mudanca-de-stack-e-o-mercado-de-trabalho-para-os-devs', @episode_fixture_audio_url, 2,
           '#116 Mudança de Stack e o mercado de trabalho para os Devs',
           '<p>Fizemos uma pesquisa recentemente para entender melhor sobre a mudan&ccedil;a de stack dos desenvolvedores, e saber um pouco mais qual a motiva&ccedil;&atilde;o para esta mudan&ccedil;a. Da nossa pesquisa, a penas 31 pessoas responderam, mas com isso ja nos gerou insumos para discutirmos aqui, sobre este assunto.</p>
           <p><strong><br />Assuntos abordados no tema</strong></p>
@@ -2295,8 +2418,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mudanca-stack.jpg',
           '2022-10-31 00:00:00', '["carreira", "mudança de stack", "linguagens de programação", "frameworks"]', 'published', 121, 32, 1577, 735, '2023-04-03 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-121-pensar-cientificamente-astroquimica', @episode_fixture_audio_url, 2,
           '#2 Pensar Cientificamente - Astroquímica',
           '<p>Pense Cientificamente &eacute; mais uma s&eacute;rie do podcast Caf&eacute; Debug que tem como objetivo trazer assuntos relacionados a Ci&ecirc;ncia. Hoje o nosso tema vamos entender o que &eacute; e como funciona o trabalho de uma cientista da Astroqu&iacute;mica.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2328,8 +2452,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-ciencia-2.jpg',
           '2023-04-16 01:00:00', '["ciência", "astroquímica"]', 'published', 121, 5, 1548, 755, '2023-04-16 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-122-linguagem-delphi-com-armando-neto', @episode_fixture_audio_url, 2,
           '#117 Linguagem Delphi - com Armando Neto',
           '<p>Neste programa vamos falar sobre a linguagem Delphi, que &eacute; uma linguagem de programa&ccedil;&atilde;o de alto n&iacute;vel orientado a objetos, desenvolvido por Embarcado Technologies. Entre as principais caracter&iacute;sticas da linguagem Delphi, podemos destacar sua f&aacute;cil integra&ccedil;&atilde;o com bancos de dados, a grande quantidade de componentes e bibliotecas dispon&iacute;veis entre outros.</p>',
           'Neste programa vamos falar sobre a linguagem Delphi, que é uma linguagem de programação de alto nível orientado a objetos, desenvolvido por Embarcado Technologies. Entre as principais características da linguagem Delphi, podemos destacar sua fácil integração com bancos de dados, a grande quantidade de componentes e bibliotecas disponíveis entre outros.',
@@ -2337,8 +2462,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/linguagem-delphi.jpg',
           '2023-04-24 01:00:00', '["linguagens de programação", "Delphi"]', 'published',122, 1, 1804, 869, '2023-04-24 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-123-pensar-cientificamente-fisica-computacional-com-julia-marcolan', @episode_fixture_audio_url, 2,
           '#3 Pensar Cientificamente - Física Computacional com Julia Marcolan',
           '<p>Pense Cientificamente &eacute; mais uma s&eacute;rie do podcast Caf&eacute; Debug que tem como objetivo trazer assuntos relacionados a Ci&ecirc;ncia. O tema de hoje &eacute; sobre F&iacute;sica Computacional. A f&iacute;sica computacional &eacute; uma &aacute;rea multidisciplinar que combina conhecimentos de f&iacute;sica, matem&aacute;tica e ci&ecirc;ncia da computa&ccedil;&atilde;o para criar modelos e simula&ccedil;&otilde;es de fen&ocirc;menos f&iacute;sicos complexo.</p>',
           'Pense Cientificamente é mais uma série do podcast Café Debug que tem como objetivo trazer assuntos relacionados a Ciência. O tema de hoje é sobre Física Computacional. A física computacional é uma área multidisciplinar que combina conhecimentos de física, matemática e ciência da computação para criar modelos e simulações de fenômenos físicos complexo.',
@@ -2346,8 +2472,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-ciencia-3.jpg',
           '2023-05-16 01:00:00', '["ciência", "computação quântica"]', 'published', 123, 5, 1534, 777, '2023-05-16 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-124-observabilidade-com-angelo-belchior-e-tiago-aguiar', @episode_fixture_audio_url, 2,
           '#118 Observabilidade com Angelo Belchior e Tiago Aguiar',
           '<p>Neste programa fizemos conversamos com Angelo Belchior e Tiago Aguiar sobre Observabilidade. Sabe a diferen&ccedil;a entre Observabilidade e Monitoramento? Quais ferramentas usar? Quais os ganhos que voc&ecirc; ter&aacute; na sua aplica&ccedil;&atilde;o? Ent&atilde;o, n&atilde;o deixe de ouvir este epis&oacute;dio.&nbsp;</p>',
           'Neste programa fizemos conversamos com Angelo Belchior e Tiago Aguiar sobre Observabilidade. Sabe a diferença entre Observabilidade e Monitoramento? Quais ferramentas usar? Quais os ganhos que você terá na sua aplicação? Então, não deixe de ouvir este episódio.',
@@ -2355,8 +2482,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/observabilidade.jpg',
           '2023-05-29 01:00:00', '["observabilidade", "monitoramento"]', 'published', 124, 32, 1448, 682, '2023-05-29 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-125-a-web-3-0-com-daniel-cukier', @episode_fixture_audio_url, 2,
           '#119  A Web 3.0  com Daniel  Cukier',
           '<p>Neste programa falamos sobre Web 3.0. A Web 3.0 &eacute; uma evolu&ccedil;&atilde;o da World Wide Web (Web) que busca transformar a maneira como interagimos, compartilhamos informa&ccedil;&otilde;es e realizamos transa&ccedil;&otilde;es na internet. Enquanto a Web 1.0 foi marcada pela cria&ccedil;&atilde;o de websites est&aacute;ticos e a Web 2.0 trouxe a colabora&ccedil;&atilde;o e intera&ccedil;&atilde;o dos usu&aacute;rios por meio de redes sociais, j&aacute; a web 3.0 busca adicionar camadas de descentraliza&ccedil;&atilde;o, seguran&ccedil;a e intelig&ecirc;ncia aos servi&ccedil;os online.</p>',
           'Neste programa falamos sobre Web 3.0. A Web 3.0 é uma evolução da World Wide Web (Web) que busca transformar a maneira como interagimos, compartilhamos informações e realizamos transações na internet. Enquanto a Web 1.0 foi marcada pela criação de websites estáticos e a Web 2.0 trouxe a colaboração e interação dos usuários por meio de redes sociais, já a web 3.0 busca adicionar camadas de descentralização, segurança e inteligência aos serviços online.',
@@ -2364,8 +2492,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/web3.0.jpg',
           '2023-06-12 01:00:00', '["web 3.0", "internet", "Daniel Cukier"]', 'published', 125, 32, 1456, 680, '2023-06-12 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-126-interview-with-oren-eini-ceo-of-ravendb', @episode_fixture_audio_url, 2,
           '#120 Interview with Oren Eini CEO of RavenDB',
           '<p>We had a conversation with Oren Eini CEO of RavenDB an open-source, document-oriented NoSQL database written in C# and with full ACID operations support.&nbsp;</p>',
           'In this program, Oren told us about his experience, life as CEO at RavenDB, and some of the purposes of RavenDB compared to other NoSQL databases on the market.',
@@ -2373,8 +2502,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ravendb-update.jpg',
           '2023-07-02 11:47:00', '["banco de dados", "RavenDB"]', 'published', 126, 3, 1413, 703, '2023-07-02 11:47:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-127-a-vida-de-um-gestor-de-tecnologia-em-dublin-rodrigo-mastini', @episode_fixture_audio_url, 2,
           '#121 A vida de um gestor de tecnologia em Dublin - Rodrigo Mastini',
           '<p>Neste programa vamos contar a experi&ecirc;ncia e como est&aacute; sendo a viv&ecirc;ncia de um profissional de TI que mora e trabalha em uma empresa da Europa. Rodrigo Mastini compartilhou com a gente como foi essa trajet&oacute;ria, desafios e claro, se voc&ecirc; tem interesse em sair do pa&iacute;s e se desafiar em uma empresa fora, aqui ter&aacute; bastante dicas.</p>',
           'Neste programa vamos contar a experiência e como está sendo a vivência de um profissional de TI que mora e trabalha em uma empresa da Europa. Rodrigo Mastini compartilhou com a gente como foi essa trajetória, desafios e claro, se você tem interesse em sair do país e se desafiar em uma empresa fora, aqui terá bastante dicas.',
@@ -2382,8 +2512,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/entrevista-rodrigo-mastini.jpg',
           '2023-07-17 01:00:00', '["carreira", "Rodrigo Mastini"]', 'published', 127, 4, 1316, 645, '2023-07-17 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-128-ravendb-part2-com-daniel-jesus', @episode_fixture_audio_url, 2,
           '#122 RavenDB part2 com Daniel Jesus',
           '<p>No epis&oacute;dio anterior, fizemos uma grava&ccedil;&atilde;o com o Oren Eini CEO e fundador do RavenDB e conversamos sobre carreira, como &eacute; seu trabalho no RavenDB e o que o RavenDB se diferencia de outros bancos de dados NoSQL.<br /><br /></p>',
           'No episódio anterior, fizemos uma gravação com o Oren Eini CEO e fundador do RavenDB e conversamos sobre carreira, como é seu trabalho no RavenDB e o que o RavenDB se diferencia de outros bancos de dados NoSQL.',
@@ -2391,8 +2522,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/certo.jpg',
           '2023-07-31 01:00:00', '["Banco de dados", "RavenDB"]', 'published', 128, 3, 1255, 670, '2023-07-31 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-129-dev-full-cycle-com-wesley-willians', @episode_fixture_audio_url, 2,
           '#123 Dev Full Cycle com Wesley Willians',
           '<p>No epis&oacute;dio falamos sobre a Dev Fullcycle. O termo "Desenvolvedor Full Cycle" ou "Dev Full Cycle" est&aacute; se tornando cada vez mais comum na ind&uacute;stria de desenvolvimento de software. Ele se refere a devs que tem a capacidade e habilidade de contribuir para v&aacute;rias fases do ciclo de vida de desenvolvimento de um software, desde a concep&ccedil;&atilde;o e desenvolvimento at&eacute; a implementa&ccedil;&atilde;o, teste, manuten&ccedil;&atilde;o e suporte.<br /><br /></p>',
           'No episódio falamos sobre a Dev Fullcycle. O termo "Desenvolvedor Full Cycle" ou "Dev Full Cycle" está se tornando cada vez mais comum na indústria de desenvolvimento de software. Ele se refere a devs que tem a capacidade e habilidade de contribuir para várias fases do ciclo de vida de desenvolvimento de um software, desde a concepção e desenvolvimento até a implementação, teste, manutenção e suporte.',
@@ -2400,8 +2532,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fullcycle.jpg',
           '2023-08-07 01:00:00', '["Dev Full Cycle", "CICD", "engenharia de software", "Wesley Willians"]', 'published', 129, 32, 1428, 656, '2023-08-07 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-130-real-digital-com-marcelo-queiroz', @episode_fixture_audio_url, 2,
           '#124 Real Digital com Marcelo Queiroz',
           '<p>Neste epis&oacute;dio falamos sobre Real Digital, como ele funciona seu impacto na economia brasileira e no cen&aacute;rio global de criptomoedas. Conversamos com Marcelo Queiroz para entender melhor sobre o assunto, se voc&ecirc; quer entende melhor esse universo fique com a gente</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2431,8 +2564,9 @@ VALUES(
           '2023-08-21 01:00:00', '["real digital", "Marcelo Queiroz"]', 'published', 130, 32, 1301, 670, '2023-08-21 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-131-carreira-em-seguranca-da-informacao-com-daniel-dalalana', @episode_fixture_audio_url, 2,
           '#125 Carreira em Segurança da Informação com Daniel Dalalana',
           '<p>A Seguran&ccedil;a da Informa&ccedil;&atilde;o &eacute; um campo especializado focado na prote&ccedil;&atilde;o de informa&ccedil;&otilde;es e sistemas de informa&ccedil;&atilde;o contra acessos n&atilde;o autorizados, divulga&ccedil;&atilde;o, altera&ccedil;&atilde;o ou destrui&ccedil;&atilde;o, seja por meios eletr&ocirc;nicos ou f&iacute;sicos.Conversamos com Daniel Dalalana que compartilhou com a gente seu conhecimento em seguran&ccedil;a da informa&ccedil;&atilde;o e qual o seu papel.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2466,8 +2600,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/seguranca-informacao.jpg',
           '2023-09-04 07:30:00', '["segurança da informação", "Daniel Dalalana"]', 'published', 131, 7, 1387, 630, '2023-09-04 07:30:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-132-o-que-sao-e-como-utilizar-os-prompts-do-gpt', @episode_fixture_audio_url, 2,
           '#126 O que são e como utilizar os Prompts do GPT',
           '<p>Uma discuss&atilde;o detalhada sobre como os prompts GPT funcionam, sua relev&acirc;ncia na intera&ccedil;&atilde;o homem-m&aacute;quina e as implica&ccedil;&otilde;es para o futuro da IA e linguagem natural, com a participa&ccedil;&atilde;o do Henrique Eduardo.<br /><br /></p>',
           'Uma discussão detalhada sobre como os prompts GPT funcionam, sua relevância na interação homem-máquina e as implicações para o futuro da IA e linguagem natural, com a participação do Henrique Eduardo.',
@@ -2475,8 +2610,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/prompts-gpt.jpg',
           '2023-09-18 01:00:00', '["prompts GPT", "Henrique Eduardo"]', 'published', 132, 30, 1364, 695, '2023-09-18 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-133-evolucao-na-carreira-dev-e-uso-consciente-das-ias-com-roberta-arcoverde-e-thamirys-gameiro', @episode_fixture_audio_url, 2,
           '#127 Evolução na Carreira Dev e uso consciente das IAs - com Roberta Arcoverde e Thamirys Gameiro',
           '<p>Esse &eacute; um dos temas filos&oacute;ficos que adoramos, aquele bate papo de bar que se prolonga por horas. Neste tema, a discuss&atilde;o foi longa sobre como as IAs est&atilde;o mudando a forma como aprendemos e trabalhamos com a programa&ccedil;&atilde;o direta, e a import&acirc;ncia do uso consciente delas. Como a nova gera&ccedil;&atilde;o de Desenvolvedores deveria utilizar de forma consciente o uso delas.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2512,8 +2648,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/aprendizado-evolucao-devs.jpg',
           '2023-09-25 06:30:00', '["carreira", "desenvolvedor de software"]', 'published', 133, 4, 2118, 664, '2023-09-25 06:30:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-134-cdn-e-arquitetura-distribuida', @episode_fixture_audio_url, 2,
           '#128 CDN e Arquitetura Distribuída',
           '<p>Neste programa trouxemos para voc&ecirc;s um pouco de conte&uacute;do sobre CDN (Content Delivery Network) e Arquitetura Distribu&iacute;da e como essas tecnologias est&atilde;o transformando o cen&aacute;rio digital, otimizando o desempenho e a entrega de conte&uacute;do na Web. E para explicar todo esse trabalho, contamos com a participa&ccedil;&atilde;o do Mauricio Abreu que trabalha como Software Specialist na Globo.</p>',
           'Neste programa trouxemos para vocês um pouco de conteúdo sobre CDN (Content Delivery Network) e Arquitetura Distribuída e como essas tecnologias estão transformando o cenário digital, otimizando o desempenho e a entrega de conteúdo na Web. E para explicar todo esse trabalho, contamos com a participação do Mauricio Abreu que trabalha como Software Specialist na Globo.',
@@ -2521,8 +2658,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/cdn.jpg',
           '2023-10-09 01:00:00', '["CDN", "Arquitetura Distribuída"]', 'published', 134, 32, 1331, 667, '2023-10-09 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-135-os-impactos-do-deep-fake-com-ahirton-lopes', @episode_fixture_audio_url, 2,
           '#129 Os impactos do Deep Fake com  Ahirton Lopes',
           '<p>Neste programa vamos falar sobre a aten&ccedil;&atilde;o que precisamos ter com as IAs e Deep Fake. &Eacute; preciso regulamentar o desenvolvimento das IA? Trouxemos o Ahirton Lopes para tratar desse assunto, ele melhor do que ningu&eacute;m para explicar o que s&atilde;o Deep Fake e quais cuidados necess&aacute;rios devemos ter.&nbsp;</p>',
           'Neste programa vamos falar sobre a atenção que precisamos ter com as IAs e Deep Fake. É preciso regulamentar o desenvolvimento das IA? Trouxemos o Ahirton Lopes para tratar desse assunto, ele melhor do que ninguém para explicar o que são Deep Fake e quais cuidados necessários devemos ter. ',
@@ -2530,8 +2668,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/deep-fake.jpg',
           '2023-10-16 01:00:00', '["machine learning", "deep fake", "Ahirton Lopes"]', 'published', 135, 18, 1449, 739, '2023-10-16 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-136-an-interview-with-dejan-milicic-ai-ml-model-with-ravendb-open-source-projects-and-hard-skills', @episode_fixture_audio_url, 2,
           '#130 An Interview with Dejan Milicic - AI/ML Model with RavenDB, Open-source projects and Hard Skills',
           '<p>We spoke with Dejan Milicic, a Software Craftsman at RavenDB. During our conversation, Dejan delved into essential practices every developer should adopt, his contributions to open-source projects, and insights on project architecture and managing complex tasks. We also discussed when it''s best to choose NoSQL databases for certain projects. This discussion was particularly insightful, highlighting the hard skills and primary areas of focus that Senior Software Engineers should prioritize.</p>',
           'We spoke with Dejan Milicic, a Software Craftsman at RavenDB. During our conversation, Dejan delved into essential practices every developer should adopt, his contributions to open-source projects, and insights on project architecture and managing complex tasks. We also discussed when it''s best to choose NoSQL databases for certain projects. This discussion was particularly insightful, highlighting the hard skills and primary areas of focus that Senior Software Engineers should prioritize.',
@@ -2539,8 +2678,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/interview-djan-milicic.jpg',
           '2023-10-30 01:00:00', '["banco de dados", "AI/ML RavenDB"]', 'published', 136, 3, 1307, 649, '2023-10-30 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-137-devrel-criacao-de-conteudo-e-carreira-tech-com-gabs-ferreira', @episode_fixture_audio_url, 2,
           '#131 DevRel,  Criação de Conteúdo e Carreira Tech com Gabs Ferreira',
           '<p>Neste programa entrevistamos o Gabriel Ferreira mais conhecido como Gabs. Ele &eacute; criador de conte&uacute;do e &eacute; dono do seu pr&oacute;prio podcast chamado Ol&aacute; Gabs. Gabs j&aacute; foi desenvolvedor de software e instrutor na Alura. Fizemos um bate papo sobre, carreira, programa&ccedil;&atilde;o, cria&ccedil;&atilde;o de conte&uacute;do e Dev Rel. Clique para escutar o epis&oacute;dio e compartilhe com seus amigos.</p>',
           'Neste programa entrevistamos o Gabriel Ferreira mais conhecido como Gabs. Ele é criador de conteúdo e é dono do seu próprio podcast chamado Olá Gabs. Gabs já foi desenvolvedor de software e instrutor na Alura. Fizemos um bate papo sobre, carreira, programação, criação de conteúdo e Dev Rel. Clique para escutar o episódio e compartilhe com seus amigos.',
@@ -2548,8 +2688,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/entrevsita-gabs.jpg',
           '2023-11-04 01:00:00', '["carreira", "Dev Rel", "Gabs Ferreira"]', 'published', 137, 4, 1267, 666, '2023-11-04 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-138-devs-e-empreendedores-com-igor-halfeld', @episode_fixture_audio_url, 2,
           '#4 Devs e Empreendedores com Igor Halfeld',
           '<p>Continuamos nossa s&eacute;rie explorando o universo de Desenvolvedores e Empreendedores e, desta vez, tivemos o prazer de conversar com&nbsp;Igor Luiz Halfeld. Ele nos revelou os bastidores do desenvolvimento da&nbsp;Ext. Contabilidade Online&nbsp;e destacou os passos cruciais para transformar uma ideia empreendedora em realidade. Igor tamb&eacute;m compartilhou insights valiosos que impulsionaram o in&iacute;cio de suas opera&ccedil;&otilde;es, abordando estrat&eacute;gias de marketing, a import&acirc;ncia de construir uma rede de apoio robusta e muito mais.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2581,8 +2722,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-episodios-dev-empreendedor-4.jpg',
           '2023-11-20 01:00:00', '["Dev empreendedores", "Igor Halfeld"]', 'published', 138, 9, 1314, 704, '2023-11-20 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-139-tecnologia-e-lideranca-de-software-na-nasa-a-ceo-da-minha-startup-ludmila-pontremolez', @episode_fixture_audio_url, 2,
           '#132 Tecnologia e Liderança: De Software na NASA à CEO da Minha Startup - Ludmila Pontremolez',
           '<p>Tivemos uma entrevista inspiradora com a Ludmila Pontremolez executiva e ex Software Engineer da NASA. Ludmila trouxe neste programa, como foi sua trajet&oacute;ria, seu trabalho os desafios enfrentandos na NASA.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2611,8 +2753,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/entrevista-ludmila.jpg',
           '2023-12-12 01:00:00', '["entrevista", "tecnlogia e liderança", "Ludmila Pontremolez"]', 'published', 139, 5, 1455, 594, '2023-12-12 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-140-devs-e-empreendedores-com-giulia-bordignon', @episode_fixture_audio_url, 2,
           '#5 Devs  e Empreendedores com Giulia Bordignon',
           '<p>N&oacute;s come&ccedil;amos uma pequena s&eacute;rie sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu pr&oacute;prio neg&oacute;cio. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codando? Neste epis&oacute;dio, entrevistamos a Giulia Bordignon.</p>',
           'Nós começamos uma pequena série sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu próprio negócio. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codando? Neste episódio, entrevistamos a Giulia Bordignon.',
@@ -2620,8 +2763,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-episodios-dev-empreendedor-5.jpg',
           '2024-01-08 01:00:00', '["devs e empreendedores", "Giulia Bordignon"]', 'published', 140, 9, 1274, 623, '2024-01-08 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-141-elevando-o-nivel-performance-e-escalabilidade-desvendadas-com-italo-jose', @episode_fixture_audio_url, 2,
           '#133 Elevando o Nível: Performance e Escalabilidade Desvendadas com Italo Jose',
           '<p>Neste epis&oacute;dio, trouxemos uma abordagem profunda sobre t&eacute;cnicas e pr&aacute;ticas para otimizar a performance da sua aplica&ccedil;&atilde;o Trouxemos o Italo Jose que trouxe um compilado de informa&ccedil;&otilde;es que vai ajudar a voc&ecirc; a pensar mais otimiza&ccedil;&atilde;o e performance nas suas aplica&ccedil;&otilde;es, al&eacute;m de alavancar seu n&iacute;vel t&eacute;cnico.</p>',
           'Neste episódio, trouxemos uma abordagem profunda sobre técnicas e práticas para otimizar a performance da sua aplicação Trouxemos o Italo Jose que trouxe um compilado de informações que vai ajudar a você a pensar mais otimização e performance nas suas aplicações, além de alavancar seu nível técnico.',
@@ -2629,8 +2773,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/high-performance.jpg',
           '2024-01-29 01:00:00', '["performance", "escalabilidade", "Italo Jose"]', 'published', 141, 32, 1311, 601, '2024-01-29 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-142-arquitetura-limpa-construindo-aplicacoes-do-jeito-certo', @episode_fixture_audio_url, 2,
           '#134 Arquitetura Limpa: Construindo Aplicações do Jeito Certo',
           '<p>Neste epis&oacute;dio, mergulhamos no universo das arquiteturas de software e boas pr&aacute;ticas de desenvolvimento, com um olhar especial para o .NET, mas abrangendo conceitos aplic&aacute;veis a qualquer linguagem POO. Angelo Belchior, Daniel Jesus e Tiago Aguiar se juntam a n&oacute;s nesta discuss&atilde;o enriquecedora, onde descomplicamos a Clean Architecture, arquiteturas em camadas, automa&ccedil;&atilde;o e seguran&ccedil;a, tornando estes conhecimentos acess&iacute;veis independentemente da stack que voc&ecirc; utiliza</p>',
           'Neste episódio, mergulhamos no universo das arquiteturas de software e boas práticas de desenvolvimento, com um olhar especial para o .NET, mas abrangendo conceitos aplicáveis a qualquer linguagem POO. Angelo Belchior, Daniel Jesus e Tiago Aguiar se juntam a nós nesta discussão enriquecedora, onde descomplicamos a Clean Architecture, arquiteturas em camadas, automação e segurança, tornando estes conhecimentos acessíveis independentemente da stack que você utiliza',
@@ -2638,8 +2783,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/arquitetura-padroes-projeto.jpg',
           '2024-02-12 01:00:00', '["arquitetura limpa", "Angelo Belchior", "Daniel Jesus", "Tiago Aguiar"]', 'published', 142, 1, 1400, 556, '2024-02-12 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-143-mudanca-de-stack-parte', @episode_fixture_audio_url, 2,
           '#135 Mudança de Stack Parte ||',
           '<p>Neste epis&oacute;dio, vamos dar continuidade &agrave; nossa discuss&atilde;o sobre Mudan&ccedil;a de Stack, na sua segunda parte. Para enriquecer ainda mais a nossa conversa com uma perspectiva diferente sobre a experi&ecirc;ncia de mudar de Stack, temos o prazer de receber novamente Ana Beatriz Neri que compartilhou conosco suas experi&ecirc;ncias pessoais, as dificuldades e o que vem agregando na sua vida profisisonal.</p>',
           'Neste episódio, vamos dar continuidade à nossa discussão sobre Mudança de Stack, na sua segunda parte, com Ana Neri.',
@@ -2647,8 +2793,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mudanca-stack-p2.jpg',
           '2024-02-26 01:00:00', '["carreira", "mudança de stack part II"]', 'published', 143, 4, 1367, 604, '2024-02-26 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-144-devs-e-empreendedores-com-christopher-ribeiro', @episode_fixture_audio_url, 2,
           '#6 Devs e Empreendedores com Christopher Ribeiro',
           '<p>&nbsp;N&oacute;s come&ccedil;amos uma pequena s&eacute;rie sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu pr&oacute;prio neg&oacute;cio. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codando? Neste epis&oacute;dio, entrevistamos o Christopher Ribeiro.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2677,8 +2824,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/dev-empreendedor.jpg',
           '2024-03-13 01:00:00', '["devs e empreendedores", "Christopher Ribeiro"]', 'published', 144, 9, 1163, 690, '2024-03-13 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-145-devops-automacao-cultura-responsabilidade-e-aplicacoes-complexas', @episode_fixture_audio_url, 2,
           '#136 DevOps - Automação, Cultura, Responsabilidade e Aplicações Complexas',
           '<p>Neste programa apresentamos o tema focado no papel crescente&nbsp; dos desenvolvedores em pr&aacute;ticas DevOps. E para falar desse tema quem trabalha com isso no dia a dia, esteve conosco o Amaury Borges.</p>',
           'Neste programa apresentamos o tema focado no papel crescente dos desenvolvedores em práticas DevOps. E para falar desse tema quem trabalha com isso no dia a dia, esteve conosco o Amaury Borges.',
@@ -2686,8 +2834,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devops.jpg',
           '2024-03-18 01:00:00', '["devops", "automação", "Amaury Borges"]', 'published', 145, 10, 1945, 683, '2024-03-18 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-146-conceitos-essenciais-que-voce-precisa-saber-sobre-arquitetura-orientada-a-eventos', @episode_fixture_audio_url, 2,
           '#137 Conceitos essenciais que você precisa saber sobre Arquitetura Orientada a Eventos',
           '<p>Neste programa apresentamos o tema sobre a import&acirc;ncia dos impactos da Arquitetura Orientada a Eventos ou (EDA) no desenvolvimento de softwware. Participou com a gente o Arthur Costa e Reginaldo Barros.</p>',
           'Neste programa apresentamos o tema sobre a importância dos impactos da Arquitetura Orientada a Eventos ou (EDA) no desenvolvimento de software. Participou com a gente o Arthur Costa e Reginaldo Barros.',
@@ -2695,8 +2844,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/arquitetura-eventos.jpg',
           '2024-04-01 01:00:00', '["arquitetura orientada a eventos", "Arthur Costa", "Reginaldo Barros"]', 'published', 146, 1, 1646, 638, '2024-04-01 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-147-building-resilient-systems-availability-scalability-and-devops-with-dejan-milicic', @episode_fixture_audio_url, 2,
           '#138 Building Resilient Systems: Availability, Scalability, and DevOps with Dejan Milicic',
           '<p>We had a conversation with Dejan Milicic, a Software Craftsman at RavenDB. We talked about Availability, Scalability, DevOps, Revolution, and some concepts of Software Architecture.</p>',
           'We had a conversation with Dejan Milicic, a Software Craftsman at RavenDB. We talked about Availability, Scalability, DevOps, Revolution, and some concepts of Software Architecture.',
@@ -2704,8 +2854,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/resilient-system.jpg',
           '2024-04-08 01:00:00', '["observability", "Building Resilient Systems"]', 'published', 147, 10, 2026, 600, '2024-04-08 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-148-devs-e-empreendedores-com-ariadne-alcantara', @episode_fixture_audio_url, 2,
           '#7 Devs e Empreendedores com Ariadne Alcântara',
           '<p>&nbsp;N&oacute;s come&ccedil;amos uma pequena s&eacute;rie sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu pr&oacute;prio neg&oacute;cio. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codificando? Neste epis&oacute;dio, entrevistamos a Ariadne Alc&acirc;ntara.</p>',
           'Nós começamos uma pequena série sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu próprio negócio. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codificando? Neste episódio, entrevistamos a Ariadne Alcântara.',
@@ -2713,8 +2864,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/dev-empreendedor-7.jpg',
           '2024-04-22 01:00:00', '["devs e empreendedores", "Ariadne Alcântara"]', 'published', 148, 9, 2203, 594, '2024-04-22 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-149-agilidade-ampliada-como-a-ia-esta-transformando-equipes-ageis', @episode_fixture_audio_url, 2,
           '#139 Agilidade Ampliada: Como a IA Está Transformando Equipes Ágeis',
           '<p>Neste programa vamos explorar novas dimens&otilde;es das metodologias &aacute;geis al&eacute;m do conhecimento b&aacute;sico do Scrum. Neste epis&oacute;dio participou com n&oacute;s o Vitor Cardoso e Ver&ocirc;nica Antunes e discutimos como as ferramentas de IAs est&atilde;o ajudando no processo e nos times &aacute;geis.</p>',
           'Neste programa vamos explorar novas dimensões das metodologias ágeis além do conhecimento básico do Scrum. Neste episódio participou com nós o Vitor Cardoso e Verônica Antunes e discutimos como as ferramentas de IAs estão ajudando no processo e nos times ágeis.',
@@ -2722,8 +2874,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/metodologia-agil-ia.jpg',
           '2024-04-29 01:00:00', '["metologia ágil", "scrum"]', 'published', 149, 32, 1397, 588, '2024-04-29 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-150-de-open-source-a-desenvolvedor-explorando-bun-vs-node-js-com-ciro-spaciari', @episode_fixture_audio_url, 2,
           '#140 De Open Source a Desenvolvedor: Explorando Bun vs. Node.js com Ciro Spaciari',
           '<p>Neste programa apresentamos conversamos com o Ciro Spaciari sobre o runtime Bun destacando sua contribui&ccedil;&atilde;o ao c&oacute;digo fonte de Bun e como isso levou a um convite para trabalhar na equipe do Bun.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2754,8 +2907,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/bun.jpg',
           '2024-05-06 07:00:00', '["frameworks", "bun", "nodejs"]', 'published', 150, 13, 1719, 560, '2024-05-06 07:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-151-trabalho-remoto-profissional-do-futuro-e-mercado-de-trabalho-com-rafael-miranda', @episode_fixture_audio_url, 2,
           '#141 Trabalho Remoto, Profissional do Futuro e Mercado de Trabalho Com Rafael Miranda',
           '<p>Neste epis&oacute;dio, abordamos um tema que tem estado em voga: o trabalho remoto. Com a participa&ccedil;&atilde;o de Rafael Miranda, Co-fundador e Diretor da Impulso, exploramos n&atilde;o apenas as transforma&ccedil;&otilde;es trazidas pelo trabalho remoto, mas tamb&eacute;m os desafios enfrentados pelos profissionais juniores na busca por oportunidades. Al&eacute;m disso, discutimos o que as empresas esperam dos profissionais do futuro.</p>',
           'Neste episódio, abordamos um tema que tem estado em voga: o trabalho remoto. Com a participação de Rafael Miranda, Co-fundador e Diretor da Impulso, exploramos não apenas as transformações trazidas pelo trabalho remoto, mas também os desafios enfrentados pelos profissionais juniores na busca por oportunidades. Além disso, discutimos o que as empresas esperam dos profissionais do futuro.',
@@ -2763,8 +2917,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/trabalho-remoto.jpg',
           '2024-05-27 01:00:00', '["temas não técnicos", "trabalho remoto"]', 'published', 151, 22, 1433, 573, '2024-05-27 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-152-devs-e-empreendedores-com-alexia-kattah', @episode_fixture_audio_url, 2,
           '#8 Devs e Empreendedores com Alexia Kattah',
           '<p>&nbsp;N&oacute;s come&ccedil;amos uma pequena s&eacute;rie sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu pr&oacute;prio neg&oacute;cio. Como gerenciam seu tempo? Como organizam suas empresas? Ainda da pra continuar codando? Neste epis&oacute;dio, entrevistamos a Alexia Kattah</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2801,8 +2956,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/dev-empreendedor-8.jpg',
           '2024-06-03 01:00:00', '["devs e empreendedores", "Alexia Kattah"]', 'published', 152, 9, 1324, 580, '2024-06-03 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-153-decolando-com-sua-startup-dicas-essenciais-para-crescimento-rapido', @episode_fixture_audio_url, 2,
           '#142 Decolando com sua Startup: Dicas Essenciais para Crescimento Rápido',
           '<p>Neste programa tivemos um bate papo com Carlos Perobelli para falar sobre Startups, primeiros e a import&acirc;ncia do Produto M&iacute;nimo Vi&aacute;vel (MVP). Esse programa visa fornecer insights valiosos tanto para empreendedores iniciantes quanto para investidores interessados no ecossistemas de startups.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2838,8 +2994,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/alavancando-startups.jpg',
           '2024-06-10 01:00:00', '["startups"]', 'published', 153, 14, 1924, 625, '2024-06-10 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-154-desenvolvedor-de-sucesso-crescendo-automatizando-e-aprendendo', @episode_fixture_audio_url, 2,
           '#143 Desenvolvedor de Sucesso: Crescendo, Automatizando e Aprendendo',
           '<p>Este epis&oacute;dio &eacute; essencial para voc&ecirc; que deseja avan&ccedil;ar na carreira de desenvolvimento de software. Tiago Aguiar esteve conosco onde discutimos pontos cruciais para o crescimento profissional e abordaremos erros comuns que podem ser evitados ao longo de sua trajet&oacute;ria. Prepare-se para receber dicas valiosas que impulsionar&atilde;o sua carreira como programador.</p>',
           'Este episódio é essencial para você que deseja avançar na carreira de desenvolvimento de software. Tiago Aguiar esteve conosco onde discutimos pontos cruciais para o crescimento profissional e abordaremos erros comuns que podem ser evitados ao longo de sua trajetória. Prepare-se para receber dicas valiosas que impulsionarão sua carreira como programador.',
@@ -2847,8 +3004,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/programadores-bkp.jpg',
           '2024-06-24 01:00:00', '["carreira", "desenvolvedor de software"]', 'published', 154, 4, 2071, 617, '2024-06-24 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-155-desvendando-os-ecossistemas-de-pagamentos-e-os-desafios-do-baas-com-danilo-assis', @episode_fixture_audio_url, 2,
           '#144 Desvendando os Ecossistemas de Pagamentos e os Desafios do BaaS com Danilo Assis',
           '<p>Neste programa, tivemos uma conversa com Danilo Assis para explorar mais a fundo o ecossistema de meios de pagamento e os desafios encontrados no Banking as a Service (BaaS).</p>',
           'Neste programa, tivemos uma conversa com Danilo Assis para explorar mais a fundo o ecossistema de meios de pagamento e os desafios encontrados no Banking as a Service (BaaS).',
@@ -2856,8 +3014,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ecossistemas-pagamento.jpg',
           '2024-07-08 01:00:00', '["ecossistemas de pagamento", "BaaS"]', 'published', 155, 32, 1352, 561, '2024-07-08 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-156-imensidao-de-dados-explorando-o-universo-do-big-data', @episode_fixture_audio_url, 2,
           '#145 Imensidão de Dados: Explorando o Universo do Big Data',
           '<p>Neste programa mergulhamos no mundo expansivo do Big Data com a participa&ccedil;&atilde;o do Brian Monteiro. Discutimos como o Big Data est&aacute; transformando ind&uacute;strias, impulsionando a inova&ccedil;&atilde;o e reformulando as estrat&eacute;gias empresariais em escala global. Este programa &eacute; projetado para oferecer insights profundos tanto para profissionais de tecnologia que buscam aprimorar suas habilidades, quanto l&iacute;deres empresariais.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2890,8 +3049,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/big-data.jpg',
           '2024-07-23 01:00:00', '["big data", "Brian Monteiro"]', 'published', 156, 3, 1218, 559, '2024-07-23 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-157-eficiencia-e-adaptabilidade-explorando-clojure-e-lsp-com-eric-dallo', @episode_fixture_audio_url, 2,
           '#146 Eficiência e Adaptabilidade: Explorando Clojure e LSP com Eric Dallo',
           '<p>Neste programa, exploramos as profundezas de Clojure e do Language Server Protocol (LSP) com a participa&ccedil;&atilde;o de Eric Dallo. Discutimos como essas tecnologias est&atilde;o redefinindo o desenvolvimento de software, tornando o processo mais eficiente e adapt&aacute;vel. Este epis&oacute;dio &eacute; destinado a desenvolvedores que desejam aprimorar suas habilidades t&eacute;cnicas e l&iacute;deres empresariais interessados em integrar solu&ccedil;&otilde;es avan&ccedil;adas em suas opera&ccedil;&otilde;es.empresariais.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2931,8 +3091,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/clojure.jpg',
           '2024-08-05 01:00:00', '["linguagem de programação", "Clojure", "LSP"]', 'published', 157, 17, 1358, 621, '2024-08-05 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-158-por-dentro-dos-ataques-hackers-analises-profundas-com-julio-fort', @episode_fixture_audio_url, 2,
           '#147 Por Dentro dos Ataques Hackers: Análises Profundas com Julio Fort',
           '<p>Neste programa, conversamos com o J&uacute;lio Fort que &eacute; co fundador da Blaze Information Security, e nesta pauta trouxemos assuntos sobre seguran&ccedil;a civern&eacute;tica, ataques hackers e como pensar como um hacker para melhor proteger suas aplica&ccedil;&otilde;es. Essa pauta aborda conceitos fundamentais, discuss&otilde;es t&eacute;cnicas e li&ccedil;&otilde;es pr&aacute;ticas. Como foram executados esses famosos ataques hackers?!</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -2967,8 +3128,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ataques-hackers.jpg',
           '2024-08-19 01:00:00', '["cybersecurity", "hackers"]', 'published', 158, 7, 1277, 612, '2024-08-19 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-159-inclusao-digital-na-pratica-o-impacto-transformador-do-campinho-digital', @episode_fixture_audio_url, 2,
           '#148 Inclusão Digital na Prática: O Impacto Transformador do Campinho Digital',
           '<p>Neste programa iremos apresentar um projeto bem bacana do Campinho Digital. A Campinho Digital &eacute; uma rede de centro de aprendizagem em neg&oacute;cios digitais orientada para a integra&ccedil;&atilde;o social. O objetivo &eacute; formar pessoas em situa&ccedil;&atilde;o de vulnerabilidade, sem custos, para que ingressem na economia digital.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3002,8 +3164,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/campinho-digital.jpg',
           '2024-09-02 01:00:00', '["programas não técnicos", "inclusão digital"]', 'published', 159, 22, 1014, 546, '2024-09-02 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-160-uma-breve-explicacao-sobre-time-series-database', @episode_fixture_audio_url, 2,
           '#149 Uma breve explicação sobre Time-Series Database?',
           '<p>Esse &eacute; a tradu&ccedil;&atilde;o do programa sobre Times-Series database que gravamos, caso queira conferir a vers&atilde;o original voc&ecirc; pode conferir no segundo link abaixo. Espero que gostem, o tema &eacute; bem interessante e aprendemos muito com o Ning Sun.</p>
           <p><strong>Assuntos discutidos</strong></p>
@@ -3041,8 +3204,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/timeseries-database-148.jpg',
           '2024-09-17 01:00:00', '["banco de dados", "Time-Series Database"]', 'published', 160, 3, 981, 670, '2024-09-17 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-161-explorando-a-criacao-de-jogos-de-storytelling-a-game-design', @episode_fixture_audio_url, 2,
           '#150 Explorando a Criação de Jogos: De Storytelling a Game Design',
           '<p>Neste programa vamos mergulhar no fascinante mundo de cria&ccedil;&atilde;o de jogos. Vamos explorar como as narrativas poderosas s&atilde;o tecidas no design de jogos e como os designers moldam experi&ecirc;ncias para os jogadores. Se voc&ecirc; gosta de jogos ou trabalha neste ramo, n&atilde;o deixe de ouvir esse programa. Este programa teve como parceira a <a class="app-aware-link " href="https://www.linkedin.com/company/kinghost/" target="_self" data-test-app-aware-link="">KingHost</a>, acesse a descri&ccedil;&atilde;o do programa para saber mais.</p>
           <p><strong>Assuntos abordados no tema&nbsp;</strong></p>
@@ -3077,8 +3241,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/storytelling-games.jpg',
           '2024-09-30 01:00:00', '["games", "storytelling", "game design"]', 'published', 161, 15, 1061, 594, '2024-09-30 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-162-ciberseguranca-em-acao-descubra-a-vanguarda-tecnologica-da-crowdstrike', @episode_fixture_audio_url, 2,
           '#151 Cibersegurança em Ação: Descubra a Vanguarda Tecnológica da CrowdStrike',
           '<p>Neste programa, vamos mergulhar no mundo da ciberseguran&ccedil;a com um foco especial na CrowdStrike, uma l&iacute;der inovadora no setor. Exploraremos como as tecnologias avan&ccedil;adas da empresa est&atilde;o definindo o campo da seguran&ccedil;a digital e como suas solu&ccedil;&otilde;es ajudam a proteger organiza&ccedil;&otilde;es em todo o mundo contra amea&ccedil;as cibern&eacute;ticas cada vez mais sofisticadas. Se voc&ecirc; tem interesse em tecnologia ou trabalha na &aacute;rea de seguran&ccedil;a cibern&eacute;tica, este epis&oacute;dio &eacute; imperd&iacute;vel. Este programa conta com o apoio da <a title="linkedin kindhost" href="https://www.linkedin.com/company/kinghost/" target="_blank">KingHost</a>.&nbsp;</p>
           <p><strong>Assuntos abordados no tema&nbsp;</strong></p>
@@ -3119,8 +3284,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/crowdstrike2.jpg',
           '2024-10-14 01:00:00', '["tecnologia das empresas", "crowdstrike"]', 'published', 162, 24, 1187, 573, '2024-10-14 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-163-aplicacoes-escalaveis-na-black-friday', @episode_fixture_audio_url, 2,
           '#152 Aplicações Escaláveis na Black Friday',
           '<p>Neste programa, conversamos sobre aplicações escaláveis durante o mês que tem o maior pico de acesso, que é o mês do Black Friday.&nbsp;</span><br><span style="background-color:transparent;color:#000000;font-family:Arial,sans-serif;font-size:11pt;">Discutimos sobre estratégias para melhorar a performance e escalar as aplicações sem aumentar tanto o custo de cloud. Este programa conta com o apoio da&nbsp;</span><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/company/kinghost/"><span style="background-color:transparent;color:#1155cc;font-family:Arial,sans-serif;font-size:11pt;"><u>KingHost</u></span></a><span style="background-color:transparent;color:#000000;font-family:Arial,sans-serif;font-size:11pt;">.&nbsp;</span></p>
           <p><span style="background-color:transparent;color:#000000;font-family:Arial,sans-serif;font-size:11pt;"><strong>Assuntos abordados no tema&nbsp;</strong></span></p>
@@ -3170,8 +3336,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/blackfriday.jpg',
           '2024-10-28 01:00:00', '["aplicações escaláveis", "ecommerce", "black friday", "Builders"]', 'published', 163, 32, 1156, 589, '2024-10-28 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-164-aplicacoes-legadas-discussao-sobre-refatoracao-como-estrategia-de-negocio', @episode_fixture_audio_url, 2,
           '#153 Aplicações Legadas: Discussão sobre Refatoração como Estratégia de Negócio',
           '<p dir="ltr">Neste programa aborgadamos o tema da importância de lidar com aplicações legadas e os impactos comerciais na da refatoração. Discutimos também sobre projetos legados, negócios e desafios. Este programa foi projetado para proporcionar uma discussão aprofundada e informativa sobre a refatoração e gestão de aplicações legadas.</p>
           <p dir="ltr"><strong>Assuntos abordados no tema</strong></p>
@@ -3232,8 +3399,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/aplicacoes-legadas.jpg',
           '2024-12-23 01:00:00', '["aplicações legadas", "refatoração"]', 'published', 164, 32, 1041, 520, '2024-12-23 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-165-os-desafios-das-arquiteturas-distribuidas', @episode_fixture_audio_url, 2,
           '#154 Os Desafios das Arquiteturas Distribuídas',
           '<p>Neste programa, abordaremos os desafios complexos e as nuances das arquiteturas distribuídas. Discutiremos como essas estruturas influenciam a escalabilidade, performance e a gestão de dados em ambientes de TI modernos. Este episódio foi criado para oferecer uma visão detalhada e insights valiosos sobre como otimizar e enfrentar os obstáculos comuns em sistemas distribuídos.</p>
           <p>Assuntos abordados no tema</p>
@@ -3270,8 +3438,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/arquitetura-distribuida.jpg',
           '2025-01-13 01:00:00', '["arquitetura distribuída", "sistemas distribuídos"]', 'published', 165, 1, 952, 529, '2025-01-13 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-166-iot-e-o-futuro-digital-tracando-o-caminho-para-2025', @episode_fixture_audio_url, 2,
           '#155 IoT e o Futuro Digital: Traçando o Caminho para 2025',
           '<p><!-- x-tinymce/html --></p>
           <p>&nbsp;</p>
@@ -3312,8 +3481,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/iot-ia.jpg',
           '2025-02-03 01:00:00', '["iot"]', 'published', 166, 16, 831, 478, '2025-02-03 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-167-deepseek-e-a-guerra-das-ias-especialistas-revelam-o-futuro-da-inteligencia-artificial', @episode_fixture_audio_url, 2,
           '#156 DeepSeek e a Guerra das IAs: Especialistas Revelam o Futuro da Inteligência Artificial',
           '<p class="demoTitle"><!-- x-tinymce/html --></p>
           <p>Neste programa conversamos com o Victor Hugo e o Ahirton Lopes, dois especialistas em Intelig&ecirc;ncia Artificial e aprendizado de m&aacute;quina. Discutimos sobre a o modelo da DeepSeek e a&nbsp; intensa competi&ccedil;&atilde;o entre gigantes da tecnologia na corrida pela em IA, revelando como essa disputa moldando o futuro digital. Conversamos sobre a expans&atilde;o e o tratamento dos dados gerados por esses modelos.</p>
@@ -3352,8 +3522,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/deepseek.jpg',
           '2025-02-10 01:00:00', '["deepseek", "IA", "Victor Hugo", "Ahirton Lopes"]', 'published', 167, 28, 803, 500, '2025-02-10 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-168-consultoria-sap-uma-carreira-transformadora-no-mundo-tech', @episode_fixture_audio_url, 2,
           '#157 Consultoria SAP: Uma Carreira Transformadora no Mundo Tech',
           '<p class="demoTitle">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
           <p>Neste programa, conversamos com a Julia Moesch e Camila Hegler que tirou as nossas d&uacute;vidas sobre a carreira de um consultor SAP. SAP (System Applications and Products) &eacute; uma empresa alem&atilde; criadora de software de gest&atilde;o de empresas. Ao longo de quatro d&eacute;cadas, a SAP evoluiu de uma empresa pequena e regional para uam organiza&ccedil;&atilde;o de alcance mundial.</p>
@@ -3390,8 +3561,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-episodioss-bkp.jpg',
           '2025-02-25 01:00:00', '["carreira", "consultoria SAP"]', 'published', 168, 4, 787, 491, '2025-02-25 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-169-e-preciso-ser-um-phd-para-trabalhar-com-machine-learning-tudo-sobre-ml-ia-e-deep-learning', @episode_fixture_audio_url, 2,
           '#158 É Preciso Ser um PhD para Trabalhar com Machine Learning? Tudo sobre ML, IA e Deep Learning',
           '<p class="demoTitle"><!-- x-tinymce/html --></p>
           <p>Neste epis&oacute;dio, tivemos o prazer de conversar com Ahirton Lopes e Felipe Teodoro, dois especialistas em machine learning. Durante nossa discuss&atilde;o, exploramos a import&acirc;ncia do aprendizado de m&aacute;quina e sas diferen&ccedil;as essenciais aos modelos machine learning ML e intelig&ecirc;ncia artificial IA. Mas ser&aacute; que &eacute; preciso ser ser um PhD para trabalhar com machine learning?&nbsp;</p>
@@ -3428,8 +3600,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/machine-learning.jpg',
           '2025-03-03 01:00:00', '["machine learning", "Ahirton Lopes", "Felipe Teodoro"]', 'published', 169, 18, 1070, 476, '2025-03-03 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-170-devs-e-empreendedores-com-italo-oliveira', @episode_fixture_audio_url, 2,
           '#9 Devs e Empreendedores com Italo Oliveira',
           '<p>Neste programa, conversamos com o Italo Oliveira que contou sua experi&ecirc;ncia em tirar seu projeto do papel e transformar em neg&oacute;cio. Compartilhou os desafios aprendidos, a import&acirc;ncia de n&atilde;o escalar o neg&oacute;cio de in&iacute;cio&nbsp; e as li&ccedil;&otilde;es aprendidas com os usu&aacute;rios da plataforma.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3461,8 +3634,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devempreendedor9.jpg',
           '2025-03-17 01:00:00', '["devs e empreendedores", "Italo Oliveira"]', 'published', 170, 9, 772, 468, '2025-03-17 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-171-do-brasil-para-o-mundo-como-a-vanhack-conecta-devs-a-vagas-globais', @episode_fixture_audio_url, 2,
           '#160 Do Brasil para o Mundo: Como a VanHack Conecta Devs a Vagas Globais',
           '<p>Neste programa fizemos um &oacute;timo bate papo com Ilya Brotzky para falar sobre a Van Hack. A Van Hack &eacute; uma plataforma que qualifica e profissionais da &aacute;rea de tecnologia para serem contratados por empresas de tecnologia no Canada, Estados Unidos e pa&iacute;ses europeus. Ficou interessado? Ent&atilde;o escuta esse programa at&eacute; o final e deixe seu coment&aacute;rio.</p>
           <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br /><strong>Assuntos abordados no tema</strong></p>
@@ -3493,8 +3667,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/vanchack.jpg',
           '2025-04-14 01:00:00', '["carreira", "Van Hack"]', 'published', 171, 4, 731, 440, '2025-04-14 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-172-tudo-sobre-sistemas-embarcados-aplicacoes-carreira-e-futuro', @episode_fixture_audio_url, 2,
           '#161 Tudo Sobre Sistemas Embarcados: Aplicações, Carreira e Futuro',
           '<p>J&aacute; parou para pensar que os Sistemas Embarcados est&atilde;o presentes em praticamente tudo ao nosso redor? Desde o seu smartphone at&eacute; a sua geladeira, passando por carros, avi&otilde;es e dispositivos m&eacute;dicos, esses sistemas s&atilde;o a base da tecnologia moderna. Neste programa, conversamos com Gleisson Bezerra, especialista em IO, Machine Learning e Sistemas Embarcados que explicou tudo pra n&oacute;s.&nbsp; &nbsp; &nbsp; &nbsp;</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3531,8 +3706,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/sistemas-embarcados.jpg',
           '2025-04-28 01:00:00', '["iot","sistemas embarcados", "Gleisson Bezerra"]', 'published', 172, 16, 626, 437, '2025-04-28 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-173-tendencia-do-mercado-tech-em-2025-o-que-mudou-e-como-se-preparar', @episode_fixture_audio_url, 2,
           '#162 Tendência do Mercado Tech em 2025:  O que Mudou e Como se Preparar',
           '<p>O que mudou do mercado de desenvolvimento nos &uacute;ltimos 2 anos?&nbsp;Convidei Tiago Aguiar para discutir esse assunto. Fizemos um balan&ccedil;o sobre alguns pontos importantes a ser considerado na carreira de desenvolvimento de software, e como desenvolvedores podem se capacitar com tanta mudan&ccedil;a e tend&ecirc;ncia em IAs.&nbsp; &nbsp;</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3572,8 +3748,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mercado-tecnologia.jpg',
           '2025-05-12 01:00:00', '["carreira", "mercado de tecnologia"]', 'published', 173, 4, 671, 388, '2025-05-12 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-174-democratizacao-dos-pagamentos-em-tempos-de-alta-conectividade', @episode_fixture_audio_url, 2,
           '#159 Democratização dos Pagamentos em Tempos de Alta Conectividade',
           '<p>Neste episódio, mergulhamos no mundo das soluções de pagamento e multiconectividade, explorando as inovações tecnológicas que estão reformulando o setor financeiro. Conversamos com especialista Ruy Alves que compartilhou suas experiências sobre a implementação de sistemas avançados de pagamento e os desafios enfrentados na integração dessas tecnologias em diversas plataformas. </p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3602,8 +3779,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fe354985-80a2-43e2-a0ce-59b44a8cf49fcafedebug.jpg',
           '2025-04-07 01:00:00', '["pagamentos", "conectividade", "tecnologias"]', 'published', 174, 32, 0, 0, '2025-04-07 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-175-visao-dos-ctos-sobre-o-futuro-dos-devs-no-mercado-de-trabalho', @episode_fixture_audio_url, 2,
           '#163 Visão dos CTOs Sobre o Futuro dos Devs no Mercado De Trabalho',
           '<p>Neste programa, convidamos a Ludmila Pontremolez CTO e Cofundadora da Zippi, para entender como ela enxerga as transforma&ccedil;&otilde;es recentes no mercado de desenvolvimento de software. A conversa traz uma vis&atilde;o estrat&eacute;gica sobre contrata&ccedil;&atilde;o, capacita&ccedil;&atilde;o, impacto da IA nas equipes t&eacute;cnicas, mudan&ccedil;as nos modelos de trabalho e o que realmente import&acirc;ncia na hora de formar e reter bons talentos.&nbsp; &nbsp; &nbsp;</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3641,8 +3819,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mercado-tech-visao-cto.jpg',
           '2025-05-19 01:00:00', '["carreira", "mercado de trabalho", "tecnologia"]', 'published', 175, 4, 597, 441, '2025-05-19 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-176-soft-skills-para-devs-o-diferencial-que-nenhum-codigo-ensina', @episode_fixture_audio_url, 2,
           '#164 Soft Skills para Devs: O Diferencial que Nenhum Código Ensina',
           '<p>Neste epis&oacute;dio, conversamos sobre a import&acirc;ncia das soft skills na carreira de quem desenvolve software. Apesar do foco t&eacute;cnico ser essencial, cada vez mais empresas valorizam profissionais que sabem se comunicar bem, trabalhar em equipe, lidar com feedbacks e resolver problemas de forma colaborativa. Com a presen&ccedil;a do Tiago Aguiar.&nbsp; &nbsp; &nbsp;&nbsp;</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3677,8 +3856,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devs-softskill.jpg',
           '2025-05-26 01:00:00', '["carreira", "soft skills", "desenvolvimento de software"]', 'published', 176, 4, 621, 377, '2025-05-26 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-177-devs-empreendedores-com-franco-lamping', @episode_fixture_audio_url, 2,
           '#10 Devs Empreendedores com Franco Lamping',
           '<p>N&oacute;s come&ccedil;amos uma pequena s&eacute;rie sobre Devs e Empreendedores, vamos entrevistar desenvolvedores que ainda programam e tem seu pr&oacute;prio neg&oacute;cio. Como gerenciam seu tempo? Como organizam suas empresas? Neste programa entrevistamos o Franco Lamping que compartilhou sua experi&ecirc;ncia com n&oacute;s.</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3711,8 +3891,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devs-empreendedor10.jpg',
           '2025-06-02 01:00:00', '["devs e empreendedores", "Franco Lamping"]', 'published', 177, 9, 621, 432, '2025-06-02 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-178-contratos-em-tech-entendendo-clt-e-pj-sem-vies', @episode_fixture_audio_url, 2,
           '#165 Contratos em Tech: Entendendo CLT e PJ Sem Viés',
           '<p>Neste epis&oacute;dio, conversamos sobre as diferen&ccedil;as entre ser contratado como CLT e como PJ no mercado de tecnologia. Discutimos os impactos na vida de Devs, QAs, DevOps e at&eacute; gerentes de tecnologia, abordando pontos como carga tribut&aacute;ria, seguran&ccedil;a jur&iacute;dica, oportunidades no exterior, planejamento financeiro e muito mais.&nbsp; &nbsp; &nbsp; &nbsp;</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3744,8 +3925,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/contrato-pjclt.jpg',
           '2025-06-16 01:00:00', '["contratação", "PJ", "CLT"]', 'published', 178, 32, 562, 382, '2025-06-16 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-179-mongodb-como-backend-para-ai-agents-atlas-vector-search-e-analises-do-banco', @episode_fixture_audio_url, 2,
           '#166 MongoDB como Backend para AI Agents: Atlas Vector Search e Análises do Banco',
           '<p>Neste epis&oacute;dio, exploramos o MongoDB al&eacute;m do b&aacute;sico, focando nas tend&ecirc;ncias e pr&aacute;ticas avan&ccedil;adas que est&atilde;o moldando o futuro dos bancos de dados NoSQL. Conversamos com Jhonathan Soares sobre como usar MongoDB como sistema de cache, os desafios do Teorema de CAP em ambientes distribu&iacute;dos, e as novas possibilidades de integra&ccedil;&atilde;o com intelig&ecirc;ncia artificial atrav&eacute;s de dados vetoriais e o protocolo MCP. Conhe&ccedil;a o AI Agent do Mongodb.&nbsp;</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3787,8 +3969,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mongodb-ia-agent.jpg',
           '2025-06-30 01:00:00', '["banco de dados", "MongoDB", "agents"]', 'published', 179, 3, 547, 369, '2025-06-30 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-180-threads-paralelismo-e-so-na-pratica-para-devs', @episode_fixture_audio_url, 2,
           '#167 Threads, Paralelismo e SO na Prática para Devs',
           '<p>Neste epis&oacute;dio t&eacute;cnico, mergulhamos nos conceitos fundamentais de Sistema Operacional que todo desenvolvedor deveria dominar. Com insights pr&aacute;ticos e exemplos reais, discutimos sobre threads, paralelismo e alguns conceitos importantes para voc&ecirc; que &eacute; desenvolvedor(a) sobre S.O. e o que isso impacta no desenvolvimento de sistemas. Tivemos a participa&ccedil;&atilde;o do Vinicios Cararine.&nbsp;&nbsp;</p>
           <p><strong>Assuntos abordados no tema</strong></p>
@@ -3826,8 +4009,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/sistemas-operacionais.jpg',
           '2025-07-14 01:00:00', '["sistemas operacionais", "threads", "paralelismo", "Vinicios Cararine"]', 'published', 180, 32, 597, 383, '2025-07-14 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-181-comunidade-intersystems-com-rochael-ribeiro', @episode_fixture_audio_url, 2,
           '#168 Comunidade InterSystems com Rochael Ribeiro',
           '<p>Neste epis&oacute;dio, conversamos com Rochael Ribeiro, Gerente de Pr&eacute;-Vendas da InterSystems Brasil, sobre o ecossistema da Comunidade InterSystems para desenvolvedores. Uma conversa rica em insights sobre tecnologia, colabora&ccedil;&atilde;o e o papel das comunidades t&eacute;cnicas no crescimento profissional.<br /><br /></p>
           <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -3864,8 +4048,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/intersystems.jpg',
           '2025-07-28 01:00:00', '["tecnologia das empresas", "comunidade intersystems", "Rochael Ribeiro"]', 'published', 181, 24, 1301, 670, '2025-07-28 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-182-apis-arquitetura-de-solucoes-e-protocolos-mcp-e-a2a', @episode_fixture_audio_url, 2,
           '#169 APIs, Arquitetura de Soluções e Protocolos MCP e A2A',
           '<p>Neste epis&oacute;dio, conversamos com Fl&aacute;vio Lopes sobre protocolos MCP e A2A, a evolu&ccedil;&atilde;o das APIs no cen&aacute;rio corporativo e como a Arquitetura de Solu&ccedil;&otilde;es se adapta &agrave;s demandas modernas de integra&ccedil;&atilde;o entre sistemas.</p>
           <p><strong>🧩&nbsp;</strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -3907,8 +4092,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/protocolos-mcp-a2a.jpg',
           '2025-08-11 01:00:00', '["arquitetura de soluções", "API", "MCP", "A2A"]', 'published', 182, 1, 607, 363, '2025-08-11 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-183-entre-vibe-coding-e-dependencia-a-linha-tenue-do-uso-da-ia', @episode_fixture_audio_url, 2,
           '#170 Entre Vibe Coding e Dependência: A linha tênue do uso da IA',
           '<p>Neste epis&oacute;dio, recebemos Reginaldo Barros e Tiago Aguiar, para discutir como a intelig&ecirc;ncia artificial est&aacute; transformando a forma como desenvolvedores aprendem e evoluem na carreira.Partimos da ideia de vibe coding e dos artigos The Junior Developer Extinction e Senior project legacy para refletir sobre quest&otilde;es importantes: at&eacute; que ponto a IA pode acelerar o aprendizado de um j&uacute;nior e em que momento ela pode atrapalhar? <br /><br /></p>
           <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -3950,8 +4136,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/vibe-coding.jpg',
           '2025-08-25 01:00:00', '["IA", "vibe coding", "Reginaldo Barros", "Tiago Aguiar"]', 'published', 183, 28, 527, 321, '2025-08-25 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-184-tudo-sobre-a-rinha-backend-com-francisco-zanfranceschi', @episode_fixture_audio_url, 2,
           '#171 Tudo Sobre a Rinha Backend com Francisco Zanfranceschi',
           '<p>Neste epis&oacute;dio, recebemos Francisco Zanfranceschi, para compartilhar com a gente como &eacute; organizar essa competi&ccedil;&atilde;o da Rinha Backend. Uma competi&ccedil;&atilde;o divertida que movimentou a comunidade t&eacute;cnica com intuito de compartilhar o conhecimento e descontrair um pouco.<br /><br /></p>
           <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -3989,8 +4176,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/rinha-backend.jpg',
           '2025-09-08 01:00:00', '["projetos", "rinha backend", "", "Francisco Zanfranceschi"]', 'published', 184, 29, 536, 326, '2023-08-21 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-185-bug-do-milenio-com-rochael-ribeiro', @episode_fixture_audio_url, 2,
           '#172 Bug do Milênio com Rochael Ribeiro',
           '<p>Neste epis&oacute;dio, conversamos com Rochael Ribeiro, Gerente de Pr&eacute;-Vendas da InterSystems Brasil, especialista em tecnologia, sobre o famoso Bug do Mil&ecirc;nio (Y2K). Uma conversa fascinante que percorre desde os desafios da virada do s&eacute;culo at&eacute; as li&ccedil;&otilde;es que essa experi&ecirc;ncia deixou para a engenharia de software e a gest&atilde;o de riscos.</p>
           <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4035,8 +4223,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/bug-do-milenio.jpg',
           '2025-09-15 01:00:00', '["internet", "bug do milênio", "Y2K", "Rochael Ribeiro"]', 'published', 185, 32, 530, 352, '2025-09-15 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-186-carreira-dev-alem-do-codigo', @episode_fixture_audio_url, 2,
           '#173 Carreira Dev Além Do Código',
           '<p>Neste epis&oacute;dio, recebemos Vin&iacute;cius Cararine para discutir alguns t&oacute;picos relacionados ao livro (Carreira Dev: H&aacute;bitos para evoluir na carreira de desenvolvimento de software al&eacute;m do c&oacute;digo). Assuntos relevantes que far&aacute; voc&ecirc; a repensar em estrat&eacute;gias para evoluir na carreira, tais como: habilidades soft skills, contribui&ccedil;&atilde;o com comunidade t&eacute;cnica e como abstrair o melhor dela, projetos desafiadores e muito mais<br /><br /></p>
           <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4072,8 +4261,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/carreira-dev.jpg',
           '2025-09-29 01:00:00', '["carreira"]', 'published', 186, 4, 486, 289, '2025-09-29 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-187-como-publicar-seu-primeiro-livro-tech', @episode_fixture_audio_url, 2,
           '#174 Como publicar Seu primeiro Livro Tech',
           '<p>J&aacute; pensou em publicar um livro tech? Neste programa conversamos com o Thiago Leite, autor de tr&ecirc;s livros t&eacute;cnicos, que compartilhou sua experi&ecirc;ncia pr&aacute;tica e os desafios de transformar conhecimento em conte&uacute;do publicado.<br /><br /></p>
           <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4111,8 +4301,9 @@ VALUES(
           '2025-10-06 01:00:00', '["livro tech", "Thiago Leite", "Casa do Código"]', 'published', 187, 22, 480, 293, '2025-10-06 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-188-design-e-fundamentos-da-neurociencia', @episode_fixture_audio_url, 2,
           '#175 Design e Fundamentos da Neurociencia',
           '<p>Neste epis&oacute;dio sobre Design com Neuroci&ecirc;ncia, conversamos com o Alex Soares para entender como os princ&iacute;pios da neuroci&ecirc;ncia se aplicam de fato na pr&aacute;tica do design. Um dos aspectos mais fascinantes dessa &aacute;rea &eacute; a capacidade de revelar como o c&eacute;rebro humano processa informa&ccedil;&otilde;es visuais, influenciando decis&otilde;es, percep&ccedil;&otilde;es e experi&ecirc;ncias do usu&aacute;rio. Trouxemos exemplos pr&aacute;ticos, insights valiosos e dicas que podem ajudar designers e desenvolvedores a criar produtos mais intuitivos e eficientes.</p>
           <p><strong>🧩&nbsp;</strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4152,8 +4343,9 @@ VALUES(
           '2025-10-13 01:00:00', '["design", "neurociência", "Alex Soares"]', 'published', 188, 26, 600, 670, '2025-10-13 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-189-do-log-ao-insight-mlops-e-dataops-na-infraestrutura-moderna', @episode_fixture_audio_url, 2,
           '#176 Do Log ao Insight: MLOps e DataOps na Infraestrutura Moderna',
           '<p>Neste epis&oacute;dio, recebemos o cientista de dados Paulo Francisco para uma conversa rica sobre os desafios e pr&aacute;ticas do ML Ops no cotidiano profissional. Ele tamb&eacute;m compartilhou uma vis&atilde;o abrangente sobre os conceitos de DevOps e DataOps, destacando suas interse&ccedil;&otilde;es com o mundo da ci&ecirc;ncia de dados.</p>
           <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4191,8 +4383,9 @@ VALUES(
           '2025-11-03 01:00:00', '["MLOOps", "DataOps"]', 'published', 189, 10, 403, 232, '2025-11-03 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-190-arquitetura-de-software-com-proposito-como-as-decisoes-tecnicas-impactam-o-negocio', @episode_fixture_audio_url, 2,
           '#177 Arquitetura de Software com Propósito: Como as Decisões Técnicas Impactam o Negócio',
           '<p>Neste programa, tivemos uma conversa calorosa com o Rubens Rodrigues sobre como as decis&otilde;es de arquitetura impactam o neg&oacute;cio&nbsp; de aplica&ccedil;&otilde;es monol&iacute;ticas a microsservi&ccedil;os e como equilibrar complexidade t&eacute;cnica, custos e valor entregue.</p>
           <p><strong>🧩&nbsp;</strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4236,8 +4429,9 @@ VALUES(
           '2025-11-10 01:00:00', '["real digital", "Marcelo Queiroz"]', 'published', 190, 32, 474, 262, '2025-11-10 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-191-clean-architecture-e-vertical-slice-entendendo-as-diferencas', @episode_fixture_audio_url, 2,
           '#178 Clean Architecture e Vertical Slice: Entendendo as Diferenças',
           '<p>Voc&ecirc; sabe a diferen&ccedil;a entre Clean Architecture e Vertical Slice? Sabe quando utilizar cada arquitetura? No programa de hoje trouxemos o Tiago Aguiar e o Luiz Motta, pra conversar e discutir alguns pontos de ambas as arquiteturas com a gente, qual e quando &eacute; a melhor decis&atilde;o a escolher, e como isso impacta positivamente os desenvolvedores e a manuten&ccedil;&atilde;o das aplica&ccedil;&otilde;es.</p>
           <p><strong>🧩&nbsp;</strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4283,8 +4477,9 @@ VALUES(
           '2025-11-24 01:00:00', '["arquitetura de software", "vertical slice", "clean arquitecture"]', 'published', 191, 2, 474, 258, '2025-11-24 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-192-dentro-da-amazon-tecnologia-ultura-e-processo-seletivo', @episode_fixture_audio_url, 2,
           '#179 Dentro da Amazon: tecnologia, ultura e processo seletivo',
           '<p>J&aacute; se imaginou trabalhando em um dos maiores e-commerces do planeta? Neste epis&oacute;dio, conversamos com Bruno Tofollo, Principal Software Engineer na Amazon, que compartilhou insights valiosos sobre como se preparar para entrar na empresa, como funciona o processo seletivo, as tecnologias utilizadas no dia a dia e como a cultura Amaz&ocirc;nica molda o trabalho dos times.</p>
           <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4329,8 +4524,9 @@ VALUES(
           '2025-11-01 01:00:00', '["tecnologia das empresas", "Amazon"]', 'published', 192, 24, 505, 246, '2025-11-01 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-193-arquitetura-de-software-alem-do-codigo-papeis-decisoes-e-carreira', @episode_fixture_audio_url, 2,
           '#180 Arquitetura de Software além do código: papéis, decisões e carreira',
           '<p>Para aqueles que desejam seguir a carreira de Arquiteto(a) de Software, &eacute; importante saber alguns pontos importantes. Conversamos com Renato Groffe, que compartilhou sua experi&ecirc;ncia pr&aacute;tica, explicou os diferentes pap&eacute;is de arquitetura e trouxe dicas para quem deseja evoluir na carreira t&eacute;cnica. Um epis&oacute;dio essencial para desenvolvedores que querem ir al&eacute;m do c&oacute;digo.</p>
           <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4372,8 +4568,9 @@ VALUES(
           '2026-01-19 01:00:00', '["arquitetura de software", "Renato Groffe"]', 'published', 193, 1, 301, 151, '2026-01-19 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-194-cache-em-arquitetura-de-software-tipos-estrategias-e-impactos', @episode_fixture_audio_url, 2,
           '#181 Cache em Arquitetura de Software: Tipos, Estratégias e Impactos',
           '<p>No epis&oacute;dio de hoje, o assunto &eacute; cache! Conversamos com Reginaldo Barros para explicar o que &eacute; cache, seus principais tipos, estrat&eacute;gias de uso e por que &eacute; t&atilde;o importante pensar em cache no desenho da arquitetura das aplica&ccedil;&otilde;es.Este epis&oacute;dio &eacute; ideal para quem &eacute; desenvolvedor(a) ou quer evoluir para um papel de arquiteto(a) de software.</p>
           <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4412,8 +4609,9 @@ VALUES(
           '2026-02-02 01:00:00', '["cache", "Reginaldo Barros"]', 'published', 194, 1, 230, 26, '2026-02-02 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-195-o-novo-diferencial-do-engenheiro-de-software-na-era-da-ia', @episode_fixture_audio_url, 2,
           '#182 O Novo Diferencial do Engenheiro de Software na Era da IA',
           '<p><span style="font-weight: 400;">Engenharia de software de verdade envolve decis&otilde;es, responsabilidade, contexto, pessoas, neg&oacute;cio e impacto. Com a evolu&ccedil;&atilde;o acelerada dos modelos de IA generativa,&nbsp; capazes de produzir c&oacute;digo em escala, o papel do(a) engenheiro(a) muda. Codar continua sendo importante, mas n&atilde;o &eacute; mais o diferencial principal.</span> <span style="font-weight: 400;">Neste epis&oacute;dio, tivemos um bate-papo bem interessante com Angelo Belchior sobre engenharia al&eacute;m do c&oacute;digo.</span></p>
           <p><span style="font-weight: 400;"><br /></span><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4459,8 +4657,9 @@ VALUES(
           '2026-02-16 01:00:00', '["carreira", "desenvolvedores de software", "engenharia de software", "Angelo Belchior"]', 'published', 195, 4, 210, 87, '2026-02-16 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-196-quando-logs-viram-problema-o-custo-invisivel-da-observabilidade', @episode_fixture_audio_url, 2,
           '#183 Quando Logs Viram Problema: O Custo Invisível da Observabilidade',
           '<p>Logs s&atilde;o fundamentais para observabilidade, diagn&oacute;stico e auditoria. Mas em algum ponto, mais logs n&atilde;o significam mais visibilidade, significam mais custo, mais ru&iacute;do, mais risco e mais decis&otilde;es ruins. Neste epis&oacute;dio, conversamos sobre quando o armazenamento de logs deixa de ser uma solu&ccedil;&atilde;o e passa a ser um problema. Tivemos a participa&ccedil;&atilde;o do Daniel Jesus e do Lucas Massena.</p>
           <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4497,8 +4696,9 @@ VALUES(
           '2026-03-02 01:00:00', '["logs", "observabilidade"]', 'published', 196, 32, 180, 65, '2026-03-02 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-197-carreira-sre-papeis-e-responsabilidades-camila-martins', @episode_fixture_audio_url, 2,
           '#184  Carreira SRE: Papeis e Responsabilidades - Camila Martins',
           '<p>SRE n&atilde;o &eacute; apenas manter sistemas no ar. &Eacute; sobre assumir responsabilidades, tomar decis&otilde;es sob press&atilde;o, equilibrar riscos, custo e confiabilidade. Tudo isso em escala. Neste programa, tivemos uma conversa bem interessante com a Camila Martins, para falar sobre pap&eacute;is, carreira e maturidade em SRE. Conversamos sobre o que realmente diferencia um(a) SRE, como essa fun&ccedil;&atilde;o se conecta com produto e neg&oacute;cio, e como evoluir na carreira al&eacute;m de tarefas operacionais.</p>
           <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4534,8 +4734,9 @@ VALUES(
           '2026-03-02 09:00:00', '["carreira", "SRE", "Camila Martins"]', 'published', 197, 4, 182, 77, '2026-03-02 09:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-198-event-driven-conceitos-estrategias-e-solucoes', @episode_fixture_audio_url, 2,
           '#185 Event Driven - conceitos, estratégias e soluções',
           '<p>Arquitetura Orientada a Eventos (EDA) &eacute; muito mais do que usar um broker ou publicar mensagens. &Eacute; uma forma de pensar sistemas distribu&iacute;dos com foco em desacoplamento, escalabilidade, resili&ecirc;ncia e evolu&ccedil;&atilde;o organizacional. Convidamos o Roberto Pican&ccedil;o , autor do livro Arquitetura Orientada a Eventos, para discutirmos a fundo sobre o assunto.</p>
           <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4571,8 +4772,9 @@ VALUES(
           '2026-03-23 01:00:00', '["event-driven", "EDA"]', 'published', 198, 2, 140, 55, '2026-03-23 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-199-system-design-jogo-sdpd-com-lucas-andrade', @episode_fixture_audio_url, 2,
           '#186 System Design - Jogo SDPD com Lucas Andrade',
           '<p>System Design tem se tornado uma habilidade cada vez mais valorizada na carreira de desenvolvedores. Com a evolu&ccedil;&atilde;o dos sistemas distribu&iacute;dos, cloud e aplica&ccedil;&otilde;es em larga escala, saber apenas implementar c&oacute;digo j&aacute; n&atilde;o &eacute; suficiente. &Eacute; preciso entender como sistemas s&atilde;o pensados, estruturados e evoluem ao longo do tempo. Conversamos com Lucas Andrade, Senior Software Engineer e criador do <strong>SDPD</strong>, um jogo criado para ensinar conceitos de System Design de forma interativa e pr&aacute;tica.</p>
           <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4612,8 +4814,9 @@ VALUES(
           '2026-03-30 01:00:00', '["system design", "SDPD", "Lucas Andrade"]', 'published', 199, 32, 122, 41, '2026-03-30 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-200-finops-repensando-a-medicao-de-custos', @episode_fixture_audio_url, 2,
           '#187 FinOps: Repensando a medição de custos',
           '<p>Cloud trouxe elasticidade, escala e velocidade. Mas também trouxe um novo desafio: entender exatamente quanto custa cada decisão técnica.Neste episódio, conversamos com Silvio Pereira sobre FinOps, a disciplina que conecta engenharia, produto e finanças para transformar custo em uma métrica estratégica, e não apenas uma conta no final do mês.</p>
           <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4650,8 +4853,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/finops-updated.jpg',
           '2026-04-16 01:00:00', '["real digital", "Marcelo Queiroz"]', 'published', 200, 32, 30, 14, '2026-04-16 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-201-papel-manager-sre-team-por-marcelo-pinheiro', @episode_fixture_audio_url, 2,
           '#188 Papel Manager SRE team por Marcelo Pinheiro',
           '<p> </p>
           <p>Neste episódio, conversamos com Marcelo Pinheiro, manager de um time global de SRE, que já atuou em empresas ao redor do mundo e compartilha sua visão sobre carreira, liderança e o mercado internacional de tecnologia. Conversamos sobre os desafios da carreira de manager, impacto da cultura organizacional e o que realmente muda quando você é responsável por pessoas e não entregas.<br /><br /></p>
@@ -4686,8 +4890,9 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/finops-updated.jpg',
           '2026-04-27 01:00:00', '["carreira", "SRE Manager"]', 'published', 201, 4, 231, 109, '2026-04-27 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-202-dev-no-setor-financeiro-senioridade-decisoes-tecnicas-e-carreira', @episode_fixture_audio_url, 2,
           '#189 Dev no setor financeiro: senioridade, decisões técnicas e carreira',
           '<p>O mercado financeiro é um dos ambientes mais desafiadores para desenvolvedores de software. Sistemas precisam lidar com alta escala, baixa latência, segurança rigorosa e, principalmente, com o impacto direto de cada decisão técnica no negócio. Neste programa, conversamos com a Nádia Oliveira sobre sua experiência como desenvolvedora nesse contexto.</p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4720,8 +4925,9 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mercado-financeiro.jpg',
             '2026-05-04 01:00:00', '["dev setor financeiro", "carreira"]', 'published', 202, 4, 1, 1, '2026-05-04 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-203-engenharia-de-ciberseguranca-em-antifraude', @episode_fixture_audio_url, 2,
           '#190 Engenharia de cibersegurança em antifraude',
           '<p>Conversamos com a Cilene Dantas sobre engenharia de cibersegurança aplicada à antifraude, explorando como sistemas são projetados para identificar comportamentos suspeitos, reduzir riscos e proteger usuários e empresas. Falamos sobre os desafios de trabalhar em sistemas críticos, análise de risco e detecção de padrões, impacto de falso positivo e decisões técnicas.</p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4757,8 +4963,9 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/anti-fraudjpg.jpg',
             '2026-05-19 01:00:00', '["cybersecurity", "anti fraude"]', 'published', 203, 7, 1, 1, '2026-05-19 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-204-de-dba-para-account-manager-amanda-portela', @episode_fixture_audio_url, 2,
           '#191 De DBA para Account Manager - Amanda Portela',
           '<p>Transição de carreira é um dos momentos mais desafiadores na vida de quem trabalha com tecnologia. Sair de uma atuação profundamente técnica para um papel mais estratégico, próximo do negócio e do cliente, exige muito mais do que conhecimento técnico. Exige mudança de mentalidade. Neste programa, conversamos com a Amanda Portela, que construiu a carreira como DBRE e, após longos anos na área técnica, fez a transição para Technical Account Manager.</p>
             <p><strong><br />🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4795,8 +5002,9 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/transicao-careira.jpg',
             '2026-05-25 01:00:00', '["carreira", "DBA", "account manager"]', 'published', 204, 4, 1, 1, '2026-05-25 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-205-open-source-na-era-da-ia-desafios-e-sustentabilidade', @episode_fixture_audio_url, 2,
           '#192 Open source na era da IA: Desafios e Sustentabilidade',
           '<p>Open source é um dos pilares da tecnologia moderna, mas, por trás de cada projeto existe um trabalho contínuo de manutenção, revisão e construção da comunidade. Com o avanço da inteligência artificial, esse cenário está mudando rapidamente. Conforme o crescimento de contribuições, levantaram-se novas questões sobre qualidade e trazendo desafios inéditos para mantenedores. A Camila Maia participou dessa discussão com a gente.</p>
             <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4842,8 +5050,9 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/open-source-ia.jpg',
             '2026-06-08 01:00:00', '["open source", "IA"]', 'published', 205, 21, 1, 1, '2026-06-08 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-206-arquitetura-e-design-sistemas-embarcados', @episode_fixture_audio_url, 2,
           '#193 Arquitetura e Design Sistemas Embarcados',
           '<p>Arquitetura de software não se limita a sistemas web ou distribuídos. Em sistemas embarcados, as decisões de design envolvem restrições muito mais rígidas, como limitação de hardware, consumo de energia, tempo real e confiabilidade. Neste episódio, conversamos com Rodrigo Schardong sobre como funcionam a arquitetura e o design de sistemas embarcados na prática. </p>
             <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4880,8 +5089,9 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/embarcados.jpg',
             '2026-06-22 01:00:00', '["arquitetura de software", "sistemas embarcados"]', 'published', 206, 16, 1, 1, '2026-06-22 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-207-entrevista-tecnica-e-como-se-preparar-live-code-e-system-design', @episode_fixture_audio_url, 2,
           '#194 Entrevista técnica e como se preparar (Live Code e System Design)',
           '<p>Hoje em dia, é bem comum nos processos seletivos técnicos as empresas adotarem etapas como live coding e system design para avaliar candidatos. Mais do que testar conhecimento, essas etapas buscam entender como o desenvolvedor pensa, resolve problemas e se comunica. Neste episódio, reunimos diferentes experiências para discutir como funcionam essas entrevistas na prática e como se preparar de forma estratégica. </p>
             <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4926,8 +5136,9 @@ VALUES(
             '2026-07-13 01:00:00', '["carreira", "entrevistas técnicas"]', 'published', 207, 4, 1, 1, '2026-07-13 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-208-o-papel-estrategico-do-devrel-no-ecossistema-tech', @episode_fixture_audio_url, 2,
           '#195 O papel estratégico do DevRel no ecossistema tech',
           '<p>Você sabe o que é DevRel? Muito além de eventos, palestras e redes sociais, Developer Relations é uma área estratégica que conecta empresas e desenvolvedores, criando comunidades, compartilhando e influenciando ecossistemas inteiros. Neste programa, Morganna Giovanelli explica como funciona DevRel na prática e compartilha da sua experiência com nossos ouvintes.</p>
             <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -4964,8 +5175,9 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devrel.jpg',
             '2026-07-27 01:00:00', '["carreira", "devrel"]', 'published', 208, 4, 1, 1, '2026-07-27 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-209-carreira-publica-para-devs-desafios-e-oportunidades-com-fernanda-macedo', @episode_fixture_audio_url, 2,
           '#196 Carreira pública para devs: Desafios e oportunidades com Fernanda Macêdo',
           '<p>Você já pensou em seguir a carreira pública como desenvolvedor(a) de software? Embora muitas pessoas associem o setor público a algo burocrático e estável, a realidade é que existem grandes sistemas, desafios técnicos e oportunidades interessantes para quem quer atuar como dev. Conversamos com a Fernanda Macêdo, que tirou todas essas dúvidas e compartilhou sua experiência.</p>
             <p><br /><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -5004,8 +5216,9 @@ VALUES(
             '2026-07-03 01:00:00', '["carreira", "desenvolvimento de software setor público"]', 'published', 209, 4, 1, 1, '2026-05-19 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-210-produto-alem-das-features-o-que-todo-dev-precisa-entender-com-erika-oliveira', @episode_fixture_audio_url, 2,
           '#197 Produto além das features: O que todo dev precisa entender com Erika Oliveira',
           '<p>Você já percebeu como o termo “produto” tem aparecido cada vez mais no dia a dia de quem trabalha com tecnologia? Neste episódio, conversamos com Erika Oliveira, Staff Product Manager e professora na FIAP, sobre os bastidores do mundo de produto, os desafios reais da área e como a troca em comunidade pode transformar a forma como você enxerga tecnologia, negócio e carreira</p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -5045,8 +5258,9 @@ VALUES(
             '2026-08-27 01:00:00', '["carreira", "product owner", "negócio"]', 'published', 210, 4, 1, 1, '2026-05-19 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-211-arquitetura-hexagonal-quando-faz-sentido-usar', @episode_fixture_audio_url, 2,
           '#198 Arquitetura Hexagonal: Quando faz sentido usar?',
           '<p>Neste epis&oacute;dio, conversamos com a Mayumi Shingaki para entender melhor a Arquitetura Hexagonal, quais problemas ela busca resolver, como aplicar seus conceitos na pr&aacute;tica e quais s&atilde;o seus benef&iacute;cios e desafios. Tamb&eacute;m vamos discutir quando faz sentido utiliz&aacute;-la e quando ela pode acabar trazendo complexidade desnecess&aacute;ria para o projeto.&nbsp;<br /><br /></p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -5087,8 +5301,9 @@ VALUES(
             '2026-09-14 01:00:00', '["arquitetura de software", "hexagonal"]', 'published', 211, 1, 1, 1, '2026-09-14 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+            'ep-212-alem-do-scrum-agilidade-que-gera-impacto-real-no-negocio', @episode_fixture_audio_url, 2,
             '#199 Além do Scrum: Agilidade que gera impacto real no negócio',
             '<p>Neste epis&oacute;dio, conversamos com o Luciano Oliveira e Luiz Felipe Gon&ccedil;alves (Foca) para entender como a agilidade pode ir al&eacute;m de Scrum, cerim&ocirc;nias e frameworks para realmente gerar resultados para o neg&oacute;cio.&nbsp;Vamos discutir o papel do Scrum Master, os desafios de conectar times de tecnologia aos objetivos da empresa e como medir se uma transforma&ccedil;&atilde;o &aacute;gil est&aacute;, de fato, trazendo valor.&nbsp;<br /><br /></p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -5126,8 +5341,9 @@ VALUES(
             '2026-09-28 01:00:00', '["agilidade", "scrum master"]', 'published', 212, 32, 1, 1, '2026-09-28 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-213-browser-with-built-in-ai-agents-strawberry-eng', @episode_fixture_audio_url, 2,
           '#200 Browser with built-in AI agents - Strawberry (ENG)',
           '<p>In this episode, we talk to Laurits Wehding, a 19-year-old smooth operator in Strawberry, an AI agent platform engineered to automate real workflows directly inside the browser tools people use every day. We dive deep into what makes an "agentic browser" fundamentally different from traditional extensions, and explore the role of Model Context Protocol (MCP) in standardizing context across LLMs and local environments.</p>
             <p>&nbsp;</p>
@@ -5165,8 +5381,9 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/strawberry.jpg',
             '2026-10-19 01:00:00', '["IA", "agents", "MCP"]', 'published', 213, 4, 1, 1, '2026-10-19 01:00:00', null);
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-214-cybersecurity-incidentes-envolvendo-agents-autonomos', @episode_fixture_audio_url, 2,
           '#201 Cybersecurity - Incidentes envolvendo Agents autonômos',
           '<p>Neste epis&oacute;dio, conversamos com Marcelo Silva para explorar os riscos de seguran&ccedil;a relacionados a agentes aut&ocirc;nomos de intelig&ecirc;ncia artificial. Vamos analisar incidentes reais em que agentes foram envolvidos em acessos n&atilde;o autorizados e ataques a sistemas, entender como essas situa&ccedil;&otilde;es aconteceram e discutir como empresas podem se proteger. Tamb&eacute;m vamos abordar o papel dos profissionais de cybersecurity nesse novo cen&aacute;rio.<br /><br /></p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:</strong></p>
@@ -5206,8 +5423,9 @@ VALUES(
             '2026-11-03 01:00:00', '["cybersecurity", "agentes autônomos", "ataques cibernéticos"]', 'published', 214, 7, 1, 1, '2026-11-03 01:00:00', null);
 
 
-INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
+          'ep-215-desenvolvedores-como-maestros-quem-esta-conduzindo-o-software-na-era-da-ia', @episode_fixture_audio_url, 2,
           '#202 Desenvolvedores como maestros: quem está conduzindo o software na era da IA?',
           '<p>O valor do desenvolvedor n&atilde;o est&aacute; apenas em produzir c&oacute;digo, mas em compreender o problema, tomar decis&otilde;es t&eacute;cnicas, conectar componentes, avaliar consequ&ecirc;ncias e garantir que o sistema funcione como um todo. A IA pode escrever uma implementa&ccedil;&atilde;o, sugerir uma arquitetura, criar testes e at&eacute; executar tarefas complexas. Mas algu&eacute;m precisa entender se aquela solu&ccedil;&atilde;o resolve o problema certo, se os dados est&atilde;o consistentes, se a aplica&ccedil;&atilde;o suporta a escala necess&aacute;ria e se as decis&otilde;es fazem sentido para o neg&oacute;cio.<br /><br /></p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:<br /><br /></strong></p>

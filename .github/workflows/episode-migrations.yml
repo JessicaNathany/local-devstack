@@ -1,0 +1,46 @@
+name: Episode migrations
+
+on:
+  pull_request:
+  push:
+    paths:
+      - .github/workflows/episode-migrations.yml
+      - database/mysql/cafedebugdb/**
+      - scripts/*.sh
+      - docker-compose.yml
+
+permissions:
+  contents: read
+
+jobs:
+  mysql:
+    name: Rehearse episode migrations
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      # The legacy backend gitlink has no .gitmodules entry. These tests only need tracked files.
+      - name: Download the exact revision without submodules
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: gh api "repos/$GITHUB_REPOSITORY/tarball/$GITHUB_SHA" | tar -xz --strip-components=1
+
+      - name: Check setup and backfill scripts
+        run: |
+          for script in scripts/*.sh database/mysql/cafedebugdb/migrations/001-public-episode-catalog/*.sh; do
+            bash -n "$script"
+          done
+          docker compose config --quiet
+
+      - name: Test guest review decisions
+        working-directory: database/mysql/cafedebugdb/migrations/003-episode-guests
+        run: python3 -B -m unittest -v test_review
+
+      - name: Verify fresh seeds, guest migration and recovery
+        run: python3 -B database/mysql/cafedebugdb/migrations/003-episode-guests/rehearse.py
+
+      - name: Rehearse missing playback and later enforcement
+        run: python3 -B database/mysql/cafedebugdb/migrations/production/test-production.py
+
+      - name: Rehearse strict 001 and guarded cutover with complete playback
+        run: python3 -B database/mysql/cafedebugdb/migrations/production/test-production.py --complete

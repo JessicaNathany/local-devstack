@@ -66,7 +66,27 @@ This command will:
 - Execute database setup scripts
 - Configure APIs and services
 
-### Stopping Containers  
+### Upgrading an existing catalog database
+
+For **production** and its restored-copy rehearsal, use the [guarded production runbook](database/mysql/cafedebugdb/migrations/production/README.md) even with complete playback data. Keep playback nullable through guest cutover and verification. Enforce complete playback in a later window. Keep local setup, seeding and standalone strict enforcement out of this sequence.
+
+Fresh local databases receive the catalog schema and playback fixtures at setup. For an existing local volume with complete playback, follow [catalog](database/mysql/cafedebugdb/migrations/001-public-episode-catalog/README.md), [episode version](database/mysql/cafedebugdb/migrations/002-episode-version/README.md) and [guest migration](database/mysql/cafedebugdb/migrations/003-episode-guests/README.md) in order before restarting the API.
+
+### Testing episode migrations
+
+The [Episode migrations workflow](.github/workflows/episode-migrations.yml) runs on pull requests and on pushes that change the catalog, shell scripts, Compose file or workflow. It checks shell syntax and Compose configuration, tests guest review decisions, then rehearses fresh setup, guest recovery and playback enforcement. The rehearsals create and remove their own network-isolated MySQL 8.0 containers. They require no database credentials, running stack or private media manifest.
+
+Run the same tests locally from the repository root with Python 3 and Docker.
+
+```bash
+cd database/mysql/cafedebugdb/migrations
+(cd 003-episode-guests && python3 -B -m unittest -v test_review)
+python3 -B 003-episode-guests/rehearse.py
+python3 -B production/test-production.py
+python3 -B production/test-production.py --complete
+```
+
+### Stopping Containers
 To stop all containers and clean up the environment:
 
 ```bash

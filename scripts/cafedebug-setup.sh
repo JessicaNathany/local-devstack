@@ -12,7 +12,6 @@ MySQL_VERSION=$(grep -o 'mysql:[0-9]\+\.[0-9]\+' "${PROJECT_ROOT_DIR}/docker-com
 echo_info "Using MySQL version ${MySQL_VERSION} from docker-compose.yml"
 
 echo "Starting core services using compose files: ${COMPOSE_FILES[*]}"
-compose down || true
 echo_info "Pulling core service images from Docker Hub..."
 compose pull cafedebugdb rustfs rustfs-init
 compose up -d cafedebugdb rustfs rustfs-init
@@ -83,8 +82,21 @@ else
 fi
 
 echo_info "Applying SQL insert script..."
-if [ -f "${SQL_INSERT_PATH}" ]; then
-    cat "${SQL_INSERT_PATH}" | run_mysql_stdin cafedebug-mysql-local
+catalog_columns=$(run_mysql_cmd "SELECT COUNT(*) FROM information_schema.COLUMNS
+    WHERE TABLE_SCHEMA = 'cafedebug-mysql-local' AND IS_NULLABLE = 'NO'
+      AND ((TABLE_NAME = 'Category' AND COLUMN_NAME = 'Key')
+        OR (TABLE_NAME = 'Episode' AND COLUMN_NAME IN ('Slug', 'AudioUrl', 'DurationSeconds')))" | tail -n 1)
+if [ "${catalog_columns}" != 4 ]; then
+    echo_error "Existing catalog schema needs migration 001. See the database migration README."
+    exit 1
+fi
+
+catalog_has_data=$(run_mysql_cmd 'SELECT EXISTS(SELECT 1 FROM `cafedebug-mysql-local`.Category)
+    OR EXISTS(SELECT 1 FROM `cafedebug-mysql-local`.Episode)' | tail -n 1)
+if [ "${catalog_has_data}" = 1 ]; then
+    echo_info "Catalog already contains data; skipping seed import."
+elif [ -f "${SQL_INSERT_PATH}" ]; then
+    { echo 'START TRANSACTION;'; cat "${SQL_INSERT_PATH}"; echo 'COMMIT;'; } | run_mysql_stdin cafedebug-mysql-local
     echo_ok "Insert script applied successfully"
 else
     echo_error "Insert script not found at ${SQL_INSERT_PATH}"

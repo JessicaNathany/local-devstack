@@ -1,0 +1,120 @@
+{
+  "profiles": {
+    "ana": {
+      "name": "Ana Test",
+      "photo": null
+    },
+    "bob": {
+      "name": "Bob Test",
+      "photo": "https://example.org/bob"
+    },
+    "chi": {
+      "name": "Chi Test",
+      "photo": null
+    },
+    "ana2": {
+      "name": "Ana Test",
+      "photo": null
+    }
+  },
+  "episodes": {
+    "14": {
+      "source": {
+        "id": 14,
+        "status": "Published",
+        "name": null,
+        "photo": null,
+        "description": "Guests Ana, Bob and Chi. Host Lee. Interviewer Jin."
+      },
+      "reviewer": "Fixture editor",
+      "guests": [
+        "ana",
+        "bob",
+        "chi"
+      ],
+      "evidence": "Full description credits three guests in order. Lee and Jin have other roles."
+    },
+    "15": {
+      "source": {
+        "id": 15,
+        "status": "Draft",
+        "name": "Ana Test",
+        "photo": "https://example.org/a1",
+        "description": "Interview"
+      },
+      "reviewer": "Fixture editor",
+      "guests": [
+        "ana"
+      ],
+      "evidence": "Booking A. Leave both conflicting photos for review."
+    },
+    "16": {
+      "source": {
+        "id": 16,
+        "status": "Archived",
+        "name": "Ana Test",
+        "photo": "https://example.org/a2",
+        "description": "Follow-up"
+      },
+      "reviewer": "Fixture editor",
+      "guests": [
+        "ana"
+      ],
+      "evidence": "Booking A again. Same identity."
+    },
+    "17": {
+      "source": {
+        "id": 17,
+        "status": "Scheduled",
+        "name": "Ana Test",
+        "photo": null,
+        "description": "Namesake"
+      },
+      "reviewer": "Fixture editor",
+      "guests": [
+        "ana2"
+      ],
+      "evidence": "Booking B. Same name, different person."
+    },
+    "18": {
+      "source": {
+        "id": 18,
+        "status": "Published",
+        "name": "Bob and Chi",
+        "photo": null,
+        "description": "Discussion"
+      },
+      "reviewer": "Fixture editor",
+      "guests": [
+        "chi",
+        "bob"
+      ],
+      "evidence": "Editor confirmed the compound credit and order."
+    },
+    "19": {
+      "source": {
+        "id": 19,
+        "status": "Draft",
+        "name": " ",
+        "photo": "https://example.org/orphan",
+        "description": "Unknown"
+      },
+      "reviewer": "Fixture editor",
+      "exclude": "Orphaned placeholder image, no identifiable guest."
+    },
+    "20": {
+      "source": {
+        "id": 20,
+        "status": "Draft",
+        "name": "Bob Test",
+        "photo": "https://example.org/bob",
+        "description": "Portrait"
+      },
+      "reviewer": "Fixture editor",
+      "guests": [
+        "bob"
+      ],
+      "evidence": "Booking C. Photo approved."
+    }
+  }
+}
