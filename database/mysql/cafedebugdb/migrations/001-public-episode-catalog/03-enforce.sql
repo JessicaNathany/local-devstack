@@ -28,17 +28,17 @@ SELECT
      WHERE media.Id IS NULL OR NOT (BINARY e.AudioUrl <=> BINARY media.AudioUrl)
          OR NOT (e.DurationSeconds <=> media.DurationSeconds) OR e.DurationSeconds <= 0);
 
-ALTER TABLE Category
-    MODIFY COLUMN `Key` VARCHAR(50) NOT NULL,
-    ADD UNIQUE INDEX IX_Category_Key (`Key`),
+ALTER TABLE Category -- ok
+    MODIFY COLUMN `Key` VARCHAR(50) NOT NULL,  -- ok
+    ADD UNIQUE INDEX IX_Category_Key (`Key`), -- ok
     ALGORITHM=INPLACE, LOCK=NONE;
 
 -- MySQL 8.0.46 rejects INPLACE for this FULLTEXT rebuild. COPY blocks writes.
 ALTER TABLE Episode
-    MODIFY COLUMN Slug VARCHAR(150) NOT NULL,
-    MODIFY COLUMN AudioUrl VARCHAR(2000) NOT NULL,
-    MODIFY COLUMN DurationSeconds INT NOT NULL,
-    ADD CONSTRAINT CK_Episode_DurationSeconds_Positive CHECK (DurationSeconds > 0),
-    ADD UNIQUE INDEX IX_Episode_Slug (Slug),
-    ADD INDEX IX_Episode_Status_PublishedAt_Number (Status, PublishedAt, Number),
+    MODIFY COLUMN Slug VARCHAR(150) NOT NULL, -- added
+    MODIFY COLUMN AudioUrl VARCHAR(2000) NOT NULL, -- added
+    MODIFY COLUMN DurationSeconds INT NOT NULL, -- added
+    ADD CONSTRAINT CK_Episode_DurationSeconds_Positive CHECK (DurationSeconds > 0), -- ok
+    ADD UNIQUE INDEX IX_Episode_Slug (Slug), -- added
+    ADD INDEX IX_Episode_Status_PublishedAt_Number (Status, PublishedAt, Number), -- ok
     ALGORITHM=COPY, LOCK=SHARED;

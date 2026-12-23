@@ -131,14 +131,10 @@ VALUES('Walter White', 'w.white@example.com', 'Mensagem de contato', NOW(), NOW(
 INSERT INTO Contact (Name, Email, Message, MessageDate, CreatedAt) 
 VALUES('Jhon Snow', 'j.snow@example.com', 'Mensagem de contato', NOW(), NOW());
 
--- Local-only playback fixture (a two-second CC0 MP3 from MDN).
--- Production backfills require each episode's own verified media.
-SET @episode_fixture_audio_url = 'https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3';
 
 -- Insert Episode
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-1-entrevista-macoratti', @episode_fixture_audio_url, 2,
           '#1 Entrevista Macoratti',
           '<p>Entrevista com Jos&eacute; Carlos Macoratti um dos mais influentes desenvolvedor, educador e MVP da &aacute;rea .Net Framework. Com milhares de artigos criados, v&iacute;deos-ulas e tutoriais sobre a tecnologia .Net<br /><br /><strong>Participantes</strong></p>
            <p>J&eacute;ssica Nathany (Desenvolvedora backend&nbsp; e&nbsp; host)<br />LinkedIn:<a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener"><span>&nbsp;</span>https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github:<span>&nbsp;</span><a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener">https://github.com/JessicaNathany</a><br />Medium:<span>&nbsp;</span><a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener">https://medium.com/@JessicaNathanyF</a></p>
@@ -146,11 +142,11 @@ VALUES(
           'Nossa primeira gravação tivemos o prazer de bater um papo com José Carlos Macoratti. Um dos maiores influentes e criador de conteúdo .NET.',
           'https://omny.fm/shows/cafe-de-bug/1-entrevista-macoratti',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/100b9475-c241-4e36-b4c5-244dfdc795f7entrevista-macoratti.jpg',
-          '2017-03-14 01:00:00', '["entrevista", "dotnet"]', 'published', 1, 12, 3125, 1197, '2017-03-14 15:10:00', null);
+          '2017-03-14 01:00:00', '["entrevista", "dotnet"]', 
+          'published', 1, 12, 3125, 1197, NULL, NULL, 1, '1-entrevista-macoratti', 3600, 1);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-2-entrevista-com-carla-de-bona', @episode_fixture_audio_url, 2,
           '#2 Entrevista com  Carla  De Bona',
           '<p>Entrevistamos a Carla De Bona pra falar pra gente um pouquinho mais sobre UX.</p>
           <p><strong>Links</strong></p>
@@ -178,11 +174,11 @@ VALUES(
           'Vamos conhecer um pouco sobre UX (User Experience) e ninguém melhor pra falar desse assunto do que a Carla De Bona',
           'https://omny.fm/shows/cafe-de-bug/2-entrevista-com-carla-de-bona',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/74421341-bdb8-4cae-8d17-9cd97b5faa0eentravista-carla-de-bona.jpg',
-          '2017-03-21 20:10:51', '["ux", "entrevista", "design"]', 'published', 2, 26, 2972, 1182, '2017-03-21 20:10:51', null);
+          '2017-03-21 20:10:51', '["ux", "entrevista", "design"]', 
+          'published', 2, 26, 2972, 1182, '2017-03-21 20:10:51', NULL, NULL, 1, '2-Entrevista-Carla-De-Bona', 3600, 2);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-3-qa-e-testes-com-carol-abdo', @episode_fixture_audio_url, 2,
           '#3 QA e Testes com Carol Abdo',
           '<p>Entrevista sobre a &aacute;rea de qualidade com a Carol Abdo e vamos falar um pouco sobre QA</p>
           <p><strong>Links</strong></p>
@@ -199,11 +195,11 @@ VALUES(
           'E hoje vamos falar sobre testes e a importância do papel do QA desenvolvimento de software.',
           'https://omny.fm/shows/cafe-de-bug/3-qa-e-testes-com-carol-abdo',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/5850950f-ea9a-479a-a718-5ffcc5d10344qa-testes.jpg',
-          '2017-04-03 12:30:01', '["testes", "QA", "QE"]', 'published', 3, 25, 2770, 1211, '2017-03-14 15:10:00', null);
+          '2017-04-03 12:30:01', '["testes", "QA", "QE"]', 
+          'published', 3, 25, 2770, 1211, '2017-03-14 15:10:00', NULL, NULL, 1, '3-Entrevista-Carol-Abdo', 3600, 3);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-4-mulheres-no-ti-e-comunidades-digitais', @episode_fixture_audio_url, 2,
           '#4 Mulheres no TI e Comunidades Digitais',
           '<p>&Eacute; com muito prazer que trouxemos duas grandes guerreiras para falar sobre seus trabalhos, comunidades, influ&ecirc;ncias e empoderamento feminino na &aacute;rea de tecnologia e como continua crescendo cada vez mais. Estamos hoje com, Vanessa Tonini e Carine Ross organizadoras do MariaLab.</p>
           <p><strong>Links</strong></p>
@@ -223,11 +219,11 @@ VALUES(
           'Fizemos um bate papo com a Vanessa Tonini e Carine Ross e falar sobre carreiras e mulheres na tecnologia, sobre desafios, experiências e comunidades e claro conhecer um pouco do projeto MariaLab',
           'https://omny.fm/shows/cafe-de-bug/4-mulheres-no-ti-e-comunidades-digitais',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/334559c6-2494-4d81-8742-a8ef410079c0mulheres-ti.jpg',
-          '2017-05-10 21:15:55', '["carreira", "mulheres TI", "comunidade"]', 'published', 4, 22, 2755, 1170, '2017-05-10 21:15:55', null);
+          '2017-05-10 21:15:55', '["carreira", "mulheres TI", "comunidade"]', 
+          'published', 4, 22, 2755, 1170, '2017-05-10 21:15:55', NULL, NULL, 1, '4-Mulheres-no-TI-e-Comunidades-Digitais', 3600, 4);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-5-aplicacoes-multiplataforma-xamarin-com-angelo-belchior', @episode_fixture_audio_url, 2,
           '#5 Aplicações Multiplataforma Xamarin com Angelo Belchior',
           '<p>Entrevista com Angelo Belchior desenvolvedor h&aacute; 15 anos com larga experi&ecirc;ncia em projetos Desktop, Web, Mobile utilizando Xamarin e agora se aventura no mundo de Servi&ccedil;os Cognitivos e Bots, . <br />&Eacute;?Microsoft MVP em Visual Studio and Technologies, MCPD?em Web e &eacute; Lead Software Developer na ESX <br /><br /><strong>Links:</strong></p>
           <ul>
@@ -250,11 +246,11 @@ VALUES(
           'Neste programa conversamos sobre desenvolvimento mobile com a plataforma Xamarin mantida pela Microsoft, que permite a criação de aplicativos móveis nativos para iOS, Android e Windows Phone utilizando como base a linguagem C# com o framework .NET',
           'https://omny.fm/shows/cafe-de-bug/5-aplica-es-multiplataforma-xamarin-com-angelo-bel',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/31f55613-2734-4797-b0f3-b4cc25233b6daplicacoes-xamarin.jpg',
-          '2017-04-23 00:00:00', '["xamarin", "mobile", "dotnet"]', 'published', 5, 20, 2813, 1171, '2017-04-23 00:00:00', null);
+          '2017-04-23 00:00:00', '["xamarin", "mobile", "dotnet"]', 
+          'published', 5, 20, 2813, 1171, '2017-04-23 00:00:00', NULL, NULL, 1, '5-Aplicacoes-Xamarin', 3600, 5);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-6-por-tras-da-linguagem-python-com-regis-santos-e-eduardo-mendes', @episode_fixture_audio_url, 2,
           '#6 Por trás da linguagem Python com Regis Santos e Eduardo Mendes',
           '<p>Neste programa vamos falar sobre a linguagem Python e suas principais caracter&iacute;stias, vantagens e desvantagens.<br /><br /><strong>Links:</strong></p>
           <ul>
@@ -274,11 +270,11 @@ VALUES(
           'Você conhece a linguagem Python? Vamos entender um pouco por trás dessa linguagem sensacional e uma das linguagens mais preferidas por engenheiros e cientistas de dados.',
           'https://omny.fm/shows/cafe-de-bug/6-por-tr-s-da-linguagem-python-com-regis-santos-e',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/590b31fc-d7e2-4564-a167-54989c2fec6epython.jpg',
-          '2017-06-18 00:00:00', '["python"]', 'published', 6, 17, 2776, 1195, '2017-06-18 00:00:00', null);
+          '2017-06-18 00:00:00', '["python"]',
+          'published', 6, 17, 2776, 1195, '2017-06-18 00:00:00', NULL, NULL, 1, '6-Por-tras-da-linguagem-Python', 3600, 6);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-7-entrevista-com-filipe-dornelas-data-analitycs', @episode_fixture_audio_url, 2,
           '#7 Entrevista com Filipe Dornelas Data Analitycs',
           '<p>Hoje a grava&ccedil;&atilde;o foi no est&uacute;dio da Lambda3 e entrevistamos Giovanni Bassi que abriu as portas da empresa e nos contou, como pessoas que s&atilde;o apaixonadas por inova&ccedil;&atilde;o realizam grandes mudan&ccedil;as, trazendo suas melhores id&eacute;ias e colocando em pr&aacute;tica. Acompanhem e compartilhem!!</p>
           <p style="text-align: justify;"><strong>Assuntos abordados no tema</strong></p>
@@ -301,11 +297,13 @@ VALUES(
           'Análises de dados é a atividade de transformar um conjunto de dados com o objetivo de poder verificá-los melhor dando-lhes ao mesmo tempo uma razão de ser e uma análise racional.',
           'https://omny.fm/shows/cafe-de-bug/7-entrevista-com-filipe-dornelas-data-analitycs',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f7d8016c-8534-4229-bf66-38d51ec81b10data-analytics.jpg',
-          '2017-07-27 00:00:00', '["BI", "data analytics", "data science"]', 'published', 7, 12, 2825, 1211, '2017-07-27 00:00:00', null);
+          '2017-07-27 00:00:00', '["BI", "data analytics", "data science"]', 
+          '2017-07-27 00:00:00', '["BI", "data analytics", "data science"]', 
+          'published', 7, 12, 2825, 1211, '2017-07-27 00:00:00', NULL, NULL, 1, '7-Entrevista-com-Filipe-Dornelas-Data-Analytics', 3600, 7);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-8-desenvolvimento-de-software-metodos-ageis-e-cultura-lambda3', @episode_fixture_audio_url, 2,
           '#8 Desenvolvimento de Software, Métodos Ágeis e cultura Lambda3',
           '<p>Hoje a grava&ccedil;&atilde;o foi no est&uacute;dio da Lambda3 e entrevistamos Giovanni Bassi que abriu as portas da empresa e nos contou, como pessoas que s&atilde;o apaixonadas por inova&ccedil;&atilde;o realizam grandes mudan&ccedil;as, trazendo suas melhores id&eacute;ias e colocando em pr&aacute;tica. Acompanhem e compartilhem!!</p>
           <p style="text-align: justify;"><strong>Assuntos abordados no tema</strong></p>
@@ -328,11 +326,11 @@ VALUES(
           'Nesta gravação vamos conhecer um pouco da cultura da empresa Lambda3 e entender as metodologias, e o modo de construir softwares que essa consultoria faz. Vem com a gente!',
           'https://omny.fm/shows/cafe-de-bug/8-desenvolvimento-de-software-m-todos-geis-e-cultu',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/65c2dd5d-0626-45e5-a381-192659f9884ccultura-lambda3.jpg',
-          '2017-08-06 00:00:00', '["Lambda3", "desenvolviemnto de software", "métodos ágeis"]', 'published', 8, 1, 2666, 1102, '2017-08-06 00:00:00', null);
+          '2017-08-06 00:00:00', '["Lambda3", "desenvolviemnto de software", "métodos ágeis"]', 
+          'published', 8, 1, 2666, 1102, '2017-08-06 00:00:00', NULL, NULL, 1, '8-Desenvolvimento-de-software-metodos-ageis-e-cultura-lambda3', 3600, 8);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-9-entrevista-sergio-gama-chatbots-e-watson', @episode_fixture_audio_url, 2,
           '#9 Entrevista Sérgio Gama ChatBots e Watson',
           '<p>Engenheiro de automa&ccedil;&atilde;o com mais de 25 anos de experi&ecirc;ncia em TI como desenvolvedor, analista de sistemas, consultoria, arquiteto de solu&ccedil;&otilde;es, gerente de projetos e gerente de opera&ccedil;&otilde;es. 15 anos no setor financeiro, como arquiteto de solu&ccedil;&otilde;es, especialista em EDM, BPM, aplica&ccedil;&otilde;es distribu&iacute;das e solu&ccedil;&otilde;es backoffice para bancos. 8 anos como arquiteto de solu&ccedil;&otilde;es, gerente de projetos e gerente de opera&ccedil;&otilde;es de seguros e solu&ccedil;&otilde;es de pens&otilde;es privadas, com solu&ccedil;&otilde;es implantadas no Brasil, China e &Iacute;ndia, respons&aacute;veis ??pela arquitetura, desenvolvimento, entrega e suporte</p>
           <p><strong>Links</strong></p>
@@ -347,11 +345,11 @@ VALUES(
           'Entrevistamos Sérgio Gama pra contar pra gente um pouco mais sobre a sobre chatbots e contar um pouco pra gente sobre a inteligência cognitiva do Watson.',
           'https://omny.fm/shows/cafe-de-bug/9-entrevista-s-rgio-gama-chatbots-e-watson',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0162351f-4572-4f10-85d7-d25f913c7b48chatbot-watson.jpg',
-          '2017-08-15 00:00:00', '["chatbot", "watson"]', 'published', 9, 12, 2661, 1102, '2017-05-10 21:15:55', null);
+          '2017-08-15 00:00:00', '["chatbot", "watson"]', 
+          'published', 9, 12, 2661, 1102, '2017-05-10 21:15:55', NULL, NULL, 1, '9-Entrevista-Sérgio-Gama-ChatBots-e-Watson', 3600, 9);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-10-hackaton-entrevista-marcia-golfieri', @episode_fixture_audio_url, 2,
           '#10 Hackaton - entrevista Márcia Golfieri',
           '<p>O assunto de hoje &eacute; Hackaton com Marcia Golfieri, acompanhe. Compartilhe conhecimento!<br /><br /><br />J&eacute;ssica Nathany (Software Developer&nbsp; e&nbsp; host)<br />LinkedIn: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedln J&eacute;ssica">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br />Github: <a href="https://github.com/JessicaNathany" target="_blank" rel="noopener" title="Github J&eacute;ssica">https://github.com/JessicaNathany</a><br />Medium: <a href="https://medium.com/@JessicaNathanyF" target="_blank" rel="noopener" title="Medium J&eacute;ssica">https://medium.com/@JessicaNathanyF</a></p>
           <p>Marcia Golfieri (L&iacute;der de Intelig&ecirc;ncia de Mercado e Inova&ccedil;&atilde;o na Valid SA)<br />LinkedIn:<a href="https://www.linkedin.com/in/marciagolfieri/" target="_blank" rel="noopener" title="Linkedln M&aacute;rcia Golfieri">https://www.linkedin.com/in/marciagolfieri/</a></p>
@@ -359,11 +357,11 @@ VALUES(
           'Estivemos dentro da IBM gravando pra entender e conhecer por trás dos bastidores como funciona o Hackaton.',
           'https://omny.fm/shows/cafe-de-bug/10-hackaton-entrevista-m-rcia-golfieri',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/83ce185f-faf4-428a-aab6-3a121c28e332blue-hack.jpg',
-          '2017-08-22 00:00:00', '["hackaton", "inovação", "mercado"]', 'published', 10, 12, 2719, 1168, '2017-08-22 00:00:00', null);
+          '2017-08-22 00:00:00', '["hackaton", "inovação", "mercado"]', 
+          'published', 10, 12, 2719, 1168, '2017-08-22 00:00:00', NULL, NULL, 1, '10-Hackaton-entrevista-Márcia-Golfieri', 3600, 10);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-11-inovacao-e-midias-digitais-com-tatti-maeda', @episode_fixture_audio_url, 2,
           '#11 Inovação e Mídias Digitais com Tatti Maeda',
           '<p>Hoje vamos falar sobre Social Media e o porder por tr&aacute;s das m&iacute;das para seu neg&oacute;cio e seus projetos.</p>
           <p>Links:&nbsp;</p>
@@ -383,11 +381,11 @@ VALUES(
           'Vamos falar um pouco nessa gravação sobre Mídias Digitais e o que isso tem haver com a mudança de comportamento, negócios e social.',
           'https://omny.fm/shows/cafe-de-bug/11-inova-o-e-m-dias-digitais-com-tatti-maeda',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/b0db1908-0c38-4e2a-8b08-466d41800266midias-digitais.jpg',
-          '2017-09-12 00:00:00', '["mídias digitais", "inovação", "comportamento"]', 'published', 11, 22, 2686, 1175, '2017-09-12 00:00:00', null);
+          '2017-09-12 00:00:00', '["mídias digitais", "inovação", "comportamento"]', 
+          'published', 11, 22, 2686, 1175, '2017-09-12 00:00:00', NULL, NULL, 1, '11-Inovação-e-Mídias-Digitais-com-Tatti-Maeda', 3600, 11);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-12-design-de-chatbot-com-carla-de-bona', @episode_fixture_audio_url, 2,
           '#12 Design de Chatbot com Carla De Bona',
           '<p>Entrevista de hoje &eacute; com a Carla De Bona e vamos falar sobre UX.</p>
           <p></p>
@@ -407,21 +405,21 @@ VALUES(
           'E como "um bom filho a casa torna" Carla De Bona está de volta pra falar desta vez o que é design de chatbot, e contar alguns casos de uso.',
           'https://omny.fm/shows/cafe-de-bug/12-design-de-chatbot-com-carla-de-bona',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/4d706ce3-52c3-4ed3-a180-cba2eafd7c34design-chatbot.jpg',
-          '2017-03-21 20:10:51', '["chatbot", "design", "UX"]', 'published', 12, 26, 2722, 1148, '2017-03-21 20:10:51', null);
+          '2017-03-21 20:10:51', '["chatbot", "design", "UX"]', 
+          'published', 12, 26, 2722, 1148, '2017-03-21 20:10:51', NULL, NULL, 1, '12-Design-de-Chatbot-com-Carla-De-Bona', 3600, 12);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-13-streaming', @episode_fixture_audio_url, 2,
           '#13 - Streaming',
           '<p>Quais são os serviços Streaming ? Streaming vídeo (Netflix, Amazon Prime Video, HBOGo e Youtube)? Streaming música (Spotify, Deezer, GrooveShark, Rara, Rdio e Soundcloud)? Streaming cursos online (Alura, Udemy, Udacity etc)? Infraestrutura e custos para empresa Lei sobre Imposto Sobre imposto Serviço para straming  Links: aws.amazon.com/pt/streaming-data/ ttp://sao-paulo.estadao.com.br/noticias/ger…,70002009054</p',
           'O tema hoje é não técnico, vamos falar sobre streaming e o que mudou em nosso comportamento.',
           'https://omny.fm/shows/cafe-de-bug/13-streaming',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/8793dcfa-2f7b-41cf-a802-725a2349889bstreaming.jpg',
-          '2017-10-17 00:00:00', '["streaming", "vídeo", "música"]', 'published', 13, 22, 2745, 1174, '2017-05-10 21:15:55', null);
+          '2017-10-17 00:00:00', '["streaming", "vídeo", "música"]', 
+          'published', 13, 22, 2745, 1174, '2017-05-10 21:15:55', NULL, NULL, 1, '13-Streaming', 3600, 13);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-14-games-e-desenvolvimento-zelda-nao-e-tibia', @episode_fixture_audio_url, 2,
           '#14 - Games e desenvolvimento - Zelda não é Tibia!',
           '<p>Nesta grava&ccedil;&atilde;o vamos tratar de um assunto muito divertido e viciante, games. Vamos fazer um bate papo sobre games antigos, games atuais, consoles, novidades do mercado e muito mais. Entrevistamos Anderson Ara&uacute;jo que explica como &eacute; o mercado de trabalho de um desenvolvedor de games.<br /><br /><strong>Assuntos abordado</strong></p>
           <ul>
@@ -445,11 +443,11 @@ VALUES(
           'Hoje nesta gravação vamos falar sobre desenvolvimento de games, entender um pouco o mercado, linguagens, libs etc com o Anderson Araújo.',
           'https://omny.fm/shows/cafe-de-bug/14-games-e-desenvolvimento-zelda-n-o-tibia',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/a729ad5e-5e0c-44a4-8992-5058344798c3games.jpg',
-          '2017-10-07 00:00:00', '["games", "desenvolvimento", "desenvolvedor game"]', 'published', 14, 22, 2750, 1188, '2017-10-07 00:00:00', null);
+          '2017-10-07 00:00:00', '["games", "desenvolvimento", "desenvolvedor game"]', 
+          'published', 14, 22, 2750, 1188, '2017-10-07 00:00:00', NULL, NULL, 1,  '14-Games-e-desenvolvimento-Zelda-não-é-Tibia!', 3600, 14);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-15-machine-learning-entrevista-com-ahirton-lopes', @episode_fixture_audio_url, 2,
           '#15 Machine Learning entrevista com Ahirton Lopes',
           '<p>Conversamos com Ahirton Lopes&nbsp; que vai contar um pouco pra gente sobre IA, e vamos conhecer alguns dos seus projetos.<br /><br /><strong>Links</strong></p>
           <ul>
@@ -466,11 +464,11 @@ VALUES(
           'Conversamos com Ahirton Lopes que vai contar um pouco pra gente sobre IA, e vamos conhecer alguns dos seus projetos.',
           'https://omny.fm/shows/cafe-de-bug/15-machine-learning-entrevista-com-ahirton-lopes',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/248ce1e7-2fa6-4025-9551-c31d0767d2a3machine-learning.jpg',
-          '2017-11-17 00:00:00', '["IA", "machine learning"]', 'published', 15, 18, 2736, 1212, '2017-11-17 00:00:00', null);
+          '2017-11-17 00:00:00', '["IA", "machine learning"]', 
+          'published', 15, 18, 2736, 1212, '2017-11-17 00:00:00', NULL, NULL, 1, '15-machine-learning-entrevista-com-ahirton-lopes', 3600, 15);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-17-criptomoedas-iota-nao-yoda', @episode_fixture_audio_url, 2,
           '#17 Criptomoedas - IOTA, Não Yoda!',
           '<p>E no epis&oacute;dio de hoje falaremos sobre criptomoedas.</p>
           <p><strong>Assuntos abordados</strong></p>
@@ -493,11 +491,11 @@ VALUES(
           'Estamos de volta com um tema não técnico para falar sobre criptomoeda. Entrevistamos o Wellington Santos  que é Desenvolvedor de sistemas e investidor e vai contar e explicar essas criptomoedas e o mercado pra gente.',
           'https://omny.fm/shows/cafe-de-bug/17-criptomoedas-iota-n-o-yoda',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f4312cf5-49e3-4a95-a9c0-97671938c2a8criptomoedas.jpg',
-          '2018-02-05 00:00:00', '["games", "desenvolvimento", "desenvolvedor game"]', 'published', 17, 27, 2717, 1166, '2018-02-05 00:00:00', null);
+          '2018-02-05 00:00:00', '["games", "desenvolvimento", "desenvolvedor game"]', 
+          'published', 17, 27, 2717, 1166, '2018-02-05 00:00:00', NULL, NULL, 1, '17-criptomoedas-iota-nao-yoda', 3600, 17);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-18-docker-com-giovanni-bassi', @episode_fixture_audio_url, 2,
           '#18 Docker com Giovanni Bassi',
           '<p>Docker n&atilde;o &eacute; um sistema de virtualiza&ccedil;&atilde;o tradicional. Enquanto em um ambiente de virtualiza&ccedil;&atilde;o tradicional n&oacute;s temos um OS completo e isolado, dentro do Docker n&oacute;s temos recursos isolados que utilizamos bibliotecas de Kernel em comum (entre hosts e container), isso &eacute; poss&iacute;vel pois o Docker utiliza o backend o nosso conhecido LXC.<br /><br />Assuntos abordados</p>
           <ul>
@@ -528,11 +526,11 @@ VALUES(
           'Enquanto em um ambiente de virtualização tradicional nós temos um OS completo e isolado, dentro do Docker nós temos recursos isolados que utilizamos bibliotecas de Kernel em comum (entre hosts e container), isso é possível pois o Docker utiliza o backend o nosso conhecido LXC.',
           'https://omny.fm/shows/cafe-de-bug/18-docker-com-giovanni-bassi',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0915c085-7937-4960-be64-7376cac92bebdocker.jpg',
-          '2018-02-20 00:00:00', '["docker", "kubernetes"]', 'published', 18, 10, 2753, 1167, '2018-02-20 00:00:00', null);
+          '2018-02-20 00:00:00', '["docker", "kubernetes"]',
+          'published', 18, 10, 2753, 1167, '2018-02-20 00:00:00', NULL, NULL, 1, '18-docker-com-giovanni-bassi', 3600, 18);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-19-filmes-com-ai-e-explosao-carro-e-mulherio', @episode_fixture_audio_url, 2,
           '#19 Filmes com AI - É explosão, carro e mulherio',
           '<p>Intelig&ecirc;ncia Artificial (IA) &eacute; um ramo da ci&ecirc;ncia da computa&ccedil;&atilde;o que se prop&otilde;e a elaborar dispositivos que simulem a capacidade humana de raciocinar, perceber, tomar decis&otilde;es e resolver problemas, enfim, a capacidade de ser inteligente<br /><br />Assuntos abordados</p>
           <ul>
@@ -555,11 +553,11 @@ VALUES(
           'O tema de hoje é sobre os filmes de A.I e vamos comentar alguns filmes que selecionamos na lista.',
           'https://omny.fm/shows/cafe-de-bug/19-filmes-com-ai-explos-o-carro-e-mulherio',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/467b0bdc-23c4-4c9a-a7ba-557b33c82f41filmes-ai.jpg',
-          '2018-05-15 00:00:00', '["inteligencia artificial", "filmes", "tecnologia"]', 'published', 19, 28, 2743, 1001, '2018-05-15 00:00:00', null);
+          '2018-05-15 00:00:00', '["inteligencia artificial", "filmes", "tecnologia"]',
+          'published', 19, 28, 2743, 1001, '2018-05-15 00:00:00', NULL, NULL, 1, '19-filmes-com-ai-e-explosao-carro-e-mulherio', 3600, 19);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-20-mulheres-ti-e-comunidades', @episode_fixture_audio_url, 2,
           '#20 - Mulheres, TI e Comunidades',
           '<p>As mulheres est&atilde;o ganhando cada vez mais espa&ccedil;o no setor de tecnologia, e para n&atilde;o dizer apenas no setor de tecnologia muitas outras &aacute;reas tamb&eacute;m est&atilde;o dando mais espa&ccedil;o tamb&eacute;m as mulheres. E nesse podcast nosso foco hoje &eacute; fazer uma grava&ccedil;&atilde;o sobre a mulher na tecnologia e carreiras, vamos discutir, debater e trocar id&eacute;ias sobre o assunto. Essa &eacute; nossa homenagem ao m&ecirc;s da mulher. Espero que gostem!<br /><br /><strong>Assuntos&nbsp;</strong></p>
           <ul>
@@ -584,11 +582,11 @@ VALUES(
           'As mulheres estão ganhando cada vez mais espaço no setor de tecnologia, e para não dizer apenas no setor de tecnologia muitas outras áreas também estão dando mais espaço também as mulheres. E nesse podcast nosso foco hoje é fazer uma gravação sobre a mulher na tecnologia e carreiras, vamos discutir, debater e trocar idéias sobre o assunto. Essa é nossa homenagem ao mês da mulher. Espero que gostem!',
           'https://omny.fm/shows/cafe-de-bug/20-mulheres-ti-e-comunidades',
           'https://s3.console.aws.amazon.com/s3/object/cafedebug-uploads?region=us-east-2&prefix=334559c6-2494-4d81-8742-a8ef410079c0mulheres-ti.jpg',
-          '2018-03-21 00:00:00', '["mulheres", "tecnologia", "diversidade"]', 'published', 20, 22, 2167, 1174, '2018-03-21 00:00:00', null);
+          '2018-03-21 00:00:00', '["mulheres", "tecnologia", "diversidade"]', 
+          'published', 20, 22, 2167, 1174, '2018-03-21 00:00:00', NULL, NULL, 1, '20-mulheres-ti-e-comunidades', 3600, 20);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-21-iot-internet-dos-trem', @episode_fixture_audio_url, 2,
           '#21 IOT - Internet dos "Trem"',
           '<p>A &ldquo;Internet das Coisas&rdquo; (IOT) se refere a uma revolu&ccedil;&atilde;o tecnol&oacute;gica que tem como objetivo conectar os itens usados do dia a dia &agrave; rede mundial de computadores. Cada vez mais surgem eletrodom&eacute;sticos, meios de transporte e at&eacute; mesmo t&ecirc;nis, roupas e ma&ccedil;anetas conectadas &agrave; Internet e a outros dispositivos, como computadores e smartphones. (Techtudo)<br /><br /><strong>Assuntos abordados</strong></p>
           <ul>
@@ -615,59 +613,60 @@ VALUES(
           'Entrevistamos o Sérgio Gama e o Fernando Veiga para falar sobre IOT e as coisas que estão relacionadas ao IOT, por exemplo, cidades inteligentes, aparelhos inteligentes e outras tecnologias',
           'https://omny.fm/shows/cafe-de-bug/21-iot-internet-dos-trem',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/de444746-db78-4d52-a554-24bdc70d6d06iot.jpg',
-          '2018-04-03 00:00:00', '["iot", "internet das coisas", "cidades inteligentes"]', 'published', 21, 16, 2874, 1289, '2018-04-03 00:00:00', null);
+          '2018-04-03 00:00:00', '["iot", "internet das coisas", "cidades inteligentes"]',
+          'published', 21, 16, 2874, 1289, '2018-04-03 00:00:00', NULL, NULL, 1, '21-iot-internet-dos-trem', 3600, 21);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-22-bancos-de-dados-nosql', @episode_fixture_audio_url, 2,
           '#22 - Bancos de Dados NOSQL',
           '<p>Bancos de dados NoSQL<br /><br />NoSQL (Not Only SQL - N&atilde;o Somente SQL) &eacute; um termo gen&eacute;rico utilizado para chamar uma classe definida de bancos de dados. O termo NoSQL foi re-introduzido no in&iacute;cio de 2009 por um funcion&aacute;rio do Rackspace, Eric Evans, quando Johan Oskarsson da Last.fm queria organizar um evento para discutir bancos de dados open source distribu&iacute;dos. (Wikip&eacute;dia).</p> <p><br /><strong>Assuntos abordados&nbsp;</strong></p> <ul> <li>O que s&atilde;o bancos de dados NoSQL?</li> <li>Qual a diferen&ccedil;a entre bancos relacionais x n&atilde;o-relacionais?</li> <li>Conceitos ACID</li> <li>Comentar sobre Modelos de bancos (orientado a documento, orientado a coluna, orientado a grafo e orientado a chave)<br />Empresas e aplica&ccedil;&otilde;es que utilizam NoSQL (Netflix, Twitter, Facebook, Twitter etc..)</li> <li>Quando aplicar NoSql na sua aplica&ccedil;&atilde;o?</li> <li>Vale a pena manter o SQL na sua aplica&ccedil;&atilde;o?</li> <li>Mercado de trabalho para profissionais da &aacute;rea</li> </ul> <p><br /><strong>Links</strong>&nbsp;</p> <ul> <li><a href="https://pt.wikipedia.org/wiki/NoSQL" target="_blank" rel="noopener" title="Wikipedia NoSQL">https://pt.wikipedia.org/wiki/NoSQL</a></li> <li><a href="https://pt.wikipedia.org/wiki/ACID" target="_blank" rel="noopener" title="Wikip&eacute;dia ACID">https://pt.wikipedia.org/wiki/ACID</a></li> <li><a href="http://www.portaldba.com.br/utilizacao-de-bancos-de-dados-nosql-em-aplicacoes-corportativas/" target="_blank" rel="noopener" title="PortalDBA utiliza&ccedil;&atilde;o de bancos nosql">http://www.portaldba.com.br/utilizacao-de-bancos-de-dados-nosql-em-aplicacoes-corportativas/</a></li> <li><a href="http://bdm.unb.br/bitstream/10483/7716/1/2013_DiogoAraujoPachecoWanzeller.pdf" target="_blank" rel="noopener" title="Dbm.unb nosql">http://bdm.unb.br/bitstream/10483/7716/1/2013_DiogoAraujoPachecoWanzeller.pdf</a><br /><a href="http://nosql-database.org/" title="NoSQL database.org">http://nosql-database.org/</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin do Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Daniela Monteiro (DBA Microsoft MVP | Senior Data Architect )<br />Linkedin: <a href="https://www.linkedin.com/in/danimonteirodba/" target="_blank" rel="noopener" title="Linkedin Dani Monteiro">https://www.linkedin.com/in/danimonteirodba/</a><br /><br />Jhonathan Soares (.Net Architect na Vortx Microsoft MVP e MongoDB Evangelist )<br /><br />Linkedin:<a href="https://www.linkedin.com/in/jhonathansouza/" target="_blank" rel="noopener" title="Linkedin Jhonathan Soares">https://www.linkedin.com/in/jhonathansouza/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'O que você entende por Bancos NoSQL? Quais as vantagens e desvantagens? Conversamos com Jhonathan Soares e Daniela Monteiro pra falar justamente disso e explicar um pouco mais sobre o NoSQL.',
           'https://omny.fm/shows/cafe-de-bug/22-bancos-de-dados-nosql',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/29a8e531-87d0-4f31-9e24-fbe0bc8d9e57nosql.jpg',
-          '2017-10-07 00:00:00', '["nosql", "bancos de dados", "desenvolvimento"]', 'published', 22, 3, 2773, 1223, '2018-05-07 00:00:00', null);
+          '2017-10-07 00:00:00', '["nosql", "bancos de dados", "desenvolvimento"]', 
+          'published', 22, 3, 2773, 1223, '2018-05-07 00:00:00', NULL, NULL, 1, '22-bancos-de-dados-nosql', 3600, 22);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-23-toda-ideia-de-produtividade-comeca-com-o-trello', @episode_fixture_audio_url, 2,
           '#23 Toda ideia de produtividade começa com o Trello',
           '<p>A produtividade &eacute; basicamente definida como a rela&ccedil;&atilde;o entre a produ&ccedil;&atilde;o e os factores de produ&ccedil;&atilde;o utilizados. A produ&ccedil;&atilde;o &eacute; definida como os bens produzidos. Os fatores de produ&ccedil;&atilde;o s&atilde;o definidos como sejam pessoas, m&aacute;quinas, materiais e outros. (Wikip&eacute;dia)<br /><br /><strong>Assuntos abordados&nbsp;</strong></p> <ul> <li>Produtividade e Procrastina&ccedil;&atilde;o</li> <li>Acumulo de informa&ccedil;&atilde;o contribui pra procrastina&ccedil;&atilde;o?</li> <li>Mudan&ccedil;a de h&aacute;bitos</li> <li>Ferramentas</li> </ul> <p><strong>Links&nbsp;</strong></p> <ul> <li><a href="https://marketingdeconteudo.com/ferramentas-de-produtividade-para-marketing/">https://marketingdeconteudo.com/ferramentas-de-produtividade-para-marketing/</a></li> <li><a href="http://vidadestartup.org/procrastinar/">http://vidadestartup.org/procrastinar/</a></li> <li><a href="http://www.fiverrbrasil.com.br/como-evitar-distracoes-e-manter-o-foco/">http://www.fiverrbrasil.com.br/como-evitar-distracoes-e-manter-o-foco/</a></li> <li>Cursos de h&aacute;bitos Alura: <a href="https://www.alura.com.br/curso-online-habitos">https://www.alura.com.br/curso-online-habitos</a></li> <li>Artigo blogalura <a href="http://blog.alura.com.br/o-dia-a-dia-de-um-profissional-que-aprende-o-calendario-de-estudo/">http://blog.alura.com.br/o-dia-a-dia-de-um-profissional-que-aprende-o-calendario-de-estudo/</a></li> <li>Aprendendo a aprender artigo para ajudar a criar m&eacute;todos para aprendizagem <a href="https://pt.linkedin.com/pulse/aprendendo-aprender-jessica-nathany-carvalho-freitas">https://pt.linkedin.com/pulse/aprendendo-aprender-jessica-nathany-carvalho-freitas</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="A%20produtividade &eacute; basicamente definida como a rela&ccedil;&atilde;o entre a produ&ccedil;&atilde;o e os factores de produ&ccedil;&atilde;o utilizados. A produ&ccedil;&atilde;o &eacute; definida como os bens produzidos. Os fatores de produ&ccedil;&atilde;o s&atilde;o definidos como sejam pessoas, m&aacute;quinas, materiais e outros. (Wikip&eacute;dia)  Assuntos abordados&nbsp;   Produtividade e Procrastina&ccedil;&atilde;o Acumulo de informa&ccedil;&atilde;o contribui pra procrastina&ccedil;&atilde;o? Mudan&ccedil;a de h&aacute;bitos Ferramentas  Links&nbsp;  https://marketingdeconteudo.com/ferramentas-de-produtividade-para-marketing/ http://vidadestartup.org/procrastinar/ http://www.fiverrbrasil.com.br/como-evitar-distracoes-e-manter-o-foco/ Cursos de h&aacute;bitos Alura: https://www.alura.com.br/curso-online-habitos Artigo blogalura http://blog.alura.com.br/o-dia-a-dia-de-um-profissional-que-aprende-o-calendario-de-estudo/ Aprendendo a aprender artigo para ajudar a criar m&eacute;todos para aprendizagem https://pt.linkedin.com/pulse/aprendendo-aprender-jessica-nathany-carvalho-freitas    Participantes  J&eacute;ssica Nathany (Developer e Host) Linkedin: https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/  Austin Felipe (Developer e Co-Host) Linkedin: https://www.linkedin.com/in/austinfelipe/  Douglas Pires (Developer e Co-Host) Linkedin: https://www.linkedin.com/in/dpiresvilela/  Yunnes Abdul (Co-Host e Editor) Linkedin: https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/  D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin do Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin do Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Hoje vamos falar sobre produtividade e como parar de procrastinar e ser mais objetivos, existem ferramentas aplicativos que nos ajudam a manter o foco? Vem a gente!',
           'https://omny.fm/shows/cafe-de-bug/23-toda-ideia-de-produtividade-come-a-com-o-trello',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/b0f9eff3-70e3-420f-916d-172c88cec9dbprodutividade.jpg',
-          '2018-07-08 10:00:00', '["produtividade", "ferramentas"]', 'published', 23, 22, 2750, 1188, '2018-07-08 10:00:00', null);
+          '2018-07-08 10:00:00', '["produtividade", "ferramentas"]', 
+          'published', 23, 22, 2750, 1188, '2018-07-08 10:00:00', NULL, NULL, 1, '23-toda-ideia-de-produtividade-comeca-com-o-trello', 3600, 23);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-24-startups-e-aceleradoraso', @episode_fixture_audio_url, 2,
           '#24 Startups e Aceleradoraso',
           '<p>O assunto de hoje &eacute; Startup. Uma Startup &eacute; uma empresa emergente que tem como objetivo desenvolver um modelo de neg&oacute;cio escal&aacute;vel, repet&iacute;vel, em condi&ccedil;&otilde;es de extrema incerteza, ao redor de um produto, servi&ccedil;o, processo ou plataforma. (Wikip&eacute;dia).<br /><br /><strong>Assuntos abordados</strong>&nbsp;</p> <ul> <li>O que s&atilde;o startups e aceleradoras?</li> <li>Quando &eacute; hora de uma startup ter uma aceleradora?</li> <li>Qual o papel das incubadoras?</li> <li>O que s&atilde;o anjos?</li> <li>O que &eacute; uma Scale-up?</li> <li>O que &eacute; uma empresa Unic&oacute;rnio?</li> <li>Quais as formas de uma startup conseguir dinheiro?</li> <li>O que s&atilde;o empresas Copycats?</li> </ul> <p></p> <p><strong>Participantes</strong></p> <p>J&eacute;ssica Nathany (Software Developer Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Valentim Biazotti (CEO e Fundador da Worth a Million)<br />Linkedin: <a href="https://www.linkedin.com/in/valentim-biazotti/" target="_blank" rel="noopener" title="Linkedin do Valetim Briazotti">https://www.linkedin.com/in/valentim-biazotti/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Hoje vamos falar sobre produtividade e como parar de procrastinar e ser mais objetivos, existem ferramentas aplicativos que nos ajudam a manter o foco? Vem a gente!',
           'https://omny.fm/shows/caf-debug-seu-podcast-de-tecnologia/24-startups-e-aceleradoras',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/70c30031-4210-4088-bdbf-72a0f780ae75startups-aceleradoras.jpg',
-          '2019-09-29 15:00:00', '["startups", "fintechs"]', 'published', 24, 14, 2745, 1230, '2019-09-29 15:00:00', null);
+          '2019-09-29 15:00:00', '["startups", "fintechs"]', 
+          'published', 24, 14, 2745, 1230, '2019-09-29 15:00:00', NULL, NULL, 1, '24-startups-e-aceleradoraso', 3600, 24);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-25-fintechs-os-jetskis-do-mercado-financeiro', @episode_fixture_audio_url, 2,
           '#25 Fintechs - Os Jetskis do Mercado Financeiro',
           '<p>Fintech &eacute; tipo de startup que trabalha para inovar e otimizar servi&ccedil;os do setor financeiro. Essas empresas possuem custos operacionais muito mais baixos que de bancos tradicionais. Dentre muitas fintechs existentes, citamos algumas e seus respectivos servi&ccedil;os.</p> <p><br /><strong>Assuntos abordados&nbsp;</strong></p> <ul> <li>O que &eacute; Fintech</li> <li>Fintech e seus servi&ccedil;os: (Nubank, Digio, Meliuz, Original, Easyinvest, Rico, Foxbit e Guia Bolso, Vortx, )</li> <li>Servi&ccedil;os desde de (cashback) at&eacute; aux&iacute;lio em gest&atilde;o financeira</li> <li>Fintechs podem substituir bancos?</li> <li>Fintechs e Criptomoedas</li> <li>Mercado de trabalho em fintech sempre &ldquo;quente&rdquo;</li> </ul> <p><br /><strong>Links</strong>:</p> <ul> <li><a href="https://eusouempreendedor.com/fintech-mercado-financeiro/">https://eusouempreendedor.com/fintech-mercado-financeiro/</a></li> <li><a href="https://exame.abril.com.br/revista-exame/a-carteira-sem-fronteira/">https://exame.abril.com.br/revista-exame/a-carteira-sem-fronteira/</a></li> <li><a href="http://infograficos.estadao.com.br/focas-ubereconomia/servicos-financeiros-2.php">http://infograficos.estadao.com.br/focas-ubereconomia/servicos-financeiros-2.php</a></li> <li>http://infograficos.estadao.com.br/focas-ubereconomia/servicos-financeiros-2.php<br /><a href="https://www.youtube.com/watch?v=pPkNtN8G7q8">https://www.youtube.com/watch?v=pPkNtN8G7q8</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: https://www.linkedin.com/in/dpiresvilela/ <br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Jhonatan Soares (Net Architect | Microsoft MVP)<br />Linkedin: <a href="https://www.linkedin.com/in/jhonathansouza/" target="_blank" rel="noopener" title="Linkedin Jhonatas Soares">https://www.linkedin.com/in/jhonathansouza/</a><br /><br />Diego Perez (Crypto Lawyer | STO &amp; TGE Consultant)<br />Linkedin: <a href="https://www.linkedin.com/in/diegoperezlatoex/" target="_blank" rel="noopener" title="Linkedin Diego Perez">https://www.linkedin.com/in/diegoperezlatoex/</a><br /><br />Carolina Ottoboni (Head Employee Experience na V&oacute;rtx DTVM)<br />Linkedin <a href="https://www.linkedin.com/in/carolina-ottoboni-419b7011/" target="_blank" rel="noopener" title="Linkedin Carolina Ottoboni">https://www.linkedin.com/in/carolina-ottoboni-419b7011/</a><br /><br />Pedro Naponoceno (Software Engineer)<br />Linkedin: <a href="https://www.linkedin.com/in/pedro-naponoceno?originalSubdomain=br" target="_blank" rel="noopener" title="Linkedin Pedro Naponoceno">https://www.linkedin.com/in/pedro-naponoceno?originalSubdomain=br</a><br /><br />Agradecimentos: Empresa V&oacute;rtx por ceder o espa&ccedil;o<br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Hoje vamos falar sobre as Fintechs e os alguns serviços financeiros que mais vem crescendo no momento. Será que as fintechs um dia poderão substituir os bancos?',
           'https://omny.fm/shows/caf-debug-seu-podcast-de-tecnologia/25-fintechs-os-jetskis-do-mercado-financeiro',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/044d3a49-4ef9-456a-b121-a5be945df959fintechs.jpg',
-          '2019-01-25 21:15:00', '["startups", "fintechs"]', 'published', 25, 14, 2750, 1188, '2019-01-25 21:15:00', null);
+          '2019-01-25 21:15:00', '["startups", "fintechs"]', 
+          'published', 25, 14, 2750, 1188, '2019-01-25 21:15:00', NULL, NULL, '25-fintechs-os-jetskis-do-mercado-financeiro', 3600, 25);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-26-gestao-de-pessoas', @episode_fixture_audio_url, 2,
           '#26 Gestão de pessoas',
           '<p>Falamos muito em gest&atilde;o de projetos, qualidade de software, m&eacute;todos de desenvolvimento e etc. Mas nada disso funciona se n&atilde;o houver pessoas trabalhando coletivamente de maneira harm&ocirc;nica para fazer acontecer. Hoje nesta grava&ccedil;&atilde;o, falaremos sobre gest&atilde;o de pessoas.&nbsp;</p> <p><br /><strong>Assuntos abordados&nbsp;</strong></p> <ul> <li>Gest&atilde;o de pessoas</li> <li>N&ocirc;mades digitais</li> <li>Profissional do futuro</li> <li>Mudan&ccedil;a no mercado de trabalho e como lidar com pessoas</li> <li>Em um futuro onde as m&aacute;quinas substituiram metade da for&ccedil;a global de trabalho, como os profissionais v]ap conseguir se diferenciar das m&aacute;quinas e se permanecerem t&atilde;o humanos em um mundo t&atilde;o digital?</li> </ul> <p><br /><strong>Links</strong></p> <ul> <li>O profissional do futuro -&nbsp;<a href="https://www.youtube.com/watch?v=9G5mS_OKT0A&amp;t=121s" target="_blank" rel="noopener" title="V&iacute;deo youtube sobre o Profissional do Futuro">https://www.youtube.com/watch?v=9G5mS_OKT0A&amp;t=121s</a></li> <li>Site Runrun.it <a href="https://runrun.it/pt-BR" target="_blank" rel="noopener" title="Site Runrun It">https://runrun.it/pt-BR</a></li> </ul> <p><br /><strong>Participantes</strong><br /><br />J&eacute;ssica Nathany (Developer e Host)<br />Linkedin: <a href="https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/" target="_blank" rel="noopener" title="Linkedin da J&eacute;ssica Nathany">https://www.linkedin.com/in/jessica-nathany-carvalho-freitas-38260868/</a><br /><br />Austin Felipe (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/austinfelipe/" target="_blank" rel="noopener" title="Linkedin do Austin Felipe">https://www.linkedin.com/in/austinfelipe/</a><br /><br />Douglas Pires (Developer e Co-Host)<br />Linkedin: <a href="https://www.linkedin.com/in/dpiresvilela/" target="_blank" rel="noopener" title="Linkedin do Douglas Pires">https://www.linkedin.com/in/dpiresvilela/</a> <br /><br />Valentina Garavaglia (Devesenvolvedora)<br />LinkedIn: <a href="https://www.linkedin.com/in/vaahxx/" target="_blank" rel="noopener" title="Linkedin da Valentina Garavaglia">https://www.linkedin.com/in/vaahxx/</a><br /><br />Yunnes Abdul (Co-Host e Editor)<br />Linkedin: <a href="https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/" target="_blank" rel="noopener" title="Linkedin Yunnes Abdul">https://www.linkedin.com/in/yunnes-abdul-ghani-2b848a32/</a><br /><br />Franklin Valadares (Empreendedor executivo l&iacute;der de produtos, tecnologia e neg&oacute;cios)<br />Linkedin: <a href="https://www.linkedin.com/in/franklinvaladares/" target="_blank" rel="noopener" title="Linkedin Franklin Valadares">https://www.linkedin.com/in/franklinvaladares/</a><br /><br />D&uacute;vidas, sugest&otilde;es ou cr&iacute;ticas envie para: debugcafe@gmail.com =)</p>',
           'Hoje nesta gravação, falaremos sobre gestão de pessoas. Quem é o profissional do futuro? Nômades digitais quem são? Onde vivem? Os cafés conseguem pagar as contas cheios de baduínos que pedem o expresso para ficar a manhã inteira no wi-fi?',
           'https://omny.fm/shows/cafe-de-bug/26-gest-o-de-pessoas',
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/e61bb0d9-f5a5-4476-a757-de5c412dcc3cgestao-pessoas.jpg',
-          '2019-02-26 00:00:00', '["gestão de pessoas"]', 'published', 26, 22, 2772, 1194, '2019-02-26 00:00:00', null);
+          '2019-02-26 00:00:00', '["gestão de pessoas"]', 
+          'published', 26, 22, 2772, 1194, '2019-02-26 00:00:00', NULL, NULL, 1, '26-gestao-de-pessoas', 3600, 26);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-27-a-evolucao-da-internet-algumas-historias-sobre-a-bolha', @episode_fixture_audio_url, 2,
           '#27 A evolução da Internet - Algumas histórias sobre a bolha',
@@ -677,7 +676,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1d2ef984-6983-4ae6-aa02-3a4c52a78c75evolucao-internet.jpg',
           '2019-03-27 06:55:00', '["internet", "história", "we.20"]', 'published', 27, 22, 2750, 1188, '2019-03-27 06:55:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-28-go-alem-do-hello-world', @episode_fixture_audio_url, 2,
           '#28 GO além do "hello world"',
@@ -687,7 +686,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/e44f22be-b8f2-4692-9c2d-fb5f58422509linguagem-go.jpg',
           '2019-05-21 00:00:00', '["linguagem de programação", "golang"]', 'published', 28, 13, 2750, 1188, '2019-05-21 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-29-vue-js', @episode_fixture_audio_url, 2,
           '#29 Vue.js',
@@ -697,7 +696,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/e44f22be-b8f2-4692-9c2d-fb5f58422509linguagem-go.jpg',
           '2019-05-21 00:00:00', '["frameworks", "vuejs"]', 'published', 29, 13, 2827, 1328, '2019-05-21 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-30-trabalhando-mundo-a-fora-usando-google-translate', @episode_fixture_audio_url, 2,
           '#30 Trabalhando mundo a fora usando Google Translate',
@@ -707,7 +706,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/2a07f197-142c-429a-9073-a4dd6c6a06c8trabalhando-fora.jpg',
           '2019-07-13 19:36:00', '["vagas exterior", "nômade digital"]', 'published', 30, 22, 2841, 1143, '2019-07-13 19:36:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-31-devops', @episode_fixture_audio_url, 2,
           '#31 DevOps',
@@ -717,7 +716,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/90224279-f629-4e03-a80e-9c1731fefe1fcultura-devops.jpg',
           '2019-09-04 19:12:00', '["devops", "containers", "infra"]', 'published', 31, 11, 2908, 1209, '2019-09-04 19:12:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-32-vazamento-de-dados-com-leticia-silva', @episode_fixture_audio_url, 2,
           '#32 Vazamento de dados com Letícia Silva',
@@ -727,7 +726,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fb0756f2-8903-4c09-9677-660abf5cc4a0vazamento-dados.jpg',
           '2019-10-15 19:55:00', '["dados", "vazamento de dados"]', 'published', 32, 22, 2788, 1160, '2019-10-15 19:55:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-33-trabalho-de-um-cientista-de-dados', @episode_fixture_audio_url, 2,
           '#33 Trabalho de um cientista de dados',
@@ -737,7 +736,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/9074363e-9ab7-47da-88f2-f2dc4df97fefcientista-dados.jpg',
           '2019-11-21 20:32:00', '["carreira", "cientista de dados", "data science"]', 'published', 33, 4, 2817, 1214, '2019-11-21 20:32:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-34-manda-nodejs', @episode_fixture_audio_url, 2,
           '#34 Manda Nodejs!',
@@ -747,7 +746,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/6914f3dc-190d-44fc-a520-0533c79ad1c9linguagem-nodejs.jpg',
           '2019-12-05 19:54:00', '["frameworks", "nodejs"]', 'published', 34, 13, 2866, 1278, '2019-12-05 19:54:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-35-computacao-quantica', @episode_fixture_audio_url, 2,
           '#35 Computacão Quântica',
@@ -757,7 +756,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/4c6fbd3f-4d0a-40d6-9b71-fa023dca6f4bcomputacao-quantica.jpg',
           '2019-12-17 19:51:00', '["games", "desenvolvimento", "desenvolvedor game"]', 'published', 35, 5, 2797, 1244, '2019-12-17 19:51:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-36-programacao-funcional-um-jeito-diferente-de-programar', @episode_fixture_audio_url, 2,
           '#36 Programação Funcional, um jeito diferente de programar!',
@@ -767,7 +766,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0f229b04-cdb0-4f6d-afba-588010c89177linguagem-funcional.jpg',
           '2020-03-23 18:10:00', '["programação funcional"]', 'published', 36, 17, 2768, 1207, '2020-03-23 18:10:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-37-inclusao-digital', @episode_fixture_audio_url, 2,
           '#37 Inclusão Digital',
@@ -777,7 +776,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/420c4887-a6ca-477c-8a2d-fb9d5e6b38b0inclusao-digital.jpg',
           '2017-10-07 00:00:00', '["inclusão digital"]', 'published', 37, 22, 2803, 1224, '2020-03-23 16:35:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-38-voce-sabe-como-funciona-o-kubernetes', @episode_fixture_audio_url, 2,
           '#38 Você sabe como funciona o Kubernetes ?',
@@ -787,7 +786,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/abe3a05c-4e56-4ef8-8962-c0b7b4adfa2ckubernetes.jpg',
           '2017-10-07 00:00:00', '["kubernetes", "containers", "devops"]', 'published', 38, 11, 2750, 1188, '2020-04-04 21:12:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-39-o-que-podemos-melhorar-na-arquitetura-de-software-dos-nossos-projetos', @episode_fixture_audio_url, 2,
           '#39 O que podemos melhorar na arquitetura de software dos nossos projetos?',
@@ -797,7 +796,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/791e818c-61d4-452e-891e-6457b3cdf73earquitetura-software.jpg',
           '2020-04-12 19:55:00', '["arquitetura", "software"]', 'published', 39, 1, 2750, 1188, '2020-04-12 19:55:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-40-design-patterns-boas-praticas-e-bom-senso', @episode_fixture_audio_url, 2,
           '#40 Design Patterns, boas práticas  e bom senso',
@@ -807,7 +806,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0782a2af-72b3-4ea7-97a7-0e35dd2f0b7cdesigner-patterns.jpg',
           '2020-04-18 21:15:00', '["design patterns", "arquitetura de software"]', 'published', 40, 1, 2750, 1188, '2020-04-18 21:15:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-41-talvez-voce-nao-saiba-o-que-realmente-e-open-source', @episode_fixture_audio_url, 2,
           '#41 Talvez você não saiba o que realmente é open source',
@@ -817,7 +816,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/7778b8de-f662-4cb9-bb37-7f9559a1608fopen-source.jpg',
           '2020-05-10 07:10:00', '["open source"]', 'published', 41, 21, 2778, 1252, '2020-05-10 07:10:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-42-do-hello-world-ao-hackathon-da-nasa', @episode_fixture_audio_url, 2,
           '#42 Do "hello world" ao hackathon da Nasa',
@@ -827,7 +826,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0e5bff4f-ba4e-4c14-bcda-f86506f43699hackathon-nasa.jpg',
           '2020-05-19 07:30:00', '["entrevista", "hackathon"]', 'published', 42, 12, 2750, 1188, '2020-05-19 07:30:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-43-conhecendo-o-elasticsearch-com-eduardo-neves', @episode_fixture_audio_url, 2,
           '#43 Conhecendo o Elasticsearch com Eduardo Neves',
@@ -837,7 +836,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/becd7396-3e7f-40f0-8d2c-6b04c63a60baelasticsearch.jpg',
           '2020-05-31 08:30:00', '["elastichsearch", "ferramentas"]', 'published', 43, 13, 2739, 1251, '2020-04-18 21:15:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-44-casos-de-sucesso-com-o-poder-dos-algoritmos', @episode_fixture_audio_url, 2,
           '#44 Casos de sucesso com o poder dos algoritmos',
@@ -847,7 +846,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/3b8c5e8f-71f8-4ff1-b90d-722113ad0328algoritmos.jpg',
           '2020-06-13 07:48:00', '["estrutura de dados", "algoritmos"]', 'published', 44, 1, 2867, 1241, '2020-06-13 07:48:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-45-iniciando-na-carreira-de-tecnologia', @episode_fixture_audio_url, 2,
           '#45 Iniciando na carreira de tecnologia',
@@ -857,7 +856,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/dfe5cf9d-8103-467b-af0c-7139d76f6ba4vida-programador.jpg',
           '2019-06-13 07:47:00', '["carreira", "desenvolvimento de software"]', 'published', 45, 4, 2693, 1148, '2019-06-13 07:47:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-46-licoes-de-vida-no-vale-do-silicio-pra-vida-com-guilherme-jabur', @episode_fixture_audio_url, 2,
           '#46 Lições de vida no Vale do Silício pra vida com Guilherme Jabur',
@@ -867,7 +866,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/49766d4f-7809-4a81-abb7-c9318957d50aentrevista-jabur.jpg',
           '2020-07-06 10:02:00', '["entrevista", "startups"]', 'published', 46, 12, 2750, 1188, '2020-07-06 10:02:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-47-home-office-habitos-e-como-extrair-o-melhor-do-tempo-na-quarentena', @episode_fixture_audio_url, 2,
           '#47 Home Office, hábitos e como extrair o melhor do tempo na quarentena',
@@ -877,7 +876,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/d889236f-eed9-4b48-8500-822b63e49a06home-office.jpg',
           '2020-08-03 07:30:00', '["home office", "programas não técnicos"]', 'published', 47, 22, 2756, 1265, '2020-08-03 07:30:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-48-os-desafios-do-ux-para-o-crescimento-dos-negocios-e-produtos', @episode_fixture_audio_url, 2,
           '#48 Os desafios do UX para o crescimento dos negócios e produtos',
@@ -887,7 +886,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0ea7f2fe-bee9-4e09-8ad7-3355c2a0cf8fux.jpg',
           '2020-08-16 10:10:00', '["UX", "negócios"]', 'published', 48, 26, 2746, 1181, '2020-08-16 10:10:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-49-react', @episode_fixture_audio_url, 2,
           '#49 React',
@@ -897,7 +896,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ffa32ebd-26a6-415a-bc19-a9ed9c2d4eefreact.jpg',
           '2020-08-24 08:31:10', '["react", "framework"]', 'published', 49, 13, 2750, 1188, '2020-08-24 08:31:10', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-50-go-o-que-mudou-durante-um-ano', @episode_fixture_audio_url, 2,
           '#50 GO! O que mudou durante um ano?',
@@ -907,7 +906,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/13e2a55c-ebe6-4710-9ad7-11fbcecf445fgolang.jpg',
           '2020-08-31 08:30:01', '["go", "goland"]', 'published', 50, 17, 2896, 1392, '2020-08-31 08:30:01', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-51-como-a-tecnologia-contribuiu-para-a-producao-da-cerveja', @episode_fixture_audio_url, 2,
           '#51 Como a tecnologia contribuiu para a produção da cerveja',
@@ -917,7 +916,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/09503538-e2ae-4c69-b902-47f57929eae2cerveja.jpg',
           '2020-09-14 09:01:55', '["programas não técnico", "pesquisas", "ciência"]', 'published', 51, 22, 2750, 1188, '2020-09-14 09:01:55', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-52-entendo-melhor-sobre-o-processo-de-recrutamento-e-recrutadores', @episode_fixture_audio_url, 2,
           '#52 Entendo melhor sobre o processo de recrutamento e recrutadores',
@@ -927,7 +926,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0821ee62-f11b-482a-bab1-b5c84ff304d7recrutamento.jpg',
           '2020-09-21 08:45:32', '["programas não técnico", "recrutadores"]', 'published', 52, 22, 2730, 1197, '2020-09-21 08:45:32', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-53-sirius-conheca-o-maior-acelerador-de-particulas-do-brasil', @episode_fixture_audio_url, 2,
           '#53 [Sirius] conheça o maior acelerador de partículas do Brasil',
@@ -937,7 +936,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/8b74012f-a17b-4d1a-b97d-a473c6114a44sirius.jpg',
           '2020-10-26 08:45:32', '["ciência", "acelerador de partículas sírius"]', 'published', 53, 5, 2750, 1188, '2020-10-26 08:45:32', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-54-facilidade-de-criar-interfaces-mobile-utilizando-flutter', @episode_fixture_audio_url, 2,
           '#54 Facilidade de criar interfaces mobile utilizando Flutter',
@@ -947,7 +946,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0979d3ab-9391-4545-854f-207c6d5a38fcflutter.jpg',
           '2020-10-26 00:00:00', '["flutter", "frameworks"]', 'published', 54, 13, 2750, 1188, '2020-10-26 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-55-um-pouco-sobre-devops-e-como-e-trabalhar-no-github-com-priscila-heller', @episode_fixture_audio_url, 2,
           '#55 Um pouco sobre DevOps e como é trabalhar no GitHub, com Priscila Heller',
@@ -957,7 +956,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/b96efe5b-8752-484c-b997-47272921ddcbgithub-devops.jpg',
           '2020-11-03 00:00:00', '["devops", "carreira github"]', 'published', 55, 10, 2738, 1188, '2020-11-03 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-56-linguagem-kotlin-com-micael-mota', @episode_fixture_audio_url, 2,
           '#56 Linguagem Kotlin com Micael Mota',
@@ -967,7 +966,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1d0e5a9a-ef66-4616-9a71-74dccee09c772ed2a49b-4e1e-4130-9beb-0a015f290138kotlin.jpg',
           '2020-11-25 00:00:00', '["kotlin", "frameworks"]', 'published', 56, 13, 2750, 1188, '2020-11-25 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-57-design-de-software-patterns-anemicos-e-clean-arquitecture', @episode_fixture_audio_url, 2,
           '#57 Design de Software, Patterns Anêmicos e Clean Arquitecture',
@@ -977,7 +976,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/bfa868cb-e270-4dc3-993c-0c164b8b7ed8design-software.jpg',
           '2020-12-06 06:50:49', '["design patterns", "clean code", "arquitetura de software"]', 'published', 57, 1, 2750, 1188, '2020-12-06 06:50:49', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-58-tudo-o-que-voce-precisa-saber-para-trabalhar-na-irlanda', @episode_fixture_audio_url, 2,
           '#58 Tudo o que você precisa saber para trabalhar na Irlanda"',
@@ -987,7 +986,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/2188e036-1cca-40e5-b9b9-4faf5645bb43trabalho-irlanda.jpg',
           '2020-12-20 08:10:51', '["carreira", "trabalho no exterior"]', 'published', 58, 4, 2750, 1188, '2020-12-20 08:10:51', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-59-entrevista-com-leticia-maine-chega-de-tretar-com-os-qas', @episode_fixture_audio_url, 2,
           '#59 Entrevista com Letícia Maine "Chega de tretar com os QAs"',
@@ -997,7 +996,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/c957bfc4-f4db-48da-b03b-7e3d836122fdleticia-maine.jpg',
           '2021-01-17 00:00:00', '["QA", "Quality engineer"]', 'published', 59, 25, 2750, 1188, '2021-01-17 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-60-bate-papo-com-diego-fernandes-empreender-programacao-e-rocketseat', @episode_fixture_audio_url, 2,
           '#60 Bate papo com Diego Fernandes: empreender, programação  e Rocketseat',
@@ -1007,7 +1006,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/6e1100f5-bb0c-4574-b322-a32b69428bf3diego-fernandes.jpg',
           '2021-02-01 05:10:00', '["tecnologia das empresas"]', 'published', 60, 24, 3180, 1347, '2021-02-01 05:10:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-61-chatbot-com-python', @episode_fixture_audio_url, 2,
           '#61 Chatbot com Python',
@@ -1017,7 +1016,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/9e092c09-1357-4236-9e1d-70e9f46ad03achat-python.jpg',
           '2021-02-14 00:00:00', '["chat bot", "python"]', 'published', 61, 28, 2748, 1203, '2021-02-14 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-62-entendo-o-funcionamento-do-sistemas-embarcados', @episode_fixture_audio_url, 2,
           '#62 Entendo o funcionamento do sistemas embarcados',
@@ -1027,7 +1026,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fe0ce9e7-0d26-4cdd-b448-871aeeaec8d7sistemas-embarcados.jpg',
           '2021-02-28 00:00:00', '["sistemas embarcados"]', 'published', 62, 16, 2750, 1188, '2021-02-28 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-63-mulheres-tecnologia-e-comunidades-vai-achando-que-e-facil', @episode_fixture_audio_url, 2,
           '#63 Mulheres, tecnologia e comunidades. Vai achando que é fácil!',
@@ -1037,7 +1036,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/da3cf4fd-7508-4762-aa04-00e454f8e52cmulheres-ti-part2.jpg',
           '2021-03-08 00:00:00', '["comunidades tecnologia", "mulheres na tecnologia"]', 'published', 63, 29, 2750, 1188, '2021-03-08 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-64-desenvolvimento-games-freelancer-e-mobile-ios-com-attekita', @episode_fixture_audio_url, 2,
           '#64 Desenvolvimento games, freelancer e mobile IOS com Attekita',
@@ -1047,7 +1046,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f8ecbbd9-00f8-49d0-b2b0-99ec6afc3e56entrevista-attekita.jpg',
           '2021-03-15 00:00:00', '["desenvolvimento modile", "IOS"]', 'published', 64, 20, 2865, 1237, '2021-03-15 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-65-ddd-e-outras-curiosidades-com-daniel-jesus', @episode_fixture_audio_url, 2,
           '#65 DDD e outras curiosidades com Daniel Jesus',
@@ -1057,7 +1056,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/54d48f28-a628-44c9-8c07-538ec7c1e3c7ddd-daniel-jesus.jpg',
           '2021-03-22 00:00:00', '["design patterns", "DDD"]', 'published', 65, 1, 2733, 1189, '2021-03-22 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-66-novidades-net-5-e-6-e-mercado-trabalho-com-andre-baltieri', @episode_fixture_audio_url, 2,
           '#66 Novidades .NET 5 e 6  e mercado trabalho com André Baltieri',
@@ -1067,7 +1066,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1ffb205c-703d-476e-b0b6-fcfd686bc2c0andre-baltieri.jpg',
           '2017-03-29 00:00:00', '["dotnet", "framework", "dotnet5"]', 'published', 66, 13, 2750, 1188, '2017-03-29 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-67-bioinformatica', @episode_fixture_audio_url, 2,
           '#67 Bioinformática',
@@ -1077,7 +1076,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/7f1d691c-c994-4cae-bac5-854932999d3bbio-informatica.jpg',
           '2021-04-05 05:50:00', '["ciência", "bioinformática"]', 'published', 67, 5, 2813, 1192, '2021-04-05 05:50:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-68-arquitetura-orientada-a-eventos-mensageria-e-outras-curiosidades', @episode_fixture_audio_url, 2,
           '#68 Arquitetura Orientada a Eventos, mensageria e outras curiosidades',
@@ -1087,7 +1086,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/c3bf295a-984e-42b9-b498-2a2c8e9c75bamensageria.jpg',
           '2021-04-12 00:00:00', '["arquitetura de software", "event driven design", "mensageria"]', 'published', 68, 1, 2909, 1272, '2021-04-12 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-69-episodio-dedicado-para-aqueles-apaixonados-por-cafe', @episode_fixture_audio_url, 2,
           '#69 Episódio dedicado para aqueles apaixonados por Café',
@@ -1097,7 +1096,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/8a4a6e72-bedc-4881-9d0b-14c94b035b62cafe.jpg',
           '2021-04-19 00:00:00', '["programas não técnico", "cafés"]', 'published', 69, 22, 2750, 1188, '2021-04-19 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-70-perfis-de-arquitetos-de-software-e-como-trabalham', @episode_fixture_audio_url, 2,
           '#70 Perfis de Arquitetos de Software e como trabalham',
@@ -1107,7 +1106,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f0fd623b-98d8-4158-aee5-d1fef9e299f8perfis-artquiteto.jpg',
           '2020-04-18 21:15:00', '["design patterns", "arquitetura de software"]', 'published', 70, 4, 2750, 1188, '2020-04-18 21:15:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-71-tudo-o-que-voce-precisa-saber-sobre-bitcoin', @episode_fixture_audio_url, 2,
           '#71 Tudo o que você precisa saber sobre Bitcoin',
@@ -1117,7 +1116,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f94437b4-48b5-4624-ba3b-cfe3055e5081bitcoin.jpg',
           '2021-05-09 00:00:00', '["bitcoin", "criptomoedas"]', 'published', 71, 27, 2750, 1188, '2021-05-09 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-72-o-que-devemos-levar-em-consideracao-antes-de-escolher-uma-cloud', @episode_fixture_audio_url, 2,
           '#72 O que devemos levar em consideração antes de escolher uma Cloud',
@@ -1127,7 +1126,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/880a9f14-4953-4d3d-8fdd-00e189aefe98cloud.jpg',
           '2021-05-10 06:00:00', '["cloud computing"]', 'published', 72, 6, 3002, 1399, '2021-05-10 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-73-skills-de-um-dev-backend-e-por-onde-comecar', @episode_fixture_audio_url, 2,
           '#73 Skills de um Dev Backend e por onde começar',
@@ -1137,7 +1136,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f6b29305-6bd4-44d2-b23d-0f57ebd0a58eskills.jpg',
           '2021-05-17 06:00:00', '["skills", "carreira", "backend"]', 'published', 73, 4, 2736, 1198, '2021-05-17 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-74-conhecendo-o-neo4j-com-jhonathan-soares', @episode_fixture_audio_url, 2,
           '#74 Conhecendo o Neo4J com Jhonathan Soares',
@@ -1147,7 +1146,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ce81fad7-5fdd-4468-ab99-bfaa3e72badaneo4j.jpg',
           '2021-05-31 05:40:00', '["banco de dados", "neo4j"]', 'published', 74, 3, 2786, 1224, '2021-05-31 05:40:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-75-vida-de-dev-no-mercado-bitcoin', @episode_fixture_audio_url, 2,
           '#75 Vida de Dev no Mercado Bitcoin',
@@ -1157,7 +1156,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/411fb46c-69c1-4a5d-8063-9cb944b9bc96dev-mercadobitcoin.jpg',
           '2021-06-14 06:00:00', '["tecnologia das empresas", "mercado bitcoin"]', 'published', 75, 24, 2894, 1147, '2021-06-14 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-76-tecnologias-por-tras-dos-meios-de-pagamentos-digitais-na-iugu', @episode_fixture_audio_url, 2,
           '#76  Tecnologias por trás dos meios de pagamentos digitais na Iugu',
@@ -1167,7 +1166,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/63df9dae-3e21-439a-8a39-c99570c5720fpagamentos-digitais.jpg',
           '2021-06-28 06:00:00', '["tecnologia das empresas", "iugu plataforma de pagamento"]', 'published', 76, 24, 2961, 1437, '2021-06-28 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-77-processamento-de-streams-com-apache-kafka', @episode_fixture_audio_url, 2,
           '#77 Processamento de streams com Apache Kafka',
@@ -1177,7 +1176,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/85e28551-d461-45cb-a059-820561bc71dakafka.jpg',
           '2019-07-12 06:00:00', '["ferramentas", "kafka"]', 'published', 77, 30, 2952, 1294, '2019-07-12 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-78-skills-de-um-dev-frontend-e-por-onde-comecar', @episode_fixture_audio_url, 2,
           '#78 Skills de um Dev Frontend e por onde começar',
@@ -1187,7 +1186,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/5407711c-6fd3-4807-b74c-b07435bdad3dfrontend.jpg',
           '2020-07-26 06:00:00', '["carreira", "skills", "frontend"]', 'published', 78, 4, 2750, 1188, '2020-07-26 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-79-o-que-e-maui-e-o-que-aconteceu-com-o-xamarin', @episode_fixture_audio_url, 2,
           '#79 O que é MAUI e o que aconteceu com o Xamarin?',
@@ -1197,7 +1196,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/0afc3111-a118-4c21-b908-8d86d58bbb8amaui.png',
           '2021-08-09 00:00:00', '["mobile", "maui"]', 'published', 79, 20, 2879, 1286, '2021-08-09 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-80-conhecendo-os-servicos-da-aws-e-como-utilizar-para-seus-projetos', @episode_fixture_audio_url, 2,
           '#80 Conhecendo os serviços da AWS e como utilizar para seus projetos',
@@ -1207,7 +1206,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/a1c13036-9d1d-4e2f-ab84-fb2d2ef4e7ccaws-servicos.jpg',
           '2021-08-23 06:00:00', '["cloud", "AWS"]', 'published', 80, 6, 2773, 1168, '2021-08-23 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-81-como-surgiu-papodev-conteudos-que-ajudam-iniciantes-em-ti-com-isadora-stangarlin', @episode_fixture_audio_url, 2,
           '#81 Como surgiu PapoDev? Conteúdos que ajudam iniciantes em TI com  Isadora Stangarlin',
@@ -1217,7 +1216,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/02ba7a16-c47b-4a8a-bcc1-20e92e283a88isadora-stangarlin.jpg',
           '2021-09-06 06:00:00', '["entrevista"]', 'published', 81, 1, 2639, 1105, '2021-09-06 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-82-carreira-net-em-portugal-com-daniel-jesus', @episode_fixture_audio_url, 2,
           '#82 Carreira .NET em Portugal com Daniel Jesus',
@@ -1227,7 +1226,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1e8afb8d-0a28-4491-a638-d48254ef3848carreira-portugal.jpg',
           '2021-09-22 06:00:00', '["carreira", "desenvolvedor dotnet em Portugal"]', 'published', 82, 4, 2822, 1124, '2021-09-22 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-83-streaming-e-o-modelo-de-distribuicao-de-conteudos-over-the-top', @episode_fixture_audio_url, 2,
           '#83  Streaming e o modelo de distribuição de conteúdos Over The Top',
@@ -1237,7 +1236,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/c132fb8a-d414-4ea5-9f04-d5a43dab52fastreaming-business.jpg',
           '2021-10-10 06:00:00', '["streaming", "mercado streamming"]', 'published', 83, 23, 2730, 1035, '2021-10-10 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-84-entenda-o-que-e-o-apache-nifi', @episode_fixture_audio_url, 2,
           '#84 Entenda o que é o Apache Nifi',
@@ -1247,7 +1246,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/baa43c21-f87e-4dc5-9dee-49fff4db2aa5nifi.jpg',
           '2018-03-26 06:00:00', '["ferramentas", "arquitetura de software"]', 'published', 84, 30, 2863, 1180, '2018-03-26 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-85-carreira-internacional-com-tana-storani-seja-visto-pelas-empresas-internacionais', @episode_fixture_audio_url, 2,
           '#85 Carreira Internacional  com Tana Storani - seja visto pelas empresas internacionais',
@@ -1257,7 +1256,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/f8c0649b-dd70-4834-8343-aa13ae0281cfcarreira-internacional.jpg',
           '2021-11-08 06:00:00', '["carreira internacional"]', 'published', 85, 4, 3099, 1208, '2021-11-08 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-86-rest-versus-grpc-saiba-tudo-sobre-a-performance-do-grpc-e-http2', @episode_fixture_audio_url, 2,
           '#86 REST versus GRPC. Saiba tudo sobre a performance do GRPC e HTTP2',
@@ -1267,7 +1266,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/2574a8a5-97b3-431d-88de-84e82ff491b7grpc.jpg',
           '2021-11-22 06:00:00', '["ferramentas", "GRPC"]', 'published', 86, 1, 2796, 1233, '2021-11-22 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-87-construindo-bibliotecas-robustas-utilizando-clean-code-e-clean-architecture-com-python', @episode_fixture_audio_url, 2,
           '#87 Construindo bibliotecas robustas utilizando Clean Code e Clean Architecture com Python',
@@ -1277,7 +1276,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/2d8d446d-143a-45f2-b71d-0b8735609faaclean-code-python.jpg',
           '2021-12-06 06:00:00', '["arquiteture", "patterns", "clean code"]', 'published', 87, 1, 2764, 1311, '2021-12-06 06:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-88-formacao-tecnologica-o-que-esperar-de-uma-graduacao-ou-bootcamp-para-carreira-tech', @episode_fixture_audio_url, 2,
           '#88 Formação tecnológica - O que esperar de uma graduação ou bootcamp para carreira tech',
@@ -1315,7 +1314,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/formacao-tecnologica.jpg',
           '2020-04-18 21:15:00', '["carreira", "formação tecnológica"]', 'published', 88, 4, 2086, 1118, '2020-04-18 21:15:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-89-serverless', @episode_fixture_audio_url, 2,
           '#89 Serverless',
@@ -1354,7 +1353,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/serverless.jpg',
           '2022-02-24 07:30:00', '["desenvolvimento de softwares", "conceitos"]', 'published', 89, 30, 2060, 1001, '2022-02-24 07:30:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-90-metodologia-agil-o-que-e-e-como-implementar', @episode_fixture_audio_url, 2,
           '#90 Metodologia Ágil - O que é e como implementar',
@@ -1397,7 +1396,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/447f67ac-3367-492d-9024-b799efe5f29emetodos-ageis.jpg',
           '2020-02-07 05:30:01', '["Metodologia Ágil", "scrum"]', 'published', 90, 31, 2043, 874, '2020-02-07 05:30:01', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-91-progkids-a-importancia-do-ensino-da-programacao-para-criancas-e-jovens', @episode_fixture_audio_url, 2,
           '#91 ProgKids - A importância do ensino da programação para crianças e jovens',
@@ -1432,7 +1431,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fffb0bd7-b647-47a7-99d2-7e1994c1de93fred-beneti.jpg',
           '2020-02-27 07:30:01', '["entrevista"]', 'published', 91, 12, 100, 100, '2020-02-27 07:30:01', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-92-big-data-mudando-nossas-vidas-e-transformando-negocios-com-big-data-corp', @episode_fixture_audio_url, 2,
           '#92 Big Data mudando nossas vidas e transformando negócios com Big Data Corp',
@@ -1465,7 +1464,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/50654b21-e3ba-45a0-8282-2284baceb5fcbig-data.jpg',
           '2017-10-07 06:38:40', '["big data", "tratamento de dados"]', 'published', 92, 3, 1970, 839, '2017-10-07 06:38:40', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-93-o-que-e-devsecops', @episode_fixture_audio_url, 2,
           '#93 O que é DevSecOps?',
@@ -1499,7 +1498,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/12ca67b1-5f3a-4276-a28e-b9682304739bdevsecops.jpg',
           '2022-03-23 08:50:00', '["devsecops", "devops", "cibersecurity"]', 'published', 93, 10, 1982, 833, '2022-03-23 08:50:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-94-voce-sabe-o-que-e-faas-e-baas', @episode_fixture_audio_url, 2,
           '#94 Você sabe o que é Faas e Baas?',
@@ -1530,7 +1529,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/77723519-14f5-4b88-9755-692b8a1362b7faasbaas.jpg',
           '2022-04-04 00:00:00', '["FAAS", "BAAS", "computação em nuvem"]', 'published', 94, 6, 2012, 906, '2022-04-04 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-95-entrevista-com-letticia-nicoli-ci-cd-mobile-engenharia-de-software-e-carreiras', @episode_fixture_audio_url, 2,
           '#95 Entrevista com Letticia Nicoli - CI/CD mobile, Engenharia de Software e carreiras',
@@ -1568,7 +1567,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/leticia-nicoli40fb8dbb-baf8-4cb3-95f6-19eab0d2a38a.jpg',
           '2022-04-19 00:00:00', '["mobile", "CICD mobile"]', 'published', 95, 20, 1871, 797, '2022-04-19 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-96-como-funciona-o-machine-learning-na-astronomia', @episode_fixture_audio_url, 2,
           '#96 Como funciona o Machine Learning na Astronomia?',
@@ -1607,7 +1606,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/machine-learning-astronomia0433cc33-29ed-4890-83a0-de36bb493d88.jpg',
           '2022-05-02 00:00:00', '["machine learning", "astronomia"]', 'published', 96, 18, 1927, 739, '2022-05-02 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-97-diversidade-na-area-tech', @episode_fixture_audio_url, 2,
           '#97 Diversidade na área Tech',
@@ -1642,7 +1641,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/32cc22a6-56aa-4f69-9b99-ee3f6dc29bcfdiversidade.jpg',
           '2022-05-16 00:00:00', '["programas não técnico", "diversidade"]', 'published', 97, 22, 1807, 749, '2022-05-16 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-98-acessibilidade-os-desafios-e-o-dia-a-dia-de-um-desenvolvedor-cego', @episode_fixture_audio_url, 2,
           '#98 Acessibilidade - Os desafios e o dia a dia de um desenvolvedor cego',
@@ -1676,7 +1675,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/71475d0b-5185-46b6-ac7c-f157f715117facessibilidade.jpg',
           '2022-05-30 00:00:00', '["programas não técnico", "acessibilidade"]', 'published', 98, 22, 1895, 805, '2022-05-30 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-99-nodejs-stack-frameworks-e-aplicacoes-robustas', @episode_fixture_audio_url, 2,
           '#99 NodeJS: Stack, frameworks e aplicações robustas',
@@ -1710,7 +1709,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/nodejs.jpg',
           '2022-06-13 00:00:00', '["frameworks", "nodejs"]', 'published', 99, 13, 1963, 815, '2022-06-13 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-100-semana-qa-challenge-na-avenue', @episode_fixture_audio_url, 2,
           '#100 Semana QA Challenge  na Avenue',
@@ -1769,7 +1768,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/qa-challenge.jpg',
           '2022-06-27 00:00:00', '["tecnologia das empresas", "QA", "Avenue"]', 'published', 100, 24, 1538, 749, '2022-06-27 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-101-mobile-devops', @episode_fixture_audio_url, 2,
           '#101 Mobile DevOps',
@@ -1806,7 +1805,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devops-mobile.jpg',
           '2022-07-04 00:00:00', '["mobile", "devops", "CICD"]', 'published', 101, 11, 1859, 801, '2022-07-04 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-102-devs-e-empreendedores-com-andre-baltieri', @episode_fixture_audio_url, 2,
           '#1 Devs e Empreendedores com André Baltieri',
@@ -1838,7 +1837,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-episodios-dev-empreendedor.jpg',
           '2022-07-11 00:00:00', '["devs e empreendedores", "André Baltieri"]', 'published', 102, 9, 1811, 766, '2022-07-11 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-103-o-trabalho-do-security-engineer-ataques-virus-e-certificacoes', @episode_fixture_audio_url, 2,
           '#102 O trabalho do Security Engineer - ataques, vírus e certificações',
@@ -1876,7 +1875,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/cybersecurity.jpg',
           '2022-07-25 01:00:00', '["cybersecurity", "segurança da informação"]', 'published', 103, 7, 1880, 852, '2022-07-25 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-103-open-bank-e-open-finance', @episode_fixture_audio_url, 2,
           '#103 Open Bank e Open Finance',
@@ -1906,7 +1905,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/open-bank.jpg',
           '2022-08-01 00:00:00', '["open banking", "open finance"]', 'published', 103, 32, 1748, 866, '2022-08-01 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-105-vazamento-de-dados-ahirton-lopes', @episode_fixture_audio_url, 2,
           '#104 Vazamento de Dados - Ahirton Lopes',
@@ -1946,7 +1945,7 @@ VALUES(
           '2022-08-15 00:00:00', '["vazamento de dados", "data leak"]', 'published', 105, 32, 1867, 827, '2022-08-15 00:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-106-projetos-open-source-italo-jose', @episode_fixture_audio_url, 2,
           '#105 Projetos Open Source - Italo José',
@@ -1981,7 +1980,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/projetos-open-source.jpg',
           '2022-08-23 00:00:00', '["open source"]', 'published', 106, 21, 1979, 854, '2022-08-23 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-107-entrevista-com-rodrigo-branas', @episode_fixture_audio_url, 2,
           '#106 Entrevista com Rodrigo Branas',
@@ -2018,7 +2017,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/rodrigo-branas.jpg',
           '2022-09-05 00:00:00', '["arquitetura de software", "clean architecture", "arquitetura hexagonal"]', 'published', 107, 1, 1933, 794, '2022-09-05 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-108-ecossistema-java-com-ana-neri', @episode_fixture_audio_url, 2,
           '#107 Ecossistema Java com Ana Neri',
@@ -2051,7 +2050,7 @@ VALUES(
           '2022-09-19 00:00:00', '["ecossistema java", "linguagem de programação"]', 'published', 108, 17, 1924, 830, '2022-09-19 00:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-109-inclusao-e-acessibilidade-como-e-o-trabalho-de-uma-qa-cega', @episode_fixture_audio_url, 2,
           '#108 - Inclusão e Acessibilidade - como é o trabalho de uma QA cega',
@@ -2092,7 +2091,7 @@ VALUES(
           '2022-10-03 00:00:00', '["QE", "QA", "acessibilidade"]', 'published', 109, 25, 1660, 707, '2022-10-03 00:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-110-dados-esportivos-da-globo-com-a-dev-larissa-rodrigues', @episode_fixture_audio_url, 2,
           '#109 Dados Esportivos da Globo - Com a Dev Larissa Rodrigues',
@@ -2124,7 +2123,7 @@ VALUES(
 
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-111-devs-e-empreendedores-com-alan-araujo', @episode_fixture_audio_url, 2,
           '#2 Devs e Empreendedores com Alan Araujo',
@@ -2159,7 +2158,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/d3737fc8-0088-4c90-9f6c-15af46edca66modelo-capa-episodios-dev-empreendedor-2.jpg',
           '2022-10-31 00:00:00', '["devs e empreendedores", "Alan Araújo"]', 'published', 111, 9, 1665, 727, '2022-10-31 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-112-processamento-de-linguagem-natural-cases-da-globo-leonardo-ribeiro', @episode_fixture_audio_url, 2,
           '#110 Processamento de Linguagem Natural cases da Globo - Leonardo Ribeiro',
@@ -2192,7 +2191,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/cfb3b681-be4c-4a5c-bca2-e54d666590eemachine-learning.jpg',
           '2022-11-14 00:00:00', '["machine learning", "processamento de linguagem natural"]', 'published', 112, 18, 1759, 795, '2022-11-14 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-113-vida-de-dev-front-no-netflix-por-willian-martins', @episode_fixture_audio_url, 2,
           '#111 Vida de Dev Front no Netflix por Willian Martins',
@@ -2225,7 +2224,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/b5d21d29-80d8-407e-8b1c-b198420ab872entrevista-willian-martins.jpg',
           '2022-11-28 00:00:00', '["carreira", "frontend", "William Martins", "Netflix"]', 'published', 113, 24, 1770, 771, '2022-11-28 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-113-live-streaming-da-globo-com-lais-lima', @episode_fixture_audio_url, 2,
           '#112 Live Streaming da Globo com Lais Lima',
@@ -2259,7 +2258,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fcdf134c-6b51-4a7e-a40a-d0265c770dc9live-streaming.jpg',
           '2022-12-16 00:00:00', '["streaming", "Globo", "Lais Lima"]', 'published', 113, 23, 1976, 728, '2022-12-16 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-115-devs-e-empreendedores-com-joao-carrilho', @episode_fixture_audio_url, 2,
           '#3 Devs e Empreendedores com João Carrilho',
@@ -2294,7 +2293,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/1d94da38-d3fb-4949-a01e-8adaa8047a69modelo-capa-episodios-dev-empreendedor-3.jpg',
           '2023-01-23 00:00:00', '["devs e empreendedores", "João Carrilho"]', 'published', 115, 9, 1607, 671, '2023-01-23 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-116-design-docs-e-rfc-syngenta-digital', @episode_fixture_audio_url, 2,
           '#113 Design Docs e RFC - Syngenta Digital',
@@ -2333,7 +2332,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/syngenta-digital-design-docs.jpg',
           '2023-02-14 00:00:00', '["Design Docs e RFC", "tecnologia das empresas", "Syngenta Digital"]', 'published', 116, 24, 1634, 699, '2023-02-14 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-117-dissecando-chatgpt-conhecendo-a-maravilha-da-ia', @episode_fixture_audio_url, 2,
           '#114 Dissecando ChatGpt - conhecendo a maravilha da IA',
@@ -2365,7 +2364,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/chatgpt.jpg',
           '2023-02-27 00:00:00', '["IA", "chatgpt"]', 'published', 117, 32, 6872, 734, '2023-02-27 00:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-118-desenvolvimento-seguro', @episode_fixture_audio_url, 2,
           '#115 Desenvolvimento Seguro',
@@ -2375,7 +2374,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/desenvolvimento-seguro.jpg',
           '2023-03-13 07:10:00', '["desenvolvimento seguro", "cybersecurity"]', 'published', 118, 1, 1572, 704, '2023-03-13 07:10:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-119-pensar-cientificamente-o-trabalho-de-climatologia-com-karina-lima', @episode_fixture_audio_url, 2,
           '#1 Pensar Cientificamente -  O trabalho de Climatologia com Karina Lima',
@@ -2385,7 +2384,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-ciencia.jpg',
           '2023-03-27 01:00:00', '["ciência", "climatologia"]', 'published', 119, 5, 1496, 703, '2023-03-27 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-121-mudanca-de-stack-e-o-mercado-de-trabalho-para-os-devs', @episode_fixture_audio_url, 2,
           '#116 Mudança de Stack e o mercado de trabalho para os Devs',
@@ -2418,7 +2417,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mudanca-stack.jpg',
           '2022-10-31 00:00:00', '["carreira", "mudança de stack", "linguagens de programação", "frameworks"]', 'published', 121, 32, 1577, 735, '2023-04-03 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-121-pensar-cientificamente-astroquimica', @episode_fixture_audio_url, 2,
           '#2 Pensar Cientificamente - Astroquímica',
@@ -2452,7 +2451,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-ciencia-2.jpg',
           '2023-04-16 01:00:00', '["ciência", "astroquímica"]', 'published', 121, 5, 1548, 755, '2023-04-16 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-122-linguagem-delphi-com-armando-neto', @episode_fixture_audio_url, 2,
           '#117 Linguagem Delphi - com Armando Neto',
@@ -2462,7 +2461,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/linguagem-delphi.jpg',
           '2023-04-24 01:00:00', '["linguagens de programação", "Delphi"]', 'published',122, 1, 1804, 869, '2023-04-24 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-123-pensar-cientificamente-fisica-computacional-com-julia-marcolan', @episode_fixture_audio_url, 2,
           '#3 Pensar Cientificamente - Física Computacional com Julia Marcolan',
@@ -2472,7 +2471,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-ciencia-3.jpg',
           '2023-05-16 01:00:00', '["ciência", "computação quântica"]', 'published', 123, 5, 1534, 777, '2023-05-16 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-124-observabilidade-com-angelo-belchior-e-tiago-aguiar', @episode_fixture_audio_url, 2,
           '#118 Observabilidade com Angelo Belchior e Tiago Aguiar',
@@ -2482,7 +2481,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/observabilidade.jpg',
           '2023-05-29 01:00:00', '["observabilidade", "monitoramento"]', 'published', 124, 32, 1448, 682, '2023-05-29 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-125-a-web-3-0-com-daniel-cukier', @episode_fixture_audio_url, 2,
           '#119  A Web 3.0  com Daniel  Cukier',
@@ -2492,7 +2491,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/web3.0.jpg',
           '2023-06-12 01:00:00', '["web 3.0", "internet", "Daniel Cukier"]', 'published', 125, 32, 1456, 680, '2023-06-12 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-126-interview-with-oren-eini-ceo-of-ravendb', @episode_fixture_audio_url, 2,
           '#120 Interview with Oren Eini CEO of RavenDB',
@@ -2502,7 +2501,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ravendb-update.jpg',
           '2023-07-02 11:47:00', '["banco de dados", "RavenDB"]', 'published', 126, 3, 1413, 703, '2023-07-02 11:47:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-127-a-vida-de-um-gestor-de-tecnologia-em-dublin-rodrigo-mastini', @episode_fixture_audio_url, 2,
           '#121 A vida de um gestor de tecnologia em Dublin - Rodrigo Mastini',
@@ -2512,7 +2511,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/entrevista-rodrigo-mastini.jpg',
           '2023-07-17 01:00:00', '["carreira", "Rodrigo Mastini"]', 'published', 127, 4, 1316, 645, '2023-07-17 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-128-ravendb-part2-com-daniel-jesus', @episode_fixture_audio_url, 2,
           '#122 RavenDB part2 com Daniel Jesus',
@@ -2522,7 +2521,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/certo.jpg',
           '2023-07-31 01:00:00', '["Banco de dados", "RavenDB"]', 'published', 128, 3, 1255, 670, '2023-07-31 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-129-dev-full-cycle-com-wesley-willians', @episode_fixture_audio_url, 2,
           '#123 Dev Full Cycle com Wesley Willians',
@@ -2532,7 +2531,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fullcycle.jpg',
           '2023-08-07 01:00:00', '["Dev Full Cycle", "CICD", "engenharia de software", "Wesley Willians"]', 'published', 129, 32, 1428, 656, '2023-08-07 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-130-real-digital-com-marcelo-queiroz', @episode_fixture_audio_url, 2,
           '#124 Real Digital com Marcelo Queiroz',
@@ -2564,7 +2563,7 @@ VALUES(
           '2023-08-21 01:00:00', '["real digital", "Marcelo Queiroz"]', 'published', 130, 32, 1301, 670, '2023-08-21 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-131-carreira-em-seguranca-da-informacao-com-daniel-dalalana', @episode_fixture_audio_url, 2,
           '#125 Carreira em Segurança da Informação com Daniel Dalalana',
@@ -2600,7 +2599,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/seguranca-informacao.jpg',
           '2023-09-04 07:30:00', '["segurança da informação", "Daniel Dalalana"]', 'published', 131, 7, 1387, 630, '2023-09-04 07:30:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-132-o-que-sao-e-como-utilizar-os-prompts-do-gpt', @episode_fixture_audio_url, 2,
           '#126 O que são e como utilizar os Prompts do GPT',
@@ -2610,7 +2609,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/prompts-gpt.jpg',
           '2023-09-18 01:00:00', '["prompts GPT", "Henrique Eduardo"]', 'published', 132, 30, 1364, 695, '2023-09-18 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-133-evolucao-na-carreira-dev-e-uso-consciente-das-ias-com-roberta-arcoverde-e-thamirys-gameiro', @episode_fixture_audio_url, 2,
           '#127 Evolução na Carreira Dev e uso consciente das IAs - com Roberta Arcoverde e Thamirys Gameiro',
@@ -2648,7 +2647,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/aprendizado-evolucao-devs.jpg',
           '2023-09-25 06:30:00', '["carreira", "desenvolvedor de software"]', 'published', 133, 4, 2118, 664, '2023-09-25 06:30:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-134-cdn-e-arquitetura-distribuida', @episode_fixture_audio_url, 2,
           '#128 CDN e Arquitetura Distribuída',
@@ -2658,7 +2657,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/cdn.jpg',
           '2023-10-09 01:00:00', '["CDN", "Arquitetura Distribuída"]', 'published', 134, 32, 1331, 667, '2023-10-09 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-135-os-impactos-do-deep-fake-com-ahirton-lopes', @episode_fixture_audio_url, 2,
           '#129 Os impactos do Deep Fake com  Ahirton Lopes',
@@ -2668,7 +2667,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/deep-fake.jpg',
           '2023-10-16 01:00:00', '["machine learning", "deep fake", "Ahirton Lopes"]', 'published', 135, 18, 1449, 739, '2023-10-16 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-136-an-interview-with-dejan-milicic-ai-ml-model-with-ravendb-open-source-projects-and-hard-skills', @episode_fixture_audio_url, 2,
           '#130 An Interview with Dejan Milicic - AI/ML Model with RavenDB, Open-source projects and Hard Skills',
@@ -2678,7 +2677,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/interview-djan-milicic.jpg',
           '2023-10-30 01:00:00', '["banco de dados", "AI/ML RavenDB"]', 'published', 136, 3, 1307, 649, '2023-10-30 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-137-devrel-criacao-de-conteudo-e-carreira-tech-com-gabs-ferreira', @episode_fixture_audio_url, 2,
           '#131 DevRel,  Criação de Conteúdo e Carreira Tech com Gabs Ferreira',
@@ -2688,7 +2687,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/entrevsita-gabs.jpg',
           '2023-11-04 01:00:00', '["carreira", "Dev Rel", "Gabs Ferreira"]', 'published', 137, 4, 1267, 666, '2023-11-04 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-138-devs-e-empreendedores-com-igor-halfeld', @episode_fixture_audio_url, 2,
           '#4 Devs e Empreendedores com Igor Halfeld',
@@ -2722,7 +2721,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-episodios-dev-empreendedor-4.jpg',
           '2023-11-20 01:00:00', '["Dev empreendedores", "Igor Halfeld"]', 'published', 138, 9, 1314, 704, '2023-11-20 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-139-tecnologia-e-lideranca-de-software-na-nasa-a-ceo-da-minha-startup-ludmila-pontremolez', @episode_fixture_audio_url, 2,
           '#132 Tecnologia e Liderança: De Software na NASA à CEO da Minha Startup - Ludmila Pontremolez',
@@ -2753,7 +2752,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/entrevista-ludmila.jpg',
           '2023-12-12 01:00:00', '["entrevista", "tecnlogia e liderança", "Ludmila Pontremolez"]', 'published', 139, 5, 1455, 594, '2023-12-12 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-140-devs-e-empreendedores-com-giulia-bordignon', @episode_fixture_audio_url, 2,
           '#5 Devs  e Empreendedores com Giulia Bordignon',
@@ -2763,7 +2762,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-episodios-dev-empreendedor-5.jpg',
           '2024-01-08 01:00:00', '["devs e empreendedores", "Giulia Bordignon"]', 'published', 140, 9, 1274, 623, '2024-01-08 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-141-elevando-o-nivel-performance-e-escalabilidade-desvendadas-com-italo-jose', @episode_fixture_audio_url, 2,
           '#133 Elevando o Nível: Performance e Escalabilidade Desvendadas com Italo Jose',
@@ -2773,7 +2772,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/high-performance.jpg',
           '2024-01-29 01:00:00', '["performance", "escalabilidade", "Italo Jose"]', 'published', 141, 32, 1311, 601, '2024-01-29 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-142-arquitetura-limpa-construindo-aplicacoes-do-jeito-certo', @episode_fixture_audio_url, 2,
           '#134 Arquitetura Limpa: Construindo Aplicações do Jeito Certo',
@@ -2783,7 +2782,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/arquitetura-padroes-projeto.jpg',
           '2024-02-12 01:00:00', '["arquitetura limpa", "Angelo Belchior", "Daniel Jesus", "Tiago Aguiar"]', 'published', 142, 1, 1400, 556, '2024-02-12 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-143-mudanca-de-stack-parte', @episode_fixture_audio_url, 2,
           '#135 Mudança de Stack Parte ||',
@@ -2793,7 +2792,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mudanca-stack-p2.jpg',
           '2024-02-26 01:00:00', '["carreira", "mudança de stack part II"]', 'published', 143, 4, 1367, 604, '2024-02-26 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-144-devs-e-empreendedores-com-christopher-ribeiro', @episode_fixture_audio_url, 2,
           '#6 Devs e Empreendedores com Christopher Ribeiro',
@@ -2824,7 +2823,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/dev-empreendedor.jpg',
           '2024-03-13 01:00:00', '["devs e empreendedores", "Christopher Ribeiro"]', 'published', 144, 9, 1163, 690, '2024-03-13 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-145-devops-automacao-cultura-responsabilidade-e-aplicacoes-complexas', @episode_fixture_audio_url, 2,
           '#136 DevOps - Automação, Cultura, Responsabilidade e Aplicações Complexas',
@@ -2834,7 +2833,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devops.jpg',
           '2024-03-18 01:00:00', '["devops", "automação", "Amaury Borges"]', 'published', 145, 10, 1945, 683, '2024-03-18 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-146-conceitos-essenciais-que-voce-precisa-saber-sobre-arquitetura-orientada-a-eventos', @episode_fixture_audio_url, 2,
           '#137 Conceitos essenciais que você precisa saber sobre Arquitetura Orientada a Eventos',
@@ -2844,7 +2843,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/arquitetura-eventos.jpg',
           '2024-04-01 01:00:00', '["arquitetura orientada a eventos", "Arthur Costa", "Reginaldo Barros"]', 'published', 146, 1, 1646, 638, '2024-04-01 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-147-building-resilient-systems-availability-scalability-and-devops-with-dejan-milicic', @episode_fixture_audio_url, 2,
           '#138 Building Resilient Systems: Availability, Scalability, and DevOps with Dejan Milicic',
@@ -2854,7 +2853,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/resilient-system.jpg',
           '2024-04-08 01:00:00', '["observability", "Building Resilient Systems"]', 'published', 147, 10, 2026, 600, '2024-04-08 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-148-devs-e-empreendedores-com-ariadne-alcantara', @episode_fixture_audio_url, 2,
           '#7 Devs e Empreendedores com Ariadne Alcântara',
@@ -2864,7 +2863,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/dev-empreendedor-7.jpg',
           '2024-04-22 01:00:00', '["devs e empreendedores", "Ariadne Alcântara"]', 'published', 148, 9, 2203, 594, '2024-04-22 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-149-agilidade-ampliada-como-a-ia-esta-transformando-equipes-ageis', @episode_fixture_audio_url, 2,
           '#139 Agilidade Ampliada: Como a IA Está Transformando Equipes Ágeis',
@@ -2874,7 +2873,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/metodologia-agil-ia.jpg',
           '2024-04-29 01:00:00', '["metologia ágil", "scrum"]', 'published', 149, 32, 1397, 588, '2024-04-29 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-150-de-open-source-a-desenvolvedor-explorando-bun-vs-node-js-com-ciro-spaciari', @episode_fixture_audio_url, 2,
           '#140 De Open Source a Desenvolvedor: Explorando Bun vs. Node.js com Ciro Spaciari',
@@ -2907,7 +2906,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/bun.jpg',
           '2024-05-06 07:00:00', '["frameworks", "bun", "nodejs"]', 'published', 150, 13, 1719, 560, '2024-05-06 07:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-151-trabalho-remoto-profissional-do-futuro-e-mercado-de-trabalho-com-rafael-miranda', @episode_fixture_audio_url, 2,
           '#141 Trabalho Remoto, Profissional do Futuro e Mercado de Trabalho Com Rafael Miranda',
@@ -2917,7 +2916,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/trabalho-remoto.jpg',
           '2024-05-27 01:00:00', '["temas não técnicos", "trabalho remoto"]', 'published', 151, 22, 1433, 573, '2024-05-27 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-152-devs-e-empreendedores-com-alexia-kattah', @episode_fixture_audio_url, 2,
           '#8 Devs e Empreendedores com Alexia Kattah',
@@ -2956,7 +2955,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/dev-empreendedor-8.jpg',
           '2024-06-03 01:00:00', '["devs e empreendedores", "Alexia Kattah"]', 'published', 152, 9, 1324, 580, '2024-06-03 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-153-decolando-com-sua-startup-dicas-essenciais-para-crescimento-rapido', @episode_fixture_audio_url, 2,
           '#142 Decolando com sua Startup: Dicas Essenciais para Crescimento Rápido',
@@ -2994,7 +2993,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/alavancando-startups.jpg',
           '2024-06-10 01:00:00', '["startups"]', 'published', 153, 14, 1924, 625, '2024-06-10 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-154-desenvolvedor-de-sucesso-crescendo-automatizando-e-aprendendo', @episode_fixture_audio_url, 2,
           '#143 Desenvolvedor de Sucesso: Crescendo, Automatizando e Aprendendo',
@@ -3004,7 +3003,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/programadores-bkp.jpg',
           '2024-06-24 01:00:00', '["carreira", "desenvolvedor de software"]', 'published', 154, 4, 2071, 617, '2024-06-24 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-155-desvendando-os-ecossistemas-de-pagamentos-e-os-desafios-do-baas-com-danilo-assis', @episode_fixture_audio_url, 2,
           '#144 Desvendando os Ecossistemas de Pagamentos e os Desafios do BaaS com Danilo Assis',
@@ -3014,7 +3013,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ecossistemas-pagamento.jpg',
           '2024-07-08 01:00:00', '["ecossistemas de pagamento", "BaaS"]', 'published', 155, 32, 1352, 561, '2024-07-08 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-156-imensidao-de-dados-explorando-o-universo-do-big-data', @episode_fixture_audio_url, 2,
           '#145 Imensidão de Dados: Explorando o Universo do Big Data',
@@ -3049,7 +3048,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/big-data.jpg',
           '2024-07-23 01:00:00', '["big data", "Brian Monteiro"]', 'published', 156, 3, 1218, 559, '2024-07-23 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-157-eficiencia-e-adaptabilidade-explorando-clojure-e-lsp-com-eric-dallo', @episode_fixture_audio_url, 2,
           '#146 Eficiência e Adaptabilidade: Explorando Clojure e LSP com Eric Dallo',
@@ -3091,7 +3090,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/clojure.jpg',
           '2024-08-05 01:00:00', '["linguagem de programação", "Clojure", "LSP"]', 'published', 157, 17, 1358, 621, '2024-08-05 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-158-por-dentro-dos-ataques-hackers-analises-profundas-com-julio-fort', @episode_fixture_audio_url, 2,
           '#147 Por Dentro dos Ataques Hackers: Análises Profundas com Julio Fort',
@@ -3128,7 +3127,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/ataques-hackers.jpg',
           '2024-08-19 01:00:00', '["cybersecurity", "hackers"]', 'published', 158, 7, 1277, 612, '2024-08-19 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-159-inclusao-digital-na-pratica-o-impacto-transformador-do-campinho-digital', @episode_fixture_audio_url, 2,
           '#148 Inclusão Digital na Prática: O Impacto Transformador do Campinho Digital',
@@ -3164,7 +3163,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/campinho-digital.jpg',
           '2024-09-02 01:00:00', '["programas não técnicos", "inclusão digital"]', 'published', 159, 22, 1014, 546, '2024-09-02 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-160-uma-breve-explicacao-sobre-time-series-database', @episode_fixture_audio_url, 2,
           '#149 Uma breve explicação sobre Time-Series Database?',
@@ -3204,7 +3203,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/timeseries-database-148.jpg',
           '2024-09-17 01:00:00', '["banco de dados", "Time-Series Database"]', 'published', 160, 3, 981, 670, '2024-09-17 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-161-explorando-a-criacao-de-jogos-de-storytelling-a-game-design', @episode_fixture_audio_url, 2,
           '#150 Explorando a Criação de Jogos: De Storytelling a Game Design',
@@ -3241,7 +3240,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/storytelling-games.jpg',
           '2024-09-30 01:00:00', '["games", "storytelling", "game design"]', 'published', 161, 15, 1061, 594, '2024-09-30 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-162-ciberseguranca-em-acao-descubra-a-vanguarda-tecnologica-da-crowdstrike', @episode_fixture_audio_url, 2,
           '#151 Cibersegurança em Ação: Descubra a Vanguarda Tecnológica da CrowdStrike',
@@ -3284,7 +3283,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/crowdstrike2.jpg',
           '2024-10-14 01:00:00', '["tecnologia das empresas", "crowdstrike"]', 'published', 162, 24, 1187, 573, '2024-10-14 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-163-aplicacoes-escalaveis-na-black-friday', @episode_fixture_audio_url, 2,
           '#152 Aplicações Escaláveis na Black Friday',
@@ -3336,7 +3335,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/blackfriday.jpg',
           '2024-10-28 01:00:00', '["aplicações escaláveis", "ecommerce", "black friday", "Builders"]', 'published', 163, 32, 1156, 589, '2024-10-28 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-164-aplicacoes-legadas-discussao-sobre-refatoracao-como-estrategia-de-negocio', @episode_fixture_audio_url, 2,
           '#153 Aplicações Legadas: Discussão sobre Refatoração como Estratégia de Negócio',
@@ -3399,7 +3398,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/aplicacoes-legadas.jpg',
           '2024-12-23 01:00:00', '["aplicações legadas", "refatoração"]', 'published', 164, 32, 1041, 520, '2024-12-23 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-165-os-desafios-das-arquiteturas-distribuidas', @episode_fixture_audio_url, 2,
           '#154 Os Desafios das Arquiteturas Distribuídas',
@@ -3438,7 +3437,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/arquitetura-distribuida.jpg',
           '2025-01-13 01:00:00', '["arquitetura distribuída", "sistemas distribuídos"]', 'published', 165, 1, 952, 529, '2025-01-13 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-166-iot-e-o-futuro-digital-tracando-o-caminho-para-2025', @episode_fixture_audio_url, 2,
           '#155 IoT e o Futuro Digital: Traçando o Caminho para 2025',
@@ -3481,7 +3480,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/iot-ia.jpg',
           '2025-02-03 01:00:00', '["iot"]', 'published', 166, 16, 831, 478, '2025-02-03 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-167-deepseek-e-a-guerra-das-ias-especialistas-revelam-o-futuro-da-inteligencia-artificial', @episode_fixture_audio_url, 2,
           '#156 DeepSeek e a Guerra das IAs: Especialistas Revelam o Futuro da Inteligência Artificial',
@@ -3522,7 +3521,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/deepseek.jpg',
           '2025-02-10 01:00:00', '["deepseek", "IA", "Victor Hugo", "Ahirton Lopes"]', 'published', 167, 28, 803, 500, '2025-02-10 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-168-consultoria-sap-uma-carreira-transformadora-no-mundo-tech', @episode_fixture_audio_url, 2,
           '#157 Consultoria SAP: Uma Carreira Transformadora no Mundo Tech',
@@ -3561,7 +3560,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/modelo-capa-episodioss-bkp.jpg',
           '2025-02-25 01:00:00', '["carreira", "consultoria SAP"]', 'published', 168, 4, 787, 491, '2025-02-25 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-169-e-preciso-ser-um-phd-para-trabalhar-com-machine-learning-tudo-sobre-ml-ia-e-deep-learning', @episode_fixture_audio_url, 2,
           '#158 É Preciso Ser um PhD para Trabalhar com Machine Learning? Tudo sobre ML, IA e Deep Learning',
@@ -3600,7 +3599,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/machine-learning.jpg',
           '2025-03-03 01:00:00', '["machine learning", "Ahirton Lopes", "Felipe Teodoro"]', 'published', 169, 18, 1070, 476, '2025-03-03 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-170-devs-e-empreendedores-com-italo-oliveira', @episode_fixture_audio_url, 2,
           '#9 Devs e Empreendedores com Italo Oliveira',
@@ -3634,7 +3633,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devempreendedor9.jpg',
           '2025-03-17 01:00:00', '["devs e empreendedores", "Italo Oliveira"]', 'published', 170, 9, 772, 468, '2025-03-17 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-171-do-brasil-para-o-mundo-como-a-vanhack-conecta-devs-a-vagas-globais', @episode_fixture_audio_url, 2,
           '#160 Do Brasil para o Mundo: Como a VanHack Conecta Devs a Vagas Globais',
@@ -3667,7 +3666,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/vanchack.jpg',
           '2025-04-14 01:00:00', '["carreira", "Van Hack"]', 'published', 171, 4, 731, 440, '2025-04-14 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-172-tudo-sobre-sistemas-embarcados-aplicacoes-carreira-e-futuro', @episode_fixture_audio_url, 2,
           '#161 Tudo Sobre Sistemas Embarcados: Aplicações, Carreira e Futuro',
@@ -3706,7 +3705,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/sistemas-embarcados.jpg',
           '2025-04-28 01:00:00', '["iot","sistemas embarcados", "Gleisson Bezerra"]', 'published', 172, 16, 626, 437, '2025-04-28 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-173-tendencia-do-mercado-tech-em-2025-o-que-mudou-e-como-se-preparar', @episode_fixture_audio_url, 2,
           '#162 Tendência do Mercado Tech em 2025:  O que Mudou e Como se Preparar',
@@ -3748,7 +3747,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mercado-tecnologia.jpg',
           '2025-05-12 01:00:00', '["carreira", "mercado de tecnologia"]', 'published', 173, 4, 671, 388, '2025-05-12 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-174-democratizacao-dos-pagamentos-em-tempos-de-alta-conectividade', @episode_fixture_audio_url, 2,
           '#159 Democratização dos Pagamentos em Tempos de Alta Conectividade',
@@ -3779,7 +3778,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/fe354985-80a2-43e2-a0ce-59b44a8cf49fcafedebug.jpg',
           '2025-04-07 01:00:00', '["pagamentos", "conectividade", "tecnologias"]', 'published', 174, 32, 0, 0, '2025-04-07 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-175-visao-dos-ctos-sobre-o-futuro-dos-devs-no-mercado-de-trabalho', @episode_fixture_audio_url, 2,
           '#163 Visão dos CTOs Sobre o Futuro dos Devs no Mercado De Trabalho',
@@ -3819,7 +3818,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mercado-tech-visao-cto.jpg',
           '2025-05-19 01:00:00', '["carreira", "mercado de trabalho", "tecnologia"]', 'published', 175, 4, 597, 441, '2025-05-19 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-176-soft-skills-para-devs-o-diferencial-que-nenhum-codigo-ensina', @episode_fixture_audio_url, 2,
           '#164 Soft Skills para Devs: O Diferencial que Nenhum Código Ensina',
@@ -3856,7 +3855,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devs-softskill.jpg',
           '2025-05-26 01:00:00', '["carreira", "soft skills", "desenvolvimento de software"]', 'published', 176, 4, 621, 377, '2025-05-26 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-177-devs-empreendedores-com-franco-lamping', @episode_fixture_audio_url, 2,
           '#10 Devs Empreendedores com Franco Lamping',
@@ -3891,7 +3890,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devs-empreendedor10.jpg',
           '2025-06-02 01:00:00', '["devs e empreendedores", "Franco Lamping"]', 'published', 177, 9, 621, 432, '2025-06-02 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-178-contratos-em-tech-entendendo-clt-e-pj-sem-vies', @episode_fixture_audio_url, 2,
           '#165 Contratos em Tech: Entendendo CLT e PJ Sem Viés',
@@ -3925,7 +3924,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/contrato-pjclt.jpg',
           '2025-06-16 01:00:00', '["contratação", "PJ", "CLT"]', 'published', 178, 32, 562, 382, '2025-06-16 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-179-mongodb-como-backend-para-ai-agents-atlas-vector-search-e-analises-do-banco', @episode_fixture_audio_url, 2,
           '#166 MongoDB como Backend para AI Agents: Atlas Vector Search e Análises do Banco',
@@ -3969,7 +3968,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mongodb-ia-agent.jpg',
           '2025-06-30 01:00:00', '["banco de dados", "MongoDB", "agents"]', 'published', 179, 3, 547, 369, '2025-06-30 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-180-threads-paralelismo-e-so-na-pratica-para-devs', @episode_fixture_audio_url, 2,
           '#167 Threads, Paralelismo e SO na Prática para Devs',
@@ -4009,7 +4008,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/sistemas-operacionais.jpg',
           '2025-07-14 01:00:00', '["sistemas operacionais", "threads", "paralelismo", "Vinicios Cararine"]', 'published', 180, 32, 597, 383, '2025-07-14 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-181-comunidade-intersystems-com-rochael-ribeiro', @episode_fixture_audio_url, 2,
           '#168 Comunidade InterSystems com Rochael Ribeiro',
@@ -4048,7 +4047,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/intersystems.jpg',
           '2025-07-28 01:00:00', '["tecnologia das empresas", "comunidade intersystems", "Rochael Ribeiro"]', 'published', 181, 24, 1301, 670, '2025-07-28 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-182-apis-arquitetura-de-solucoes-e-protocolos-mcp-e-a2a', @episode_fixture_audio_url, 2,
           '#169 APIs, Arquitetura de Soluções e Protocolos MCP e A2A',
@@ -4092,7 +4091,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/protocolos-mcp-a2a.jpg',
           '2025-08-11 01:00:00', '["arquitetura de soluções", "API", "MCP", "A2A"]', 'published', 182, 1, 607, 363, '2025-08-11 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-183-entre-vibe-coding-e-dependencia-a-linha-tenue-do-uso-da-ia', @episode_fixture_audio_url, 2,
           '#170 Entre Vibe Coding e Dependência: A linha tênue do uso da IA',
@@ -4136,7 +4135,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/vibe-coding.jpg',
           '2025-08-25 01:00:00', '["IA", "vibe coding", "Reginaldo Barros", "Tiago Aguiar"]', 'published', 183, 28, 527, 321, '2025-08-25 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-184-tudo-sobre-a-rinha-backend-com-francisco-zanfranceschi', @episode_fixture_audio_url, 2,
           '#171 Tudo Sobre a Rinha Backend com Francisco Zanfranceschi',
@@ -4176,7 +4175,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/rinha-backend.jpg',
           '2025-09-08 01:00:00', '["projetos", "rinha backend", "", "Francisco Zanfranceschi"]', 'published', 184, 29, 536, 326, '2023-08-21 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-185-bug-do-milenio-com-rochael-ribeiro', @episode_fixture_audio_url, 2,
           '#172 Bug do Milênio com Rochael Ribeiro',
@@ -4223,7 +4222,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/bug-do-milenio.jpg',
           '2025-09-15 01:00:00', '["internet", "bug do milênio", "Y2K", "Rochael Ribeiro"]', 'published', 185, 32, 530, 352, '2025-09-15 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-186-carreira-dev-alem-do-codigo', @episode_fixture_audio_url, 2,
           '#173 Carreira Dev Além Do Código',
@@ -4261,7 +4260,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/carreira-dev.jpg',
           '2025-09-29 01:00:00', '["carreira"]', 'published', 186, 4, 486, 289, '2025-09-29 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-187-como-publicar-seu-primeiro-livro-tech', @episode_fixture_audio_url, 2,
           '#174 Como publicar Seu primeiro Livro Tech',
@@ -4301,7 +4300,7 @@ VALUES(
           '2025-10-06 01:00:00', '["livro tech", "Thiago Leite", "Casa do Código"]', 'published', 187, 22, 480, 293, '2025-10-06 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-188-design-e-fundamentos-da-neurociencia', @episode_fixture_audio_url, 2,
           '#175 Design e Fundamentos da Neurociencia',
@@ -4343,7 +4342,7 @@ VALUES(
           '2025-10-13 01:00:00', '["design", "neurociência", "Alex Soares"]', 'published', 188, 26, 600, 670, '2025-10-13 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-189-do-log-ao-insight-mlops-e-dataops-na-infraestrutura-moderna', @episode_fixture_audio_url, 2,
           '#176 Do Log ao Insight: MLOps e DataOps na Infraestrutura Moderna',
@@ -4383,7 +4382,7 @@ VALUES(
           '2025-11-03 01:00:00', '["MLOOps", "DataOps"]', 'published', 189, 10, 403, 232, '2025-11-03 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-190-arquitetura-de-software-com-proposito-como-as-decisoes-tecnicas-impactam-o-negocio', @episode_fixture_audio_url, 2,
           '#177 Arquitetura de Software com Propósito: Como as Decisões Técnicas Impactam o Negócio',
@@ -4429,7 +4428,7 @@ VALUES(
           '2025-11-10 01:00:00', '["real digital", "Marcelo Queiroz"]', 'published', 190, 32, 474, 262, '2025-11-10 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-191-clean-architecture-e-vertical-slice-entendendo-as-diferencas', @episode_fixture_audio_url, 2,
           '#178 Clean Architecture e Vertical Slice: Entendendo as Diferenças',
@@ -4477,7 +4476,7 @@ VALUES(
           '2025-11-24 01:00:00', '["arquitetura de software", "vertical slice", "clean arquitecture"]', 'published', 191, 2, 474, 258, '2025-11-24 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-192-dentro-da-amazon-tecnologia-ultura-e-processo-seletivo', @episode_fixture_audio_url, 2,
           '#179 Dentro da Amazon: tecnologia, ultura e processo seletivo',
@@ -4524,7 +4523,7 @@ VALUES(
           '2025-11-01 01:00:00', '["tecnologia das empresas", "Amazon"]', 'published', 192, 24, 505, 246, '2025-11-01 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-193-arquitetura-de-software-alem-do-codigo-papeis-decisoes-e-carreira', @episode_fixture_audio_url, 2,
           '#180 Arquitetura de Software além do código: papéis, decisões e carreira',
@@ -4568,7 +4567,7 @@ VALUES(
           '2026-01-19 01:00:00', '["arquitetura de software", "Renato Groffe"]', 'published', 193, 1, 301, 151, '2026-01-19 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-194-cache-em-arquitetura-de-software-tipos-estrategias-e-impactos', @episode_fixture_audio_url, 2,
           '#181 Cache em Arquitetura de Software: Tipos, Estratégias e Impactos',
@@ -4609,7 +4608,7 @@ VALUES(
           '2026-02-02 01:00:00', '["cache", "Reginaldo Barros"]', 'published', 194, 1, 230, 26, '2026-02-02 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-195-o-novo-diferencial-do-engenheiro-de-software-na-era-da-ia', @episode_fixture_audio_url, 2,
           '#182 O Novo Diferencial do Engenheiro de Software na Era da IA',
@@ -4657,7 +4656,7 @@ VALUES(
           '2026-02-16 01:00:00', '["carreira", "desenvolvedores de software", "engenharia de software", "Angelo Belchior"]', 'published', 195, 4, 210, 87, '2026-02-16 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-196-quando-logs-viram-problema-o-custo-invisivel-da-observabilidade', @episode_fixture_audio_url, 2,
           '#183 Quando Logs Viram Problema: O Custo Invisível da Observabilidade',
@@ -4696,7 +4695,7 @@ VALUES(
           '2026-03-02 01:00:00', '["logs", "observabilidade"]', 'published', 196, 32, 180, 65, '2026-03-02 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-197-carreira-sre-papeis-e-responsabilidades-camila-martins', @episode_fixture_audio_url, 2,
           '#184  Carreira SRE: Papeis e Responsabilidades - Camila Martins',
@@ -4734,7 +4733,7 @@ VALUES(
           '2026-03-02 09:00:00', '["carreira", "SRE", "Camila Martins"]', 'published', 197, 4, 182, 77, '2026-03-02 09:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-198-event-driven-conceitos-estrategias-e-solucoes', @episode_fixture_audio_url, 2,
           '#185 Event Driven - conceitos, estratégias e soluções',
@@ -4772,7 +4771,7 @@ VALUES(
           '2026-03-23 01:00:00', '["event-driven", "EDA"]', 'published', 198, 2, 140, 55, '2026-03-23 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-199-system-design-jogo-sdpd-com-lucas-andrade', @episode_fixture_audio_url, 2,
           '#186 System Design - Jogo SDPD com Lucas Andrade',
@@ -4814,7 +4813,7 @@ VALUES(
           '2026-03-30 01:00:00', '["system design", "SDPD", "Lucas Andrade"]', 'published', 199, 32, 122, 41, '2026-03-30 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-200-finops-repensando-a-medicao-de-custos', @episode_fixture_audio_url, 2,
           '#187 FinOps: Repensando a medição de custos',
@@ -4853,7 +4852,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/finops-updated.jpg',
           '2026-04-16 01:00:00', '["real digital", "Marcelo Queiroz"]', 'published', 200, 32, 30, 14, '2026-04-16 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-201-papel-manager-sre-team-por-marcelo-pinheiro', @episode_fixture_audio_url, 2,
           '#188 Papel Manager SRE team por Marcelo Pinheiro',
@@ -4890,7 +4889,7 @@ VALUES(
           'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/finops-updated.jpg',
           '2026-04-27 01:00:00', '["carreira", "SRE Manager"]', 'published', 201, 4, 231, 109, '2026-04-27 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-202-dev-no-setor-financeiro-senioridade-decisoes-tecnicas-e-carreira', @episode_fixture_audio_url, 2,
           '#189 Dev no setor financeiro: senioridade, decisões técnicas e carreira',
@@ -4925,7 +4924,7 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/mercado-financeiro.jpg',
             '2026-05-04 01:00:00', '["dev setor financeiro", "carreira"]', 'published', 202, 4, 1, 1, '2026-05-04 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-203-engenharia-de-ciberseguranca-em-antifraude', @episode_fixture_audio_url, 2,
           '#190 Engenharia de cibersegurança em antifraude',
@@ -4963,7 +4962,7 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/anti-fraudjpg.jpg',
             '2026-05-19 01:00:00', '["cybersecurity", "anti fraude"]', 'published', 203, 7, 1, 1, '2026-05-19 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-204-de-dba-para-account-manager-amanda-portela', @episode_fixture_audio_url, 2,
           '#191 De DBA para Account Manager - Amanda Portela',
@@ -5002,7 +5001,7 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/transicao-careira.jpg',
             '2026-05-25 01:00:00', '["carreira", "DBA", "account manager"]', 'published', 204, 4, 1, 1, '2026-05-25 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-205-open-source-na-era-da-ia-desafios-e-sustentabilidade', @episode_fixture_audio_url, 2,
           '#192 Open source na era da IA: Desafios e Sustentabilidade',
@@ -5050,7 +5049,7 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/open-source-ia.jpg',
             '2026-06-08 01:00:00', '["open source", "IA"]', 'published', 205, 21, 1, 1, '2026-06-08 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-206-arquitetura-e-design-sistemas-embarcados', @episode_fixture_audio_url, 2,
           '#193 Arquitetura e Design Sistemas Embarcados',
@@ -5089,7 +5088,7 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/embarcados.jpg',
             '2026-06-22 01:00:00', '["arquitetura de software", "sistemas embarcados"]', 'published', 206, 16, 1, 1, '2026-06-22 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-207-entrevista-tecnica-e-como-se-preparar-live-code-e-system-design', @episode_fixture_audio_url, 2,
           '#194 Entrevista técnica e como se preparar (Live Code e System Design)',
@@ -5136,7 +5135,7 @@ VALUES(
             '2026-07-13 01:00:00', '["carreira", "entrevistas técnicas"]', 'published', 207, 4, 1, 1, '2026-07-13 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-208-o-papel-estrategico-do-devrel-no-ecossistema-tech', @episode_fixture_audio_url, 2,
           '#195 O papel estratégico do DevRel no ecossistema tech',
@@ -5175,7 +5174,7 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/devrel.jpg',
             '2026-07-27 01:00:00', '["carreira", "devrel"]', 'published', 208, 4, 1, 1, '2026-07-27 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-209-carreira-publica-para-devs-desafios-e-oportunidades-com-fernanda-macedo', @episode_fixture_audio_url, 2,
           '#196 Carreira pública para devs: Desafios e oportunidades com Fernanda Macêdo',
@@ -5216,7 +5215,7 @@ VALUES(
             '2026-07-03 01:00:00', '["carreira", "desenvolvimento de software setor público"]', 'published', 209, 4, 1, 1, '2026-05-19 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-210-produto-alem-das-features-o-que-todo-dev-precisa-entender-com-erika-oliveira', @episode_fixture_audio_url, 2,
           '#197 Produto além das features: O que todo dev precisa entender com Erika Oliveira',
@@ -5258,7 +5257,7 @@ VALUES(
             '2026-08-27 01:00:00', '["carreira", "product owner", "negócio"]', 'published', 210, 4, 1, 1, '2026-05-19 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-211-arquitetura-hexagonal-quando-faz-sentido-usar', @episode_fixture_audio_url, 2,
           '#198 Arquitetura Hexagonal: Quando faz sentido usar?',
@@ -5301,7 +5300,7 @@ VALUES(
             '2026-09-14 01:00:00', '["arquitetura de software", "hexagonal"]', 'published', 211, 1, 1, 1, '2026-09-14 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
             'ep-212-alem-do-scrum-agilidade-que-gera-impacto-real-no-negocio', @episode_fixture_audio_url, 2,
             '#199 Além do Scrum: Agilidade que gera impacto real no negócio',
@@ -5341,7 +5340,7 @@ VALUES(
             '2026-09-28 01:00:00', '["agilidade", "scrum master"]', 'published', 212, 32, 1, 1, '2026-09-28 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-213-browser-with-built-in-ai-agents-strawberry-eng', @episode_fixture_audio_url, 2,
           '#200 Browser with built-in AI agents - Strawberry (ENG)',
@@ -5381,7 +5380,7 @@ VALUES(
             'https://cafedebug-uploads.s3.us-east-2.amazonaws.com/strawberry.jpg',
             '2026-10-19 01:00:00', '["IA", "agents", "MCP"]', 'published', 213, 4, 1, 1, '2026-10-19 01:00:00', null);
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
           'ep-214-cybersecurity-incidentes-envolvendo-agents-autonomos', @episode_fixture_audio_url, 2,
           '#201 Cybersecurity - Incidentes envolvendo Agents autonômos',
@@ -5423,9 +5422,8 @@ VALUES(
             '2026-11-03 01:00:00', '["cybersecurity", "agentes autônomos", "ataques cibernéticos"]', 'published', 214, 7, 1, 1, '2026-11-03 01:00:00', null);
 
 
-INSERT INTO Episode (Slug, AudioUrl, DurationSeconds, Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
+INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy, `Version`, Slug, DurationSeconds, SerieNumberEpisode)
 VALUES(
-          'ep-215-desenvolvedores-como-maestros-quem-esta-conduzindo-o-software-na-era-da-ia', @episode_fixture_audio_url, 2,
           '#202 Desenvolvedores como maestros: quem está conduzindo o software na era da IA?',
           '<p>O valor do desenvolvedor n&atilde;o est&aacute; apenas em produzir c&oacute;digo, mas em compreender o problema, tomar decis&otilde;es t&eacute;cnicas, conectar componentes, avaliar consequ&ecirc;ncias e garantir que o sistema funcione como um todo. A IA pode escrever uma implementa&ccedil;&atilde;o, sugerir uma arquitetura, criar testes e at&eacute; executar tarefas complexas. Mas algu&eacute;m precisa entender se aquela solu&ccedil;&atilde;o resolve o problema certo, se os dados est&atilde;o consistentes, se a aplica&ccedil;&atilde;o suporta a escala necess&aacute;ria e se as decis&otilde;es fazem sentido para o neg&oacute;cio.<br /><br /></p>
             <p><strong>🧩 </strong><strong>Assuntos abordados</strong><strong>:<br /><br /></strong></p>
@@ -5463,7 +5461,7 @@ VALUES(
 
 /*INSERT INTO Episode (Title, Description, ShortDescription, Url, ImageUrl, PublishedAt, Tags, Status, `Number`, CategoryId, `View`, `Like`, CreatedBy, UpdatedBy)
 VALUES(
-          '#199 Além do Scrum: Agilidade que gera impacto real no negócio',
+          '#203',
           '',
           '',
             'https://omny.fm/shows/caf-debug-seu-podcast-de-tecnologia/197-produto-al-m-das-features-o-que-todo-dev-precisa-entender-com-erika-oliveira',
@@ -5514,7 +5512,6 @@ VALUES(
     '2026-09-13 00:00:00',
     '2026-09-13 00:00:00');
 
-
 -- Insert user admin
 INSERT INTO UserAdmin (Name, Email, HashedPassword) 
 VALUES(
@@ -5522,3 +5519,69 @@ VALUES(
     'debugcafe@local.com', 
     'cf8676b53315b632ec681f2065d6e3c993c3ebaeb667338658b40983d7ce663e');
 -- SHA 256 password cafedebug123
+
+
+-- Insert Guest
+INSERT INTO Guest
+VALUES (
+    1,
+    'José Carlos Macoratti',
+    NULL, -- ProfilePhotoUrl
+    'Desenvolvedor de Software, instrutor e escritor',
+    NULL, -- Company
+    NULL, -- LinkedInUrl
+    NULL, -- GitHubUrl
+    'José Carlos Macoratti é um analista, desenvolvedor, instrutor e escritor brasileiro muito conhecido no ecossistema .NET, fundador e mantenedor do portal Macoratti .net.', -- ShortDescription
+    0, -- IsRetired
+    GetDAte(), -- UpdatedAt
+    1 -- Version
+)
+
+INSERT INTO Guest
+VALUES (
+    1,
+    'José Carlos Macoratti',
+    NULL, -- ProfilePhotoUrl
+    'Desenvolvedor de Software, instrutor e escritor',
+    NULL, -- Company
+    NULL, -- LinkedInUrl
+    NULL, -- GitHubUrl
+    'José Carlos Macoratti é um analista, desenvolvedor, instrutor e escritor brasileiro muito conhecido no ecossistema .NET, fundador e mantenedor do portal Macoratti .net.', -- ShortDescription
+    0, -- IsRetired
+    GetDAte(), -- UpdatedAt
+    1 -- Version
+)
+
+-- Insert EpisodeGuest
+INSERT INTO EpisodeGuest
+VALUES(
+   1, -- EpisodeId
+   1, -- GuestId
+   1 -- DisplayOrder
+);
+
+/*
+
+PRIMARY KEY (EpisodeId, GuestId),
+    EpisodeId INT UNSIGNED NOT NULL,
+    GuestId INT NOT NULL,
+    DisplayOrder INT NOT NULL,
+    UNIQUE KEY IX_EpisodeGuest_EpisodeId_DisplayOrder (EpisodeId, DisplayOrder),
+    INDEX IX_EpisodeGuest_GuestId_EpisodeId (GuestId, EpisodeId),
+    CONSTRAINT FK_EpisodeGuest_Episode FOREIGN KEY (EpisodeId) REFERENCES Episode(Id) ON DELETE CASCADE,
+    CONSTRAINT FK_EpisodeGuest_Guest FOREIGN KEY (GuestId) REFERENCES Guest(Id) ON DELETE RESTRICT
+*/
+
+/*
+Id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    Name VARCHAR(150) NOT NULL,
+    ProfilePhotoUrl VARCHAR(2000) NULL,
+    JobTitle VARCHAR(100) NULL,
+    Company VARCHAR(150) NULL,
+    LinkedInUrl VARCHAR(500) NULL,
+    GitHubUrl VARCHAR(500) NULL,
+    ShortDescription VARCHAR(1000) NULL,
+    IsRetired BOOLEAN NOT NULL DEFAULT FALSE,
+    UpdatedAt DATETIME(6) NULL,
+    `Version` BIGINT NOT NULL DEFAULT 1
+*/
