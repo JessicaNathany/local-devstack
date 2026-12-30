@@ -85,9 +85,10 @@ echo_info "Applying SQL insert script..."
 catalog_columns=$(run_mysql_cmd "SELECT COUNT(*) FROM information_schema.COLUMNS
     WHERE TABLE_SCHEMA = 'cafedebug-mysql-local' AND IS_NULLABLE = 'NO'
       AND ((TABLE_NAME = 'Category' AND COLUMN_NAME = 'Key')
-        OR (TABLE_NAME = 'Episode' AND COLUMN_NAME IN ('Slug', 'AudioUrl', 'DurationSeconds')))" | tail -n 1)
-if [ "${catalog_columns}" != 4 ]; then
-    echo_error "Existing catalog schema needs migration 001. See the database migration README."
+        OR (TABLE_NAME = 'Episode' AND COLUMN_NAME IN ('Version', 'IsEnglish')))" | tail -n 1)
+if [ "${catalog_columns}" != 3 ]; then
+    echo_error "Existing catalog schema is incompatible with the current create script."
+    echo_error "For a clean local database, run './devstack -d' and then './devstack -up'."
     exit 1
 fi
 
